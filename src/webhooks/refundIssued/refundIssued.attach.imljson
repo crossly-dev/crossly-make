@@ -1,0 +1,16 @@
+{
+    "url": "/v1/webhooks",
+    "method": "POST",
+    "body": {
+        "url": "{{webhook.url}}",
+        "events": [
+            "refund.issued"
+        ],
+        "description": "Make.com scenario: Watch refund issued"
+    },
+    "response": {
+        "data": {
+            "externalHookId": "{{body.id}}"
+        }
+    }
+}

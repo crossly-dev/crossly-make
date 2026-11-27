@@ -1,0 +1,82 @@
+[
+    {
+        "label": "Triggers",
+        "modules": [
+            "watchSaleDetected",
+            "watchOrderCreated",
+            "watchOrderAddressAvailable",
+            "watchOrderShipped",
+            "watchOrderDelivered",
+            "watchOrderCancelled",
+            "watchOrderRefunded",
+            "watchRefundIssued",
+            "watchReturnRequested",
+            "watchReturnResolved",
+            "watchListingCreated",
+            "watchListingPriceChanged",
+            "watchListingDelisted",
+            "watchInventoryQuantityChanged",
+            "watchOfferReceived",
+            "watchOfferAccepted",
+            "watchOfferDeclined",
+            "watchOfferCountered",
+            "watchMessageReceived",
+            "watchConnectionDisconnected",
+            "watchAutomationFailed"
+        ]
+    },
+    {
+        "label": "Listings",
+        "modules": [
+            "getListing",
+            "createListing",
+            "updateListing",
+            "delistListing",
+            "searchListings"
+        ]
+    },
+    {
+        "label": "Inventory",
+        "modules": [
+            "getInventoryItem",
+            "createInventoryItem",
+            "updateInventoryItem",
+            "setStock",
+            "searchInventory"
+        ]
+    },
+    {
+        "label": "Orders",
+        "modules": [
+            "getOrder",
+            "updateOrder",
+            "addTracking",
+            "searchOrders"
+        ]
+    },
+    {
+        "label": "Sales",
+        "modules": [
+            "searchSales"
+        ]
+    },
+    {
+        "label": "Offers",
+        "modules": [
+            "searchOffers",
+            "respondToOffer"
+        ]
+    },
+    {
+        "label": "Accounts",
+        "modules": [
+            "getAccount"
+        ]
+    },
+    {
+        "label": "Other",
+        "modules": [
+            "makeApiCall"
+        ]
+    }
+]

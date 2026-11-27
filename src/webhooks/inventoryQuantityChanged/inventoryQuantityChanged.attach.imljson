@@ -1,0 +1,16 @@
+{
+    "url": "/v1/webhooks",
+    "method": "POST",
+    "body": {
+        "url": "{{webhook.url}}",
+        "events": [
+            "inventory.quantity_changed"
+        ],
+        "description": "Make.com scenario: Watch stock changed"
+    },
+    "response": {
+        "data": {
+            "externalHookId": "{{body.id}}"
+        }
+    }
+}

@@ -1,0 +1,61 @@
+[
+    {
+        "name": "status",
+        "label": "Status",
+        "type": "select",
+        "options": [
+            {
+                "label": "Active",
+                "value": "active"
+            },
+            {
+                "label": "Sold",
+                "value": "sold"
+            },
+            {
+                "label": "Archived",
+                "value": "archived"
+            }
+        ]
+    },
+    {
+        "name": "sku",
+        "label": "SKU",
+        "type": "text",
+        "help": "Exact SKU match."
+    },
+    {
+        "name": "platforms",
+        "label": "Live on platforms",
+        "type": "text",
+        "help": "Comma-separated, e.g. \"ebay,vinted\"."
+    },
+    {
+        "name": "platformMode",
+        "label": "Platform mode",
+        "type": "select",
+        "options": [
+            {
+                "label": "Listed on them",
+                "value": "listed"
+            },
+            {
+                "label": "Not listed on them",
+                "value": "not_listed"
+            }
+        ]
+    },
+    {
+        "name": "updatedSince",
+        "label": "Updated since",
+        "type": "date",
+        "help": "Only rows created or changed at or after this time (ISO 8601)."
+    },
+    {
+        "name": "limit",
+        "label": "Limit",
+        "type": "uinteger",
+        "default": 100,
+        "help": "Maximum number of records to return in one execution."
+    }
+]

@@ -1,0 +1,46 @@
+[
+    {
+        "name": "ids",
+        "label": "Inventory items",
+        "type": "array",
+        "required": true,
+        "spec": {
+            "type": "text",
+            "label": "Inventory item ID"
+        }
+    },
+    {
+        "name": "mode",
+        "label": "Mode",
+        "type": "select",
+        "required": true,
+        "default": "set",
+        "options": [
+            {
+                "label": "Set to",
+                "value": "set"
+            },
+            {
+                "label": "Increase by",
+                "value": "increase"
+            },
+            {
+                "label": "Decrease by",
+                "value": "decrease"
+            }
+        ]
+    },
+    {
+        "name": "value",
+        "label": "Quantity",
+        "type": "uinteger",
+        "required": true,
+        "help": "Available stock (reserved units of open orders are kept)."
+    },
+    {
+        "name": "syncMarketplaces",
+        "label": "Sync marketplaces",
+        "type": "boolean",
+        "default": true
+    }
+]

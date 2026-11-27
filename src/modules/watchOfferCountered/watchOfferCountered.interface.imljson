@@ -1,0 +1,65 @@
+[
+    {
+        "name": "id",
+        "label": "Event ID",
+        "type": "text",
+        "help": "Same on every retry; dedupe on it."
+    },
+    {
+        "name": "type",
+        "label": "Event type",
+        "type": "text"
+    },
+    {
+        "name": "created",
+        "label": "Created",
+        "type": "date"
+    },
+    {
+        "name": "data",
+        "label": "Data",
+        "type": "collection",
+        "spec": [
+            {
+                "name": "offerId",
+                "label": "Offer ID",
+                "type": "text"
+            },
+            {
+                "name": "platform",
+                "label": "Platform",
+                "type": "text"
+            },
+            {
+                "name": "listingId",
+                "label": "Listing ID",
+                "type": "text"
+            },
+            {
+                "name": "buyerHandle",
+                "label": "Buyer Handle",
+                "type": "text"
+            },
+            {
+                "name": "offerCents",
+                "label": "Offer Cents",
+                "type": "number"
+            },
+            {
+                "name": "counterCents",
+                "label": "Counter Cents",
+                "type": "number"
+            },
+            {
+                "name": "reason",
+                "label": "Reason",
+                "type": "text"
+            },
+            {
+                "name": "automated",
+                "label": "Automated",
+                "type": "boolean"
+            }
+        ]
+    }
+]

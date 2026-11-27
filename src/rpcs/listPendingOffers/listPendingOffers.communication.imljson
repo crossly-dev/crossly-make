@@ -1,0 +1,15 @@
+{
+    "url": "/v1/offers",
+    "method": "GET",
+    "qs": {
+        "status": "pending",
+        "limit": 100
+    },
+    "response": {
+        "iterate": "{{body.offers}}",
+        "output": {
+            "label": "{{item.amountCents / 100}} ({{item.id}})",
+            "value": "{{item.id}}"
+        }
+    }
+}

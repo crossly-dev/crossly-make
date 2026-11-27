@@ -1,0 +1,16 @@
+{
+    "url": "/v1/webhooks",
+    "method": "POST",
+    "body": {
+        "url": "{{webhook.url}}",
+        "events": [
+            "automation.failed"
+        ],
+        "description": "Make.com scenario: Watch automation failed"
+    },
+    "response": {
+        "data": {
+            "externalHookId": "{{body.id}}"
+        }
+    }
+}

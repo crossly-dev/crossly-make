@@ -1,0 +1,16 @@
+{
+    "url": "/v1/webhooks",
+    "method": "POST",
+    "body": {
+        "url": "{{webhook.url}}",
+        "events": [
+            "connection.disconnected"
+        ],
+        "description": "Make.com scenario: Watch connection lost"
+    },
+    "response": {
+        "data": {
+            "externalHookId": "{{body.id}}"
+        }
+    }
+}

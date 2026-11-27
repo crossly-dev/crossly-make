@@ -1,0 +1,40 @@
+[
+    {
+        "name": "id",
+        "label": "Event ID",
+        "type": "text",
+        "help": "Same on every retry; dedupe on it."
+    },
+    {
+        "name": "type",
+        "label": "Event type",
+        "type": "text"
+    },
+    {
+        "name": "created",
+        "label": "Created",
+        "type": "date"
+    },
+    {
+        "name": "data",
+        "label": "Data",
+        "type": "collection",
+        "spec": [
+            {
+                "name": "orderId",
+                "label": "Order ID",
+                "type": "text"
+            },
+            {
+                "name": "platform",
+                "label": "Platform",
+                "type": "text"
+            },
+            {
+                "name": "deliveredAt",
+                "label": "Delivered At",
+                "type": "date"
+            }
+        ]
+    }
+]

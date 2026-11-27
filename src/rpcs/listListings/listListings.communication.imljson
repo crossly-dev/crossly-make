@@ -1,0 +1,20 @@
+{
+    "url": "/v1/listings",
+    "method": "GET",
+    "qs": {
+        "limit": 100
+    },
+    "response": {
+        "iterate": "{{body.data}}",
+        "output": {
+            "label": "{{ifempty(item.title, item.name)}}",
+            "value": "{{item.id}}"
+        }
+    },
+    "pagination": {
+        "qs": {
+            "page": "{{pagination.page}}"
+        },
+        "condition": "{{length(body.data) == 100}}"
+    }
+}

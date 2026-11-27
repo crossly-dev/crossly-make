@@ -1,0 +1,24 @@
+{
+    "url": "/v1/listings",
+    "method": "GET",
+    "qs": {
+        "limit": 100,
+        "platform": "{{parameters.platform}}",
+        "status": "{{parameters.status}}",
+        "sku": "{{parameters.sku}}",
+        "tag": "{{parameters.tag}}",
+        "updatedSince": "{{parameters.updatedSince}}",
+        "stillLive": "{{parameters.stillLive}}"
+    },
+    "response": {
+        "iterate": "{{body.data}}",
+        "output": "{{item}}",
+        "limit": "{{parameters.limit}}"
+    },
+    "pagination": {
+        "qs": {
+            "page": "{{pagination.page}}"
+        },
+        "condition": "{{length(body.data) == 100}}"
+    }
+}

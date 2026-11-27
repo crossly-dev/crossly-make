@@ -1,0 +1,172 @@
+[
+    {
+        "name": "appShare",
+        "label": "App Share",
+        "type": "collection",
+        "spec": [
+            {
+                "name": "appName",
+                "label": "App Name",
+                "type": "text"
+            },
+            {
+                "name": "amount",
+                "label": "Amount",
+                "type": "number"
+            },
+            {
+                "name": "estimated",
+                "label": "Estimated",
+                "help": "True when no ledger row exists yet: the expected cut, not the taken one.",
+                "type": "boolean"
+            }
+        ]
+    },
+    {
+        "name": "id",
+        "label": "ID",
+        "type": "text"
+    },
+    {
+        "name": "userId",
+        "label": "User ID",
+        "type": "text"
+    },
+    {
+        "name": "platform",
+        "label": "Platform",
+        "type": "text"
+    },
+    {
+        "name": "netProfit",
+        "label": "Net Profit",
+        "type": "text"
+    },
+    {
+        "name": "shippingCost",
+        "label": "Shipping Cost",
+        "type": "text"
+    },
+    {
+        "name": "shippingCharged",
+        "label": "Shipping Charged",
+        "type": "text"
+    },
+    {
+        "name": "inventoryItemId",
+        "label": "Inventory Item ID",
+        "type": "text"
+    },
+    {
+        "name": "currency",
+        "label": "Currency",
+        "type": "text"
+    },
+    {
+        "name": "listingId",
+        "label": "Listing ID",
+        "type": "text"
+    },
+    {
+        "name": "platformListingId",
+        "label": "Platform Listing ID",
+        "type": "text"
+    },
+    {
+        "name": "storefrontId",
+        "label": "Storefront ID",
+        "type": "text"
+    },
+    {
+        "name": "platformOrderId",
+        "label": "Platform Order ID",
+        "type": "text"
+    },
+    {
+        "name": "costOfGoods",
+        "label": "Cost Of Goods",
+        "type": "text"
+    },
+    {
+        "name": "cancelledAt",
+        "label": "Cancelled At",
+        "type": "date"
+    },
+    {
+        "name": "deletedAt",
+        "label": "Deleted At",
+        "type": "date"
+    },
+    {
+        "name": "orderId",
+        "label": "Order ID",
+        "type": "text"
+    },
+    {
+        "name": "salePrice",
+        "label": "Sale Price",
+        "type": "text"
+    },
+    {
+        "name": "platformFee",
+        "label": "Platform Fee",
+        "type": "text"
+    },
+    {
+        "name": "taxCollected",
+        "label": "Tax Collected",
+        "type": "text"
+    },
+    {
+        "name": "feeSource",
+        "label": "Fee Source",
+        "type": "text"
+    },
+    {
+        "name": "detectedBy",
+        "label": "Detected By",
+        "type": "text"
+    },
+    {
+        "name": "detectedAt",
+        "label": "Detected At",
+        "type": "date"
+    },
+    {
+        "name": "documents",
+        "label": "Documents",
+        "type": "array",
+        "spec": [
+            {
+                "name": "url",
+                "label": "URL",
+                "type": "text"
+            },
+            {
+                "name": "name",
+                "label": "Name",
+                "type": "text"
+            }
+        ]
+    },
+    {
+        "name": "refundedAmount",
+        "label": "Refunded Amount",
+        "type": "text"
+    },
+    {
+        "name": "detailsPending",
+        "label": "Details Pending",
+        "type": "boolean"
+    },
+    {
+        "name": "variantSku",
+        "label": "Variant SKU",
+        "type": "text"
+    },
+    {
+        "name": "variantId",
+        "label": "Variant ID",
+        "type": "text"
+    }
+]

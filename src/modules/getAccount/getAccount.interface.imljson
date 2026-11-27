@@ -1,0 +1,40 @@
+[
+    {
+        "name": "userId",
+        "label": "User ID",
+        "type": "text"
+    },
+    {
+        "name": "email",
+        "label": "Email",
+        "type": "text"
+    },
+    {
+        "name": "displayName",
+        "label": "Display Name",
+        "type": "text"
+    },
+    {
+        "name": "subscriptionTier",
+        "label": "Subscription Tier",
+        "type": "text"
+    },
+    {
+        "name": "subscriptionStatus",
+        "label": "Subscription Status",
+        "type": "text"
+    },
+    {
+        "name": "patPrefix",
+        "label": "Pat Prefix",
+        "type": "text"
+    },
+    {
+        "name": "scopes",
+        "label": "Scopes",
+        "type": "array",
+        "spec": {
+            "type": "text"
+        }
+    }
+]

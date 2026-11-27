@@ -1,0 +1,60 @@
+[
+    {
+        "name": "id",
+        "label": "Event ID",
+        "type": "text",
+        "help": "Same on every retry; dedupe on it."
+    },
+    {
+        "name": "type",
+        "label": "Event type",
+        "type": "text"
+    },
+    {
+        "name": "created",
+        "label": "Created",
+        "type": "date"
+    },
+    {
+        "name": "data",
+        "label": "Data",
+        "type": "collection",
+        "spec": [
+            {
+                "name": "returnId",
+                "label": "Return ID",
+                "type": "text"
+            },
+            {
+                "name": "orderId",
+                "label": "Order ID",
+                "type": "text"
+            },
+            {
+                "name": "purchaseId",
+                "label": "Purchase ID",
+                "type": "text"
+            },
+            {
+                "name": "platform",
+                "label": "Platform",
+                "type": "text"
+            },
+            {
+                "name": "reason",
+                "label": "Reason",
+                "type": "text"
+            },
+            {
+                "name": "outcome",
+                "label": "Outcome",
+                "type": "text"
+            },
+            {
+                "name": "refundedAmount",
+                "label": "Refunded Amount",
+                "type": "number"
+            }
+        ]
+    }
+]

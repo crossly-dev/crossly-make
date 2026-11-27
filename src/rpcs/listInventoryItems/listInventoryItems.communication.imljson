@@ -1,0 +1,20 @@
+{
+    "url": "/v1/inventory",
+    "method": "GET",
+    "qs": {
+        "limit": 100
+    },
+    "response": {
+        "iterate": "{{body.data}}",
+        "output": {
+            "label": "{{item.defaultTitle}}",
+            "value": "{{item.id}}"
+        }
+    },
+    "pagination": {
+        "qs": {
+            "page": "{{pagination.page}}"
+        },
+        "condition": "{{length(body.data) == 100}}"
+    }
+}

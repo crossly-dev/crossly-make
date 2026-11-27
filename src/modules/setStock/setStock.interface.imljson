@@ -1,0 +1,20 @@
+[
+    {
+        "name": "affected",
+        "label": "Affected",
+        "help": "Rows whose available stock actually changed.",
+        "type": "number"
+    },
+    {
+        "name": "skipped",
+        "label": "Skipped",
+        "help": "Ids that did not move. Either they were already at that number, or they\naren't this seller's. The two are deliberately not distinguished: telling\na caller \"that id isn't yours\" confirms the id exists.",
+        "type": "number"
+    },
+    {
+        "name": "bulkJobId",
+        "label": "Bulk Job ID",
+        "help": "Watchable job for the marketplace fan-out, when one was started.",
+        "type": "text"
+    }
+]

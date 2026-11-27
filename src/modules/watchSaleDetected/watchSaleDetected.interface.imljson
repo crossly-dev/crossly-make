@@ -1,0 +1,70 @@
+[
+    {
+        "name": "id",
+        "label": "Event ID",
+        "type": "text",
+        "help": "Same on every retry; dedupe on it."
+    },
+    {
+        "name": "type",
+        "label": "Event type",
+        "type": "text"
+    },
+    {
+        "name": "created",
+        "label": "Created",
+        "type": "date"
+    },
+    {
+        "name": "data",
+        "label": "Data",
+        "type": "collection",
+        "spec": [
+            {
+                "name": "saleId",
+                "label": "Sale ID",
+                "type": "text"
+            },
+            {
+                "name": "orderId",
+                "label": "Order ID",
+                "type": "text"
+            },
+            {
+                "name": "inventoryItemId",
+                "label": "Inventory Item ID",
+                "type": "text"
+            },
+            {
+                "name": "platform",
+                "label": "Platform",
+                "type": "text"
+            },
+            {
+                "name": "platformOrderId",
+                "label": "Platform Order ID",
+                "type": "text"
+            },
+            {
+                "name": "salePrice",
+                "label": "Sale Price",
+                "type": "number"
+            },
+            {
+                "name": "platformFee",
+                "label": "Platform Fee",
+                "type": "number"
+            },
+            {
+                "name": "netProfit",
+                "label": "Net Profit",
+                "type": "number"
+            },
+            {
+                "name": "detectedBy",
+                "label": "Detected By",
+                "type": "text"
+            }
+        ]
+    }
+]

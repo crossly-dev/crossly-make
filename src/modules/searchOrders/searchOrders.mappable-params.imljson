@@ -1,0 +1,123 @@
+[
+    {
+        "name": "status",
+        "label": "Status",
+        "type": "text",
+        "help": "e.g. needs_fulfillment, shipped, delivered, refunded, disputed."
+    },
+    {
+        "name": "platform",
+        "label": "Platform",
+        "type": "select",
+        "options": [
+            {
+                "label": "Poshmark",
+                "value": "poshmark"
+            },
+            {
+                "label": "Mercari",
+                "value": "mercari"
+            },
+            {
+                "label": "Depop",
+                "value": "depop"
+            },
+            {
+                "label": "Grailed",
+                "value": "grailed"
+            },
+            {
+                "label": "Vinted",
+                "value": "vinted"
+            },
+            {
+                "label": "Whatnot",
+                "value": "whatnot"
+            },
+            {
+                "label": "Vestiaire",
+                "value": "vestiaire"
+            },
+            {
+                "label": "Offerup",
+                "value": "offerup"
+            },
+            {
+                "label": "Facebook",
+                "value": "facebook"
+            },
+            {
+                "label": "Ebay",
+                "value": "ebay"
+            },
+            {
+                "label": "Etsy",
+                "value": "etsy"
+            },
+            {
+                "label": "Shopify",
+                "value": "shopify"
+            },
+            {
+                "label": "Amazon",
+                "value": "amazon"
+            },
+            {
+                "label": "Walmart",
+                "value": "walmart"
+            },
+            {
+                "label": "Curtsy",
+                "value": "curtsy"
+            }
+        ]
+    },
+    {
+        "name": "channel",
+        "label": "Channel",
+        "type": "select",
+        "options": [
+            {
+                "label": "Retail",
+                "value": "retail"
+            },
+            {
+                "label": "Wholesale",
+                "value": "wholesale"
+            },
+            {
+                "label": "Auction",
+                "value": "auction"
+            },
+            {
+                "label": "Live",
+                "value": "live"
+            },
+            {
+                "label": "World",
+                "value": "world"
+            },
+            {
+                "label": "Pos",
+                "value": "pos"
+            },
+            {
+                "label": "Rental",
+                "value": "rental"
+            }
+        ]
+    },
+    {
+        "name": "updatedSince",
+        "label": "Updated since",
+        "type": "date",
+        "help": "Only rows created or changed at or after this time (ISO 8601)."
+    },
+    {
+        "name": "limit",
+        "label": "Limit",
+        "type": "uinteger",
+        "default": 100,
+        "help": "Maximum number of records to return in one execution."
+    }
+]

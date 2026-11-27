@@ -1,0 +1,594 @@
+[
+    {
+        "name": "appShare",
+        "label": "App Share",
+        "type": "collection",
+        "spec": [
+            {
+                "name": "appName",
+                "label": "App Name",
+                "type": "text"
+            },
+            {
+                "name": "amount",
+                "label": "Amount",
+                "type": "number"
+            },
+            {
+                "name": "estimated",
+                "label": "Estimated",
+                "help": "True when no ledger row exists yet: the expected cut, not the taken one.",
+                "type": "boolean"
+            }
+        ]
+    },
+    {
+        "name": "trade",
+        "label": "Trade",
+        "type": "collection",
+        "spec": [
+            {
+                "name": "invoiceId",
+                "label": "Invoice ID",
+                "type": "text"
+            },
+            {
+                "name": "invoiceNumber",
+                "label": "Invoice Number",
+                "type": "text"
+            },
+            {
+                "name": "invoiceStatus",
+                "label": "Invoice Status",
+                "type": "text"
+            },
+            {
+                "name": "netDays",
+                "label": "Net Days",
+                "help": "Net days on the invoice; null = due on receipt.",
+                "type": "number"
+            },
+            {
+                "name": "dueAt",
+                "label": "Due At",
+                "type": "text"
+            },
+            {
+                "name": "totalCents",
+                "label": "Total Cents",
+                "type": "number"
+            },
+            {
+                "name": "amountPaidCents",
+                "label": "Amount Paid Cents",
+                "type": "number"
+            },
+            {
+                "name": "balanceCents",
+                "label": "Balance Cents",
+                "type": "number"
+            }
+        ]
+    },
+    {
+        "name": "salePrice",
+        "label": "Sale Price",
+        "help": "DOLLARS (numbers, as order.created sends them). null = not known (no sale row, or details pending).",
+        "type": "number"
+    },
+    {
+        "name": "platformFee",
+        "label": "Platform Fee",
+        "type": "number"
+    },
+    {
+        "name": "taxCollected",
+        "label": "Tax Collected",
+        "type": "number"
+    },
+    {
+        "name": "shippingCharged",
+        "label": "Shipping Charged",
+        "type": "number"
+    },
+    {
+        "name": "feeSource",
+        "label": "Fee Source",
+        "help": "'exact' (the marketplace's charged fee) | 'estimated'.",
+        "type": "text"
+    },
+    {
+        "name": "detailsPending",
+        "label": "Details Pending",
+        "type": "boolean"
+    },
+    {
+        "name": "sku",
+        "label": "SKU",
+        "help": "The listing's SKU (order.created `sku`).",
+        "type": "text"
+    },
+    {
+        "name": "quantity",
+        "label": "Quantity",
+        "help": "Units purchased in this order (default 1). Drives how many units the\nAvailable→Reserved→Sold state machine moves. See migration 0139.\nUnits on the order (order.created `quantity`).",
+        "type": "number"
+    },
+    {
+        "name": "lineItems",
+        "label": "Line Items",
+        "type": "array",
+        "spec": [
+            {
+                "name": "lineKey",
+                "label": "Line Key",
+                "type": "text"
+            },
+            {
+                "name": "listingId",
+                "label": "Listing ID",
+                "type": "text"
+            },
+            {
+                "name": "inventoryItemId",
+                "label": "Inventory Item ID",
+                "type": "text"
+            },
+            {
+                "name": "platformListingId",
+                "label": "Platform Listing ID",
+                "help": "The MARKETPLACE's listing id (eBay item id, Poshmark listing id, ...), not Crossly's.",
+                "type": "text"
+            },
+            {
+                "name": "sku",
+                "label": "SKU",
+                "help": "The variant SKU the marketplace reported, else the listing's SKU.",
+                "type": "text"
+            },
+            {
+                "name": "variantId",
+                "label": "Variant ID",
+                "type": "text"
+            },
+            {
+                "name": "quantity",
+                "label": "Quantity",
+                "type": "number"
+            },
+            {
+                "name": "unitPrice",
+                "label": "Unit Price",
+                "help": "DOLLARS per unit (salePrice / quantity, rounded to the cent).",
+                "type": "number"
+            },
+            {
+                "name": "total",
+                "label": "Total",
+                "help": "DOLLARS for the line: the sale price.",
+                "type": "number"
+            }
+        ]
+    },
+    {
+        "name": "id",
+        "label": "ID",
+        "type": "text"
+    },
+    {
+        "name": "userId",
+        "label": "User ID",
+        "type": "text"
+    },
+    {
+        "name": "inventoryItemId",
+        "label": "Inventory Item ID",
+        "type": "text"
+    },
+    {
+        "name": "listingId",
+        "label": "Listing ID",
+        "type": "text"
+    },
+    {
+        "name": "platformListingId",
+        "label": "Platform Listing ID",
+        "type": "text"
+    },
+    {
+        "name": "platform",
+        "label": "Platform",
+        "type": "text"
+    },
+    {
+        "name": "platformOrderId",
+        "label": "Platform Order ID",
+        "type": "text"
+    },
+    {
+        "name": "reportedByAppId",
+        "label": "Reported By App ID",
+        "help": "1066 (order relay): the developer app that reported this order through an\ninbound item.sold (FK oauth_apps.id ON DELETE SET NULL in SQL). Null for\nevery order Crossly detected itself. Read by action authority.",
+        "type": "text"
+    },
+    {
+        "name": "storefrontId",
+        "label": "Storefront ID",
+        "help": "Crossly orders only: the seller's storefront this sale came from.\nNull for every non-crossly platform. See db/schema/storefronts.ts.",
+        "type": "text"
+    },
+    {
+        "name": "buyerUsername",
+        "label": "Buyer Username",
+        "type": "text"
+    },
+    {
+        "name": "pickupPoint",
+        "label": "Pickup Point",
+        "help": "C8 (0448): the carrier location the parcel is held at — services/pickup-points.ts.",
+        "type": "collection"
+    },
+    {
+        "name": "consolidationId",
+        "label": "Consolidation ID",
+        "help": "D4 (0448): set when this seller ships to the consolidation hub, not the buyer — services/hub/.",
+        "type": "text"
+    },
+    {
+        "name": "dutiesCents",
+        "label": "Duties Cents",
+        "help": "X4 (0479): import duties + taxes + fees the buyer paid at checkout for this parcel (services/landed-cost/); the label ships DDP.",
+        "type": "number"
+    },
+    {
+        "name": "dutiesRefundedAt",
+        "label": "Duties Refunded At",
+        "help": "X4: refunded because the order never shipped.",
+        "type": "date"
+    },
+    {
+        "name": "status",
+        "label": "Status",
+        "type": "text"
+    },
+    {
+        "name": "salesChannel",
+        "label": "Sales Channel",
+        "help": "Where the sale happened, as distinct from which platform it was on.\n\nShopify POS orders arrive through the same Orders API as web orders,\nso before this they were detected as ordinary online sales and landed\nin `needs_fulfillment` — queued for a shipment that will never happen,\nbecause the customer ",
+        "type": "text"
+    },
+    {
+        "name": "channelLocationId",
+        "label": "Channel Location ID",
+        "help": "POS location that rang it up. Null for online sales.",
+        "type": "text"
+    },
+    {
+        "name": "channel",
+        "label": "Channel",
+        "help": "1121 — which BUSINESS channel sold it: retail | wholesale | auction | live | world | pos\n(@crosslister/shared/wholesale ORDER_CHANNELS). Orthogonal to `salesChannel` (online vs in person):\na wholesale order is usually online. Written at sale record time (sale/detect/order-write.ts).",
+        "type": "text"
+    },
+    {
+        "name": "invoiceId",
+        "label": "Invoice ID",
+        "help": "1121 — the on-account invoice this order was placed on (crossly_invoices.id).",
+        "type": "text"
+    },
+    {
+        "name": "buyerCompanyId",
+        "label": "Buyer Company ID",
+        "help": "1121 — the buyer company (W7 crossly_buyer_companies; no FK until that table exists).",
+        "type": "text"
+    },
+    {
+        "name": "packagePresetId",
+        "label": "Package Preset ID",
+        "type": "text"
+    },
+    {
+        "name": "carrier",
+        "label": "Carrier",
+        "type": "text"
+    },
+    {
+        "name": "service",
+        "label": "Service",
+        "type": "text"
+    },
+    {
+        "name": "trackingNumber",
+        "label": "Tracking Number",
+        "type": "text"
+    },
+    {
+        "name": "easypostShipmentId",
+        "label": "Easypost Shipment ID",
+        "type": "text"
+    },
+    {
+        "name": "easypostTrackerId",
+        "label": "Easypost Tracker ID",
+        "type": "text"
+    },
+    {
+        "name": "easypostRateId",
+        "label": "Easypost Rate ID",
+        "type": "text"
+    },
+    {
+        "name": "shippingLabelUrl",
+        "label": "Shipping Label URL",
+        "type": "text"
+    },
+    {
+        "name": "labelPurchasedAt",
+        "label": "Label Purchased At",
+        "type": "date"
+    },
+    {
+        "name": "shippedAt",
+        "label": "Shipped At",
+        "type": "date"
+    },
+    {
+        "name": "estimatedDelivery",
+        "label": "Estimated Delivery",
+        "type": "text"
+    },
+    {
+        "name": "deliveredAt",
+        "label": "Delivered At",
+        "type": "date"
+    },
+    {
+        "name": "carrierStatus",
+        "label": "Carrier Status",
+        "type": "text"
+    },
+    {
+        "name": "carrierStatusDetail",
+        "label": "Carrier Status Detail",
+        "type": "text"
+    },
+    {
+        "name": "trackingHistory",
+        "label": "Tracking History",
+        "help": "Every carrier scan, newest first (migration 0243).\n\nThe two columns above are the CURRENT state, overwritten on each\nrefresh. For a dispute that proves nothing: \"delivered\" with no date,\nno location and no chain of scans is a claim, not evidence. Shippo\nreturns the full history on every track call; ",
+        "type": "array",
+        "spec": [
+            {
+                "name": "status",
+                "label": "Status",
+                "type": "text"
+            },
+            {
+                "name": "statusDetails",
+                "label": "Status Details",
+                "type": "text"
+            },
+            {
+                "name": "statusDate",
+                "label": "Status Date",
+                "type": "text"
+            },
+            {
+                "name": "location",
+                "label": "Location",
+                "type": "text"
+            }
+        ]
+    },
+    {
+        "name": "deliveryLocation",
+        "label": "Delivery Location",
+        "help": "Where the carrier says it was left, when they say.",
+        "type": "text"
+    },
+    {
+        "name": "deliverySignature",
+        "label": "Delivery Signature",
+        "help": "Signature name, where the service captured one. Most residential\ndeliveries have none — absence is not evidence of non-delivery.",
+        "type": "text"
+    },
+    {
+        "name": "trackingSubmittedAt",
+        "label": "Tracking Submitted At",
+        "type": "date"
+    },
+    {
+        "name": "trackingSubmitStatus",
+        "label": "Tracking Submit Status",
+        "type": "text"
+    },
+    {
+        "name": "labelCost",
+        "label": "Label Cost",
+        "type": "text"
+    },
+    {
+        "name": "costOfGoods",
+        "label": "Cost Of Goods",
+        "type": "text"
+    },
+    {
+        "name": "requestedCarrier",
+        "label": "Requested Carrier",
+        "type": "text"
+    },
+    {
+        "name": "requestedService",
+        "label": "Requested Service",
+        "type": "text"
+    },
+    {
+        "name": "handlingTimeDays",
+        "label": "Handling Time Days",
+        "type": "number"
+    },
+    {
+        "name": "shipByAt",
+        "label": "Ship By At",
+        "type": "date"
+    },
+    {
+        "name": "shipByAlertedAt",
+        "label": "Ship By Alerted At",
+        "type": "date"
+    },
+    {
+        "name": "oversoldBy",
+        "label": "Oversold By",
+        "help": "Units this order could NOT be covered from stock — an oversell (0 =\nnormal). Set at detection by recordSale's shortfall; the seller must\ncancel or refund. See migration 0156.",
+        "type": "number"
+    },
+    {
+        "name": "lastStatusCheckAt",
+        "label": "Last Status Check At",
+        "help": "Last time this order's status was reconciled against the platform.\nNULL = never. Drives the targeted sweeper for orders that fall off\npage 1 of the sold-list walk. See migration 0157.",
+        "type": "date"
+    },
+    {
+        "name": "lastChatCheckAt",
+        "label": "Last Chat Check At",
+        "help": "Last time this order's platform CHAT thread was pulled. NULL = never.\nSeparate from lastStatusCheckAt because the cadences differ by an order\nof magnitude — a buyer question needs answering in minutes, a status\nreconcile can wait an hour. See migration 0158.",
+        "type": "date"
+    },
+    {
+        "name": "isDisputed",
+        "label": "Is Disputed",
+        "type": "boolean"
+    },
+    {
+        "name": "disputeReason",
+        "label": "Dispute Reason",
+        "type": "text"
+    },
+    {
+        "name": "disputePlatformCaseId",
+        "label": "Dispute Platform Case ID",
+        "type": "text"
+    },
+    {
+        "name": "disputeResolvedAt",
+        "label": "Dispute Resolved At",
+        "type": "date"
+    },
+    {
+        "name": "refundAmount",
+        "label": "Refund Amount",
+        "type": "text"
+    },
+    {
+        "name": "refundReason",
+        "label": "Refund Reason",
+        "type": "text"
+    },
+    {
+        "name": "refundPlatformId",
+        "label": "Refund Platform ID",
+        "type": "text"
+    },
+    {
+        "name": "refundedAt",
+        "label": "Refunded At",
+        "type": "date"
+    },
+    {
+        "name": "cancelledAt",
+        "label": "Cancelled At",
+        "type": "date"
+    },
+    {
+        "name": "cancellationReason",
+        "label": "Cancellation Reason",
+        "type": "text"
+    },
+    {
+        "name": "notes",
+        "label": "Notes",
+        "type": "text"
+    },
+    {
+        "name": "arrivalConditionRequestedAt",
+        "label": "Arrival Condition Requested At",
+        "help": "The arrival-condition ask, recorded on the ORDER rather than read off\nthe seller's toggle at review time. The seller can flip that toggle\nlater; what a reviewer needs is what was asked of THIS buyer on THIS\ndelivery — including that they were asked and declined.",
+        "type": "date"
+    },
+    {
+        "name": "arrivalConditionSubmittedAt",
+        "label": "Arrival Condition Submitted At",
+        "type": "date"
+    },
+    {
+        "name": "arrivalConditionDeclinedAt",
+        "label": "Arrival Condition Declined At",
+        "type": "date"
+    },
+    {
+        "name": "deliveryPhotoUrl",
+        "label": "Delivery Photo URL",
+        "help": "The courier's proof-of-delivery photo, when one can be obtained.\nThird-party provenance, which makes it the strongest seal frame we can\nget — see services/evidence/delivery-photo.ts.",
+        "type": "text"
+    },
+    {
+        "name": "deliveryPhotoSource",
+        "label": "Delivery Photo Source",
+        "help": "Where it came from: 'carrier_api:ups' | 'trackified' | 'platform:<p>' | 'pasted' | 'uploaded' (shared delivery-photo-source.ts).",
+        "type": "text"
+    },
+    {
+        "name": "purchaseOrderRef",
+        "label": "Purchase Order Ref",
+        "help": "The buyer's OWN purchase-order reference.\n\nA trade buyer's accounts department reconciles on their number, not\nours. An order without it is one somebody has to chase by hand, which is\nthe difference between getting paid on day 30 and day 75.",
+        "type": "text"
+    },
+    {
+        "name": "arrivalConditionPhotos",
+        "label": "Arrival Condition Photos",
+        "help": "Buyer's arrival photos. Always read as a set, for one delivery.",
+        "type": "array",
+        "spec": {
+            "type": "text"
+        }
+    },
+    {
+        "name": "buyerEmail",
+        "label": "Buyer Email",
+        "type": "text"
+    },
+    {
+        "name": "fulfillmentMethod",
+        "label": "Fulfillment Method",
+        "help": "`'ship'` | `'pickup'` | `'mixed'` — a DERIVED summary of this order's\nlines, for reads that only need the headline.\n\nThe authority is `crossly_order_items.fulfillment_method`: a buyer can\ncollect part of one seller's order and have the rest posted, so the\norder-level value is 'mixed' whenever its li",
+        "type": "text"
+    },
+    {
+        "name": "source",
+        "label": "Source",
+        "help": "1074 — 'email' = the sale was found by the email monitor, not reported by the platform: the order is\nincomplete (no buyer address, label or confirmed fees) until the platform reports it. NULL = platform-reported.",
+        "type": "text"
+    },
+    {
+        "name": "platformConfirmedAt",
+        "label": "Platform Confirmed At",
+        "help": "1074 — when the platform itself reported this email-found order (same order id). Clears the banner.",
+        "type": "date"
+    },
+    {
+        "name": "createdAt",
+        "label": "Created At",
+        "type": "date"
+    },
+    {
+        "name": "updatedAt",
+        "label": "Updated At",
+        "type": "date"
+    },
+    {
+        "name": "deletedAt",
+        "label": "Deleted At",
+        "help": "Soft-delete tombstone for bulk-delete on /orders. UI list +\ncount queries filter WHERE deleted_at IS NULL.",
+        "type": "date"
+    }
+]

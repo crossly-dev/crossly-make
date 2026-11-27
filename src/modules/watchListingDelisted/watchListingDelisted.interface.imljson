@@ -1,0 +1,50 @@
+[
+    {
+        "name": "id",
+        "label": "Event ID",
+        "type": "text",
+        "help": "Same on every retry; dedupe on it."
+    },
+    {
+        "name": "type",
+        "label": "Event type",
+        "type": "text"
+    },
+    {
+        "name": "created",
+        "label": "Created",
+        "type": "date"
+    },
+    {
+        "name": "data",
+        "label": "Data",
+        "type": "collection",
+        "spec": [
+            {
+                "name": "listingId",
+                "label": "Listing ID",
+                "type": "text"
+            },
+            {
+                "name": "platformListingDbId",
+                "label": "Platform Listing Db ID",
+                "type": "text"
+            },
+            {
+                "name": "platform",
+                "label": "Platform",
+                "type": "text"
+            },
+            {
+                "name": "reason",
+                "label": "Reason",
+                "type": "text"
+            },
+            {
+                "name": "source",
+                "label": "Source",
+                "type": "text"
+            }
+        ]
+    }
+]

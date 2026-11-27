@@ -1,0 +1,8 @@
+{
+    "url": "/v1/inventory/bulk-quantity",
+    "method": "POST",
+    "body": "{{parameters}}",
+    "response": {
+        "output": "{{body}}"
+    }
+}

@@ -1,0 +1,382 @@
+[
+    {
+        "name": "id",
+        "label": "ID",
+        "type": "text"
+    },
+    {
+        "name": "brand",
+        "label": "Brand",
+        "type": "text"
+    },
+    {
+        "name": "createdAt",
+        "label": "Created At",
+        "type": "date"
+    },
+    {
+        "name": "updatedAt",
+        "label": "Updated At",
+        "type": "date"
+    },
+    {
+        "name": "userId",
+        "label": "User ID",
+        "type": "text"
+    },
+    {
+        "name": "status",
+        "label": "Status",
+        "type": "text"
+    },
+    {
+        "name": "notes",
+        "label": "Notes",
+        "type": "text"
+    },
+    {
+        "name": "source",
+        "label": "Source",
+        "type": "text"
+    },
+    {
+        "name": "sku",
+        "label": "SKU",
+        "type": "text"
+    },
+    {
+        "name": "quantity",
+        "label": "Quantity",
+        "type": "number"
+    },
+    {
+        "name": "quantityAvailable",
+        "label": "Quantity Available",
+        "type": "number"
+    },
+    {
+        "name": "quantityReserved",
+        "label": "Quantity Reserved",
+        "type": "number"
+    },
+    {
+        "name": "wholesaleReserve",
+        "label": "Wholesale Reserve",
+        "type": "number"
+    },
+    {
+        "name": "quantitySold",
+        "label": "Quantity Sold",
+        "type": "number"
+    },
+    {
+        "name": "originalPrice",
+        "label": "Original Price",
+        "type": "text"
+    },
+    {
+        "name": "condition",
+        "label": "Condition",
+        "type": "text"
+    },
+    {
+        "name": "size",
+        "label": "Size",
+        "type": "text"
+    },
+    {
+        "name": "material",
+        "label": "Material",
+        "type": "text"
+    },
+    {
+        "name": "style",
+        "label": "Style",
+        "type": "text"
+    },
+    {
+        "name": "pattern",
+        "label": "Pattern",
+        "type": "text"
+    },
+    {
+        "name": "department",
+        "label": "Department",
+        "type": "text"
+    },
+    {
+        "name": "gender",
+        "label": "Gender",
+        "type": "text"
+    },
+    {
+        "name": "itemType",
+        "label": "Item Type",
+        "type": "text"
+    },
+    {
+        "name": "sizeSystem",
+        "label": "Size System",
+        "type": "text"
+    },
+    {
+        "name": "color",
+        "label": "Color",
+        "type": "array",
+        "spec": {
+            "type": "text"
+        }
+    },
+    {
+        "name": "defaultTitle",
+        "label": "Default Title",
+        "type": "text"
+    },
+    {
+        "name": "images",
+        "label": "Images",
+        "type": "array",
+        "spec": {
+            "type": "text"
+        }
+    },
+    {
+        "name": "videoUrl",
+        "label": "Video URL",
+        "type": "text"
+    },
+    {
+        "name": "provenanceReceiptId",
+        "label": "Provenance Receipt ID",
+        "type": "text"
+    },
+    {
+        "name": "tags",
+        "label": "Tags",
+        "type": "array",
+        "spec": {
+            "type": "text"
+        }
+    },
+    {
+        "name": "labels",
+        "label": "Labels",
+        "type": "array",
+        "spec": {
+            "type": "text"
+        }
+    },
+    {
+        "name": "customLabel",
+        "label": "Custom Label",
+        "type": "text"
+    },
+    {
+        "name": "warehouseLocation",
+        "label": "Warehouse Location",
+        "type": "text"
+    },
+    {
+        "name": "storageBin",
+        "label": "Storage Bin",
+        "type": "text"
+    },
+    {
+        "name": "storageNote",
+        "label": "Storage Note",
+        "type": "text"
+    },
+    {
+        "name": "marketSkuId",
+        "label": "Market SKU ID",
+        "type": "text"
+    },
+    {
+        "name": "marketVariantId",
+        "label": "Market Variant ID",
+        "type": "text"
+    },
+    {
+        "name": "gradeKey",
+        "label": "Grade Key",
+        "type": "text"
+    },
+    {
+        "name": "vaultSellFrom",
+        "label": "Vault Sell From",
+        "type": "text"
+    },
+    {
+        "name": "grading",
+        "label": "Grading",
+        "type": "collection",
+        "spec": [
+            {
+                "name": "graderSlug",
+                "label": "Grader Slug",
+                "type": "text"
+            },
+            {
+                "name": "grade",
+                "label": "Grade",
+                "help": "As the grader writes it: '10', '9.8', 'MS-65'.",
+                "type": "text"
+            },
+            {
+                "name": "qualifier",
+                "label": "Qualifier",
+                "type": "text"
+            },
+            {
+                "name": "sealGrade",
+                "label": "Seal Grade",
+                "help": "Second axis on a `dual` scale — WATA's seal grade.",
+                "type": "text"
+            },
+            {
+                "name": "certNumber",
+                "label": "Cert Number",
+                "type": "text"
+            },
+            {
+                "name": "gradeKey",
+                "label": "Grade Key",
+                "help": "Derived. Never assign by hand — call `gradeKey()`.",
+                "type": "text"
+            },
+            {
+                "name": "verifiedAt",
+                "label": "Verified At",
+                "type": "text"
+            }
+        ]
+    },
+    {
+        "name": "firstListedAt",
+        "label": "First Listed At",
+        "type": "date"
+    },
+    {
+        "name": "includeTaxInLanded",
+        "label": "Include Tax In Landed",
+        "type": "boolean"
+    },
+    {
+        "name": "costBasisCents",
+        "label": "Cost Basis Cents",
+        "type": "number"
+    },
+    {
+        "name": "supplier",
+        "label": "Supplier",
+        "type": "collection",
+        "spec": [
+            {
+                "name": "name",
+                "label": "Name",
+                "help": "e.g. \"walmart\", \"amazon\", \"acme-wholesale\".",
+                "type": "text"
+            },
+            {
+                "name": "kind",
+                "label": "Kind",
+                "help": "retailer (sells to consumers) or wholesale (distributor/manufacturer). Undeclared reads as retailer.",
+                "type": "text"
+            },
+            {
+                "name": "productUrl",
+                "label": "Product URL",
+                "type": "text"
+            },
+            {
+                "name": "productId",
+                "label": "Product ID",
+                "type": "text"
+            },
+            {
+                "name": "sku",
+                "label": "SKU",
+                "type": "text"
+            },
+            {
+                "name": "handlingTimeDays",
+                "label": "Handling Time Days",
+                "help": "Business days from order to the supplier shipping it.",
+                "type": "number"
+            },
+            {
+                "name": "shipFromRegion",
+                "label": "Ship From Region",
+                "help": "Where the supplier ships from: ISO 3166 country, optionally with a region (\"US\", \"US-CA\", \"CN\").",
+                "type": "text"
+            }
+        ]
+    },
+    {
+        "name": "priceFloorCents",
+        "label": "Price Floor Cents",
+        "type": "number"
+    },
+    {
+        "name": "floorIsNet",
+        "label": "Floor Is Net",
+        "type": "boolean"
+    },
+    {
+        "name": "acquiredAt",
+        "label": "Acquired At",
+        "type": "date"
+    },
+    {
+        "name": "acquiredSource",
+        "label": "Acquired Source",
+        "type": "text"
+    },
+    {
+        "name": "weightLb",
+        "label": "Weight Lb",
+        "type": "text"
+    },
+    {
+        "name": "weightOz",
+        "label": "Weight Oz",
+        "type": "text"
+    },
+    {
+        "name": "dimensionLIn",
+        "label": "Dimension LIn",
+        "type": "text"
+    },
+    {
+        "name": "dimensionWIn",
+        "label": "Dimension WIn",
+        "type": "text"
+    },
+    {
+        "name": "dimensionHIn",
+        "label": "Dimension HIn",
+        "type": "text"
+    },
+    {
+        "name": "allowanceAppId",
+        "label": "Allowance App ID",
+        "type": "text"
+    },
+    {
+        "name": "category",
+        "label": "Category",
+        "type": "collection",
+        "spec": [
+            {
+                "name": "main",
+                "label": "Main",
+                "type": "text"
+            },
+            {
+                "name": "sub",
+                "label": "Sub",
+                "type": "text"
+            }
+        ]
+    }
+]

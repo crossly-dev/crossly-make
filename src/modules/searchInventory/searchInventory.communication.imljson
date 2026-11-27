@@ -1,0 +1,23 @@
+{
+    "url": "/v1/inventory",
+    "method": "GET",
+    "qs": {
+        "limit": 100,
+        "status": "{{parameters.status}}",
+        "sku": "{{parameters.sku}}",
+        "platforms": "{{parameters.platforms}}",
+        "platformMode": "{{parameters.platformMode}}",
+        "updatedSince": "{{parameters.updatedSince}}"
+    },
+    "response": {
+        "iterate": "{{body.data}}",
+        "output": "{{item}}",
+        "limit": "{{parameters.limit}}"
+    },
+    "pagination": {
+        "qs": {
+            "page": "{{pagination.page}}"
+        },
+        "condition": "{{length(body.data) == 100}}"
+    }
+}

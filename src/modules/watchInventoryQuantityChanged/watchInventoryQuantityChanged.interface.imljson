@@ -1,0 +1,85 @@
+[
+    {
+        "name": "id",
+        "label": "Event ID",
+        "type": "text",
+        "help": "Same on every retry; dedupe on it."
+    },
+    {
+        "name": "type",
+        "label": "Event type",
+        "type": "text"
+    },
+    {
+        "name": "created",
+        "label": "Created",
+        "type": "date"
+    },
+    {
+        "name": "data",
+        "label": "Data",
+        "type": "collection",
+        "spec": [
+            {
+                "name": "inventoryItemId",
+                "label": "Inventory Item ID",
+                "type": "text"
+            },
+            {
+                "name": "sku",
+                "label": "SKU",
+                "type": "text"
+            },
+            {
+                "name": "quantity",
+                "label": "Quantity",
+                "type": "number"
+            },
+            {
+                "name": "quantityAvailable",
+                "label": "Quantity Available",
+                "type": "number"
+            },
+            {
+                "name": "quantityReserved",
+                "label": "Quantity Reserved",
+                "type": "number"
+            },
+            {
+                "name": "quantitySold",
+                "label": "Quantity Sold",
+                "type": "number"
+            },
+            {
+                "name": "soldOut",
+                "label": "Sold Out",
+                "type": "boolean"
+            },
+            {
+                "name": "reason",
+                "label": "Reason",
+                "type": "text"
+            },
+            {
+                "name": "orderId",
+                "label": "Order ID",
+                "type": "text"
+            },
+            {
+                "name": "saleId",
+                "label": "Sale ID",
+                "type": "text"
+            },
+            {
+                "name": "platform",
+                "label": "Platform",
+                "type": "text"
+            },
+            {
+                "name": "changedAt",
+                "label": "Changed At",
+                "type": "date"
+            }
+        ]
+    }
+]

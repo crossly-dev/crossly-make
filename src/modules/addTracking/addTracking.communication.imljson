@@ -1,0 +1,8 @@
+{
+    "url": "/v1/orders/{{parameters.id}}/tracking",
+    "method": "POST",
+    "body": "{{omit(parameters, 'id')}}",
+    "response": {
+        "output": "{{body}}"
+    }
+}

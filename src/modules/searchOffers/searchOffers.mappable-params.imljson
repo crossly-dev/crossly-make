@@ -1,0 +1,40 @@
+[
+    {
+        "name": "status",
+        "label": "Status",
+        "type": "select",
+        "options": [
+            {
+                "label": "Pending",
+                "value": "pending"
+            },
+            {
+                "label": "Accepted",
+                "value": "accepted"
+            },
+            {
+                "label": "Declined",
+                "value": "declined"
+            },
+            {
+                "label": "Countered",
+                "value": "countered"
+            },
+            {
+                "label": "Expired",
+                "value": "expired"
+            },
+            {
+                "label": "Withdrawn",
+                "value": "withdrawn"
+            }
+        ]
+    },
+    {
+        "name": "limit",
+        "label": "Limit",
+        "type": "uinteger",
+        "default": 100,
+        "help": "Maximum number of records to return in one execution."
+    }
+]

@@ -1,0 +1,19 @@
+[
+    {
+        "name": "jobs",
+        "label": "Jobs",
+        "type": "array",
+        "spec": [
+            {
+                "name": "platform",
+                "label": "Platform",
+                "type": "text"
+            },
+            {
+                "name": "jobId",
+                "label": "Job ID",
+                "type": "text"
+            }
+        ]
+    }
+]

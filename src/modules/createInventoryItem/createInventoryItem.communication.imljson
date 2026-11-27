@@ -1,0 +1,8 @@
+{
+    "url": "/v1/inventory",
+    "method": "POST",
+    "body": "{{parameters}}",
+    "response": {
+        "output": "{{body}}"
+    }
+}

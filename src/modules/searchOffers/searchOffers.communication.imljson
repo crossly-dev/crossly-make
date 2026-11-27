@@ -1,0 +1,13 @@
+{
+    "url": "/v1/offers",
+    "method": "GET",
+    "qs": {
+        "status": "{{parameters.status}}",
+        "limit": "{{parameters.limit}}"
+    },
+    "response": {
+        "iterate": "{{body.offers}}",
+        "output": "{{item}}",
+        "limit": "{{parameters.limit}}"
+    }
+}

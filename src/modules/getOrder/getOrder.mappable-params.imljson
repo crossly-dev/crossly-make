@@ -1,0 +1,10 @@
+[
+    {
+        "name": "id",
+        "label": "Order",
+        "type": "select",
+        "required": true,
+        "options": "rpc://listOrders",
+        "help": "The Crossly order ID (UUID)."
+    }
+]

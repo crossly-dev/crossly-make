@@ -1,0 +1,10 @@
+[
+    {
+        "name": "id",
+        "label": "Listing",
+        "type": "select",
+        "required": true,
+        "options": "rpc://listListings",
+        "help": "The Crossly listing ID (UUID)."
+    }
+]

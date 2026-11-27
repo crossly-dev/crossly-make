@@ -1,0 +1,10 @@
+{
+    "url": "/v1/listings/{{parameters.id}}",
+    "method": "DELETE",
+    "qs": {
+        "platforms": "{{parameters.platforms}}"
+    },
+    "response": {
+        "output": "{{body}}"
+    }
+}

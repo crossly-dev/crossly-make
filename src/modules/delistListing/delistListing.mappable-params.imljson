@@ -1,0 +1,16 @@
+[
+    {
+        "name": "id",
+        "label": "Listing",
+        "type": "select",
+        "required": true,
+        "options": "rpc://listListings",
+        "help": "The Crossly listing ID (UUID)."
+    },
+    {
+        "name": "platforms",
+        "label": "Only these platforms",
+        "type": "text",
+        "help": "Comma-separated platform IDs, e.g. \"poshmark,mercari\". Leave empty to delist everywhere."
+    }
+]

@@ -1,0 +1,7 @@
+[
+    {
+        "name": "jobId",
+        "label": "Job ID",
+        "type": "text"
+    }
+]

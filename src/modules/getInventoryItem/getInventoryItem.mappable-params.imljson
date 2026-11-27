@@ -1,0 +1,10 @@
+[
+    {
+        "name": "id",
+        "label": "Inventory item",
+        "type": "select",
+        "required": true,
+        "options": "rpc://listInventoryItems",
+        "help": "The inventory item ID (UUID)."
+    }
+]

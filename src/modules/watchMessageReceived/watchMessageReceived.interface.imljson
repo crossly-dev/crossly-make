@@ -1,0 +1,45 @@
+[
+    {
+        "name": "id",
+        "label": "Event ID",
+        "type": "text",
+        "help": "Same on every retry; dedupe on it."
+    },
+    {
+        "name": "type",
+        "label": "Event type",
+        "type": "text"
+    },
+    {
+        "name": "created",
+        "label": "Created",
+        "type": "date"
+    },
+    {
+        "name": "data",
+        "label": "Data",
+        "type": "collection",
+        "spec": [
+            {
+                "name": "conversationId",
+                "label": "Conversation ID",
+                "type": "text"
+            },
+            {
+                "name": "platform",
+                "label": "Platform",
+                "type": "text"
+            },
+            {
+                "name": "buyerUsername",
+                "label": "Buyer Username",
+                "type": "text"
+            },
+            {
+                "name": "messageBody",
+                "label": "Message Body",
+                "type": "text"
+            }
+        ]
+    }
+]

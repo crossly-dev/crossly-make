@@ -1,0 +1,45 @@
+[
+    {
+        "name": "id",
+        "label": "Event ID",
+        "type": "text",
+        "help": "Same on every retry; dedupe on it."
+    },
+    {
+        "name": "type",
+        "label": "Event type",
+        "type": "text"
+    },
+    {
+        "name": "created",
+        "label": "Created",
+        "type": "date"
+    },
+    {
+        "name": "data",
+        "label": "Data",
+        "type": "collection",
+        "spec": [
+            {
+                "name": "listingId",
+                "label": "Listing ID",
+                "type": "text"
+            },
+            {
+                "name": "oldPrice",
+                "label": "Old Price",
+                "type": "number"
+            },
+            {
+                "name": "newPrice",
+                "label": "New Price",
+                "type": "number"
+            },
+            {
+                "name": "changedAt",
+                "label": "Changed At",
+                "type": "date"
+            }
+        ]
+    }
+]

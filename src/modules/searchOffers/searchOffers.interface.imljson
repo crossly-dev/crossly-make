@@ -1,0 +1,64 @@
+[
+    {
+        "name": "id",
+        "label": "ID",
+        "type": "text"
+    },
+    {
+        "name": "status",
+        "label": "Status",
+        "type": "text"
+    },
+    {
+        "name": "amountCents",
+        "label": "Amount Cents",
+        "type": "number"
+    },
+    {
+        "name": "listedTotalCents",
+        "label": "Listed Total Cents",
+        "help": "Asking total when the offer was made — what the buyer responded to.",
+        "type": "number"
+    },
+    {
+        "name": "isBundle",
+        "label": "Is Bundle",
+        "type": "boolean"
+    },
+    {
+        "name": "items",
+        "label": "Items",
+        "type": "array"
+    },
+    {
+        "name": "message",
+        "label": "Message",
+        "type": "text"
+    },
+    {
+        "name": "parentOfferId",
+        "label": "Parent Offer ID",
+        "type": "text"
+    },
+    {
+        "name": "expiresAt",
+        "label": "Expires At",
+        "type": "date"
+    },
+    {
+        "name": "decidedAt",
+        "label": "Decided At",
+        "type": "date"
+    },
+    {
+        "name": "consumedAt",
+        "label": "Consumed At",
+        "help": "Set once an accepted offer has actually been paid for.",
+        "type": "date"
+    },
+    {
+        "name": "createdAt",
+        "label": "Created At",
+        "type": "date"
+    }
+]

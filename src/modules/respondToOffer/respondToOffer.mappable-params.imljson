@@ -1,0 +1,38 @@
+[
+    {
+        "name": "id",
+        "label": "Offer",
+        "type": "select",
+        "required": true,
+        "options": "rpc://listPendingOffers",
+        "help": "The offer ID (UUID)."
+    },
+    {
+        "name": "action",
+        "label": "Action",
+        "type": "select",
+        "required": true,
+        "options": [
+            {
+                "label": "Accept",
+                "value": "accept"
+            },
+            {
+                "label": "Decline",
+                "value": "decline"
+            },
+            {
+                "label": "Counter",
+                "value": "counter",
+                "nested": [
+                    {
+                        "name": "counterCents",
+                        "label": "Counter amount (cents)",
+                        "type": "uinteger",
+                        "required": true
+                    }
+                ]
+            }
+        ]
+    }
+]

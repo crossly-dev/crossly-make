@@ -1,0 +1,188 @@
+[
+    {
+        "name": "platforms",
+        "label": "Platforms",
+        "type": "select",
+        "multiple": true,
+        "required": true,
+        "options": [
+            {
+                "label": "Poshmark",
+                "value": "poshmark"
+            },
+            {
+                "label": "Mercari",
+                "value": "mercari"
+            },
+            {
+                "label": "Depop",
+                "value": "depop"
+            },
+            {
+                "label": "Grailed",
+                "value": "grailed"
+            },
+            {
+                "label": "Vinted",
+                "value": "vinted"
+            },
+            {
+                "label": "Whatnot",
+                "value": "whatnot"
+            },
+            {
+                "label": "Vestiaire",
+                "value": "vestiaire"
+            },
+            {
+                "label": "Offerup",
+                "value": "offerup"
+            },
+            {
+                "label": "Facebook",
+                "value": "facebook"
+            },
+            {
+                "label": "Ebay",
+                "value": "ebay"
+            },
+            {
+                "label": "Etsy",
+                "value": "etsy"
+            },
+            {
+                "label": "Shopify",
+                "value": "shopify"
+            },
+            {
+                "label": "Amazon",
+                "value": "amazon"
+            },
+            {
+                "label": "Walmart",
+                "value": "walmart"
+            },
+            {
+                "label": "Curtsy",
+                "value": "curtsy"
+            }
+        ],
+        "help": "Marketplace IDs. Only platforms you have connected in Crossly will publish."
+    },
+    {
+        "name": "inventoryItemId",
+        "label": "Inventory item",
+        "type": "select",
+        "options": "rpc://listInventoryItems",
+        "help": "Recommended: the listing inherits the item defaults and sales cascade to it."
+    },
+    {
+        "name": "data",
+        "label": "Listing fields",
+        "type": "collection",
+        "required": true,
+        "spec": [
+            {
+                "name": "title",
+                "label": "Title",
+                "type": "text"
+            },
+            {
+                "name": "description",
+                "label": "Description",
+                "type": "text",
+                "multiline": true
+            },
+            {
+                "name": "price",
+                "label": "Price",
+                "type": "number",
+                "help": "Listing price in your currency (dollars, not cents)."
+            },
+            {
+                "name": "images",
+                "label": "Images",
+                "type": "array",
+                "spec": {
+                    "type": "url",
+                    "label": "Image URL"
+                },
+                "help": "HTTPS image URLs; the first is the primary photo."
+            },
+            {
+                "name": "condition",
+                "label": "Condition",
+                "type": "select",
+                "options": [
+                    {
+                        "label": "New with tags",
+                        "value": "new_with_tags"
+                    },
+                    {
+                        "label": "New without tags",
+                        "value": "new_without_tags"
+                    },
+                    {
+                        "label": "Like new",
+                        "value": "like_new"
+                    },
+                    {
+                        "label": "Good used",
+                        "value": "good_used"
+                    },
+                    {
+                        "label": "Fair",
+                        "value": "fair"
+                    }
+                ]
+            },
+            {
+                "name": "brand",
+                "label": "Brand",
+                "type": "text"
+            },
+            {
+                "name": "size",
+                "label": "Size",
+                "type": "text"
+            },
+            {
+                "name": "sku",
+                "label": "SKU",
+                "type": "text"
+            },
+            {
+                "name": "tags",
+                "label": "Tags",
+                "type": "array",
+                "spec": {
+                    "type": "text",
+                    "label": "Tag"
+                }
+            },
+            {
+                "name": "weightLb",
+                "label": "Package weight (lb)",
+                "type": "number"
+            },
+            {
+                "name": "weightOz",
+                "label": "Package weight (oz)",
+                "type": "number"
+            }
+        ],
+        "help": "Merged on top of the inventory item defaults."
+    },
+    {
+        "name": "createInventoryItem",
+        "label": "Also create the inventory item",
+        "type": "boolean",
+        "help": "With no inventory item selected, create one from the listing fields."
+    },
+    {
+        "name": "clientReferenceId",
+        "label": "Client reference ID",
+        "type": "text",
+        "help": "Your own ID (<=100 chars). Repeating it returns the existing listing instead of creating a duplicate."
+    }
+]

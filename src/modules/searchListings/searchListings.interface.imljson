@@ -1,0 +1,420 @@
+[
+    {
+        "name": "aiMedia",
+        "label": "Ai Media",
+        "type": "boolean"
+    },
+    {
+        "name": "aiMediaDetected",
+        "label": "Ai Media Detected",
+        "type": "boolean"
+    },
+    {
+        "name": "pricing",
+        "label": "Pricing",
+        "type": "collection",
+        "spec": [
+            {
+                "name": "avgAsking",
+                "label": "Avg Asking",
+                "type": "collection"
+            },
+            {
+                "name": "avgSale",
+                "label": "Avg Sale",
+                "type": "collection"
+            }
+        ]
+    },
+    {
+        "name": "id",
+        "label": "ID",
+        "type": "text"
+    },
+    {
+        "name": "brand",
+        "label": "Brand",
+        "type": "text"
+    },
+    {
+        "name": "name",
+        "label": "Name",
+        "type": "text"
+    },
+    {
+        "name": "createdAt",
+        "label": "Created At",
+        "type": "date"
+    },
+    {
+        "name": "updatedAt",
+        "label": "Updated At",
+        "type": "date"
+    },
+    {
+        "name": "userId",
+        "label": "User ID",
+        "type": "text"
+    },
+    {
+        "name": "description",
+        "label": "Description",
+        "type": "text"
+    },
+    {
+        "name": "status",
+        "label": "Status",
+        "type": "text"
+    },
+    {
+        "name": "source",
+        "label": "Source",
+        "type": "text"
+    },
+    {
+        "name": "sku",
+        "label": "SKU",
+        "type": "text"
+    },
+    {
+        "name": "quantity",
+        "label": "Quantity",
+        "type": "number"
+    },
+    {
+        "name": "quantityAvailable",
+        "label": "Quantity Available",
+        "type": "number"
+    },
+    {
+        "name": "condition",
+        "label": "Condition",
+        "type": "text"
+    },
+    {
+        "name": "size",
+        "label": "Size",
+        "type": "text"
+    },
+    {
+        "name": "material",
+        "label": "Material",
+        "type": "text"
+    },
+    {
+        "name": "style",
+        "label": "Style",
+        "type": "text"
+    },
+    {
+        "name": "pattern",
+        "label": "Pattern",
+        "type": "text"
+    },
+    {
+        "name": "department",
+        "label": "Department",
+        "type": "text"
+    },
+    {
+        "name": "gender",
+        "label": "Gender",
+        "type": "text"
+    },
+    {
+        "name": "itemType",
+        "label": "Item Type",
+        "type": "text"
+    },
+    {
+        "name": "sizeSystem",
+        "label": "Size System",
+        "type": "text"
+    },
+    {
+        "name": "color",
+        "label": "Color",
+        "type": "array",
+        "spec": {
+            "type": "text"
+        }
+    },
+    {
+        "name": "images",
+        "label": "Images",
+        "type": "array",
+        "spec": {
+            "type": "text"
+        }
+    },
+    {
+        "name": "videoUrl",
+        "label": "Video URL",
+        "type": "text"
+    },
+    {
+        "name": "tags",
+        "label": "Tags",
+        "type": "array",
+        "spec": {
+            "type": "text"
+        }
+    },
+    {
+        "name": "gradeKey",
+        "label": "Grade Key",
+        "type": "text"
+    },
+    {
+        "name": "grading",
+        "label": "Grading",
+        "type": "collection",
+        "spec": [
+            {
+                "name": "graderSlug",
+                "label": "Grader Slug",
+                "type": "text"
+            },
+            {
+                "name": "grade",
+                "label": "Grade",
+                "help": "As the grader writes it: '10', '9.8', 'MS-65'.",
+                "type": "text"
+            },
+            {
+                "name": "qualifier",
+                "label": "Qualifier",
+                "type": "text"
+            },
+            {
+                "name": "sealGrade",
+                "label": "Seal Grade",
+                "help": "Second axis on a `dual` scale — WATA's seal grade.",
+                "type": "text"
+            },
+            {
+                "name": "certNumber",
+                "label": "Cert Number",
+                "type": "text"
+            },
+            {
+                "name": "gradeKey",
+                "label": "Grade Key",
+                "help": "Derived. Never assign by hand — call `gradeKey()`.",
+                "type": "text"
+            },
+            {
+                "name": "verifiedAt",
+                "label": "Verified At",
+                "type": "text"
+            }
+        ]
+    },
+    {
+        "name": "priceFloorCents",
+        "label": "Price Floor Cents",
+        "type": "number"
+    },
+    {
+        "name": "floorIsNet",
+        "label": "Floor Is Net",
+        "type": "boolean"
+    },
+    {
+        "name": "weightLb",
+        "label": "Weight Lb",
+        "type": "text"
+    },
+    {
+        "name": "weightOz",
+        "label": "Weight Oz",
+        "type": "text"
+    },
+    {
+        "name": "dimensionLIn",
+        "label": "Dimension LIn",
+        "type": "text"
+    },
+    {
+        "name": "dimensionWIn",
+        "label": "Dimension WIn",
+        "type": "text"
+    },
+    {
+        "name": "dimensionHIn",
+        "label": "Dimension HIn",
+        "type": "text"
+    },
+    {
+        "name": "title",
+        "label": "Title",
+        "type": "text"
+    },
+    {
+        "name": "descriptionHtml",
+        "label": "Description Html",
+        "type": "text"
+    },
+    {
+        "name": "price",
+        "label": "Price",
+        "type": "text"
+    },
+    {
+        "name": "currency",
+        "label": "Currency",
+        "type": "text"
+    },
+    {
+        "name": "aiMediaUrls",
+        "label": "Ai Media Urls",
+        "type": "array",
+        "spec": {
+            "type": "text"
+        }
+    },
+    {
+        "name": "aiMediaDeclared",
+        "label": "Ai Media Declared",
+        "type": "boolean"
+    },
+    {
+        "name": "aiMediaDetectedUrls",
+        "label": "Ai Media Detected Urls",
+        "type": "array",
+        "spec": {
+            "type": "text"
+        }
+    },
+    {
+        "name": "isDigital",
+        "label": "Is Digital",
+        "type": "boolean"
+    },
+    {
+        "name": "publishAt",
+        "label": "Publish At",
+        "type": "date"
+    },
+    {
+        "name": "scheduledPlatforms",
+        "label": "Scheduled Platforms",
+        "type": "array",
+        "spec": {
+            "type": "text"
+        }
+    },
+    {
+        "name": "parentListingId",
+        "label": "Parent Listing ID",
+        "type": "text"
+    },
+    {
+        "name": "groupKind",
+        "label": "Group Kind",
+        "type": "text"
+    },
+    {
+        "name": "isBundle",
+        "label": "Is Bundle",
+        "type": "boolean"
+    },
+    {
+        "name": "automationAssignedRuleIds",
+        "label": "Automation Assigned Rule Ids",
+        "type": "array",
+        "spec": {
+            "type": "text"
+        }
+    },
+    {
+        "name": "automationBlockedRuleIds",
+        "label": "Automation Blocked Rule Ids",
+        "type": "array",
+        "spec": {
+            "type": "text"
+        }
+    },
+    {
+        "name": "automationAssignedChainIds",
+        "label": "Automation Assigned Chain Ids",
+        "type": "array",
+        "spec": {
+            "type": "text"
+        }
+    },
+    {
+        "name": "automationBlockedChainIds",
+        "label": "Automation Blocked Chain Ids",
+        "type": "array",
+        "spec": {
+            "type": "text"
+        }
+    },
+    {
+        "name": "workflowBlockedIds",
+        "label": "Workflow Blocked Ids",
+        "type": "array",
+        "spec": {
+            "type": "text"
+        }
+    },
+    {
+        "name": "workflowAssignedIds",
+        "label": "Workflow Assigned Ids",
+        "type": "array",
+        "spec": {
+            "type": "text"
+        }
+    },
+    {
+        "name": "hsCode",
+        "label": "Hs Code",
+        "type": "text"
+    },
+    {
+        "name": "countryOfOrigin",
+        "label": "Country Of Origin",
+        "type": "text"
+    },
+    {
+        "name": "delistedAt",
+        "label": "Delisted At",
+        "type": "date"
+    },
+    {
+        "name": "soldAt",
+        "label": "Sold At",
+        "type": "date"
+    },
+    {
+        "name": "ebayAttributesEnrichedAt",
+        "label": "Ebay Attributes Enriched At",
+        "type": "date"
+    },
+    {
+        "name": "duplicateOfListingId",
+        "label": "Duplicate Of Listing ID",
+        "type": "text"
+    },
+    {
+        "name": "clientDraftId",
+        "label": "Client Draft ID",
+        "type": "text"
+    },
+    {
+        "name": "attributedOauthAppId",
+        "label": "Attributed Oauth App ID",
+        "type": "text"
+    },
+    {
+        "name": "attributedGrantId",
+        "label": "Attributed Grant ID",
+        "type": "text"
+    },
+    {
+        "name": "quotaBucket",
+        "label": "Quota Bucket",
+        "type": "text"
+    }
+]

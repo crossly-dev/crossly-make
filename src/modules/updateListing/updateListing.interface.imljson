@@ -1,0 +1,52 @@
+[
+    {
+        "name": "warnings",
+        "label": "Warnings",
+        "type": "array",
+        "spec": [
+            {
+                "name": "code",
+                "label": "Code",
+                "help": "`description_truncated`: the HTML description ends mid-tag or unbalanced (lib/description-view.ts).",
+                "type": "text"
+            },
+            {
+                "name": "aspect",
+                "label": "Aspect",
+                "type": "text"
+            },
+            {
+                "name": "field",
+                "label": "Field",
+                "type": "text"
+            },
+            {
+                "name": "message",
+                "label": "Message",
+                "type": "text"
+            }
+        ]
+    },
+    {
+        "name": "jobs",
+        "label": "Jobs",
+        "type": "array",
+        "spec": [
+            {
+                "name": "platform",
+                "label": "Platform",
+                "type": "text"
+            },
+            {
+                "name": "jobId",
+                "label": "Job ID",
+                "type": "text"
+            },
+            {
+                "name": "marketplaceId",
+                "label": "Marketplace ID",
+                "type": "text"
+            }
+        ]
+    }
+]

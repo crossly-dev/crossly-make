@@ -1,0 +1,22 @@
+{
+    "url": "/v1/orders",
+    "method": "GET",
+    "qs": {
+        "limit": 100,
+        "status": "{{parameters.status}}",
+        "platform": "{{parameters.platform}}",
+        "channel": "{{parameters.channel}}",
+        "updatedSince": "{{parameters.updatedSince}}"
+    },
+    "response": {
+        "iterate": "{{body.data}}",
+        "output": "{{item}}",
+        "limit": "{{parameters.limit}}"
+    },
+    "pagination": {
+        "qs": {
+            "page": "{{pagination.page}}"
+        },
+        "condition": "{{length(body.data) == 100}}"
+    }
+}

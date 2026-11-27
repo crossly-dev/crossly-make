@@ -1,0 +1,117 @@
+[
+    {
+        "name": "id",
+        "label": "Event ID",
+        "type": "text",
+        "help": "Same on every retry; dedupe on it."
+    },
+    {
+        "name": "type",
+        "label": "Event type",
+        "type": "text"
+    },
+    {
+        "name": "created",
+        "label": "Created",
+        "type": "date"
+    },
+    {
+        "name": "data",
+        "label": "Data",
+        "type": "collection",
+        "spec": [
+            {
+                "name": "orderId",
+                "label": "Order ID",
+                "type": "text"
+            },
+            {
+                "name": "saleId",
+                "label": "Sale ID",
+                "type": "text"
+            },
+            {
+                "name": "platform",
+                "label": "Platform",
+                "type": "text"
+            },
+            {
+                "name": "platformOrderId",
+                "label": "Platform Order ID",
+                "type": "text"
+            },
+            {
+                "name": "listingId",
+                "label": "Listing ID",
+                "type": "text"
+            },
+            {
+                "name": "inventoryItemId",
+                "label": "Inventory Item ID",
+                "type": "text"
+            },
+            {
+                "name": "quantity",
+                "label": "Quantity",
+                "type": "number"
+            },
+            {
+                "name": "buyerName",
+                "label": "Buyer Name",
+                "type": "text"
+            },
+            {
+                "name": "buyerPhone",
+                "label": "Buyer Phone",
+                "type": "text"
+            },
+            {
+                "name": "buyerAddress",
+                "label": "Buyer Address",
+                "type": "collection",
+                "spec": [
+                    {
+                        "name": "name",
+                        "label": "Name",
+                        "type": "text"
+                    },
+                    {
+                        "name": "line1",
+                        "label": "Line1",
+                        "type": "text"
+                    },
+                    {
+                        "name": "city",
+                        "label": "City",
+                        "type": "text"
+                    },
+                    {
+                        "name": "state",
+                        "label": "State",
+                        "type": "text"
+                    },
+                    {
+                        "name": "zip",
+                        "label": "Zip",
+                        "type": "text"
+                    },
+                    {
+                        "name": "country",
+                        "label": "Country",
+                        "type": "text"
+                    }
+                ]
+            },
+            {
+                "name": "addressPending",
+                "label": "Address Pending",
+                "type": "boolean"
+            },
+            {
+                "name": "timestamp",
+                "label": "Timestamp",
+                "type": "date"
+            }
+        ]
+    }
+]

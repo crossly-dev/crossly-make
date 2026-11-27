@@ -1,0 +1,46 @@
+{
+    "baseUrl": "https://crossly.net/api",
+    "headers": {
+        "Authorization": "Bearer {{connection.apiKey}}",
+        "User-Agent": "crossly-make/0.1.0"
+    },
+    "response": {
+        "error": {
+            "400": {
+                "type": "DataError",
+                "message": "[400] {{body.error.code}}: {{body.error.message}}"
+            },
+            "401": {
+                "type": "InvalidAccessTokenError",
+                "message": "[401] {{body.error.code}}: {{body.error.message}}"
+            },
+            "403": {
+                "type": "InvalidAccessTokenError",
+                "message": "[403] {{body.error.code}}: {{body.error.message}}"
+            },
+            "404": {
+                "type": "DataError",
+                "message": "[404] {{body.error.code}}: {{body.error.message}}"
+            },
+            "409": {
+                "type": "DataError",
+                "message": "[409] {{body.error.code}}: {{body.error.message}}"
+            },
+            "422": {
+                "type": "DataError",
+                "message": "[422] {{body.error.code}}: {{body.error.message}}"
+            },
+            "429": {
+                "type": "RateLimitError",
+                "message": "[429] {{body.error.code}}: {{body.error.message}} Retry after {{headers[\"retry-after\"]}}s."
+            },
+            "type": "RuntimeError",
+            "message": "[{{statusCode}}] {{ifempty(body.error.code, \"error\")}}: {{ifempty(body.error.message, body)}} (correlationId {{body.correlationId}})"
+        }
+    },
+    "log": {
+        "sanitize": [
+            "request.headers.authorization"
+        ]
+    }
+}

@@ -1,0 +1,21 @@
+{
+    "url": "https://crossly.net/api/v1/me",
+    "method": "GET",
+    "headers": {
+        "Authorization": "Bearer {{parameters.apiKey}}"
+    },
+    "response": {
+        "metadata": {
+            "type": "email",
+            "value": "{{body.email}}"
+        },
+        "error": {
+            "message": "[{{statusCode}}] {{ifempty(body.error.message, \"Invalid Personal Access Token\")}}"
+        }
+    },
+    "log": {
+        "sanitize": [
+            "request.headers.authorization"
+        ]
+    }
+}

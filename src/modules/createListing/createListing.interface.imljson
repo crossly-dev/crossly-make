@@ -1,0 +1,99 @@
+[
+    {
+        "name": "listing",
+        "label": "Listing",
+        "type": "collection",
+        "spec": [
+            {
+                "name": "id",
+                "label": "ID",
+                "type": "text"
+            }
+        ]
+    },
+    {
+        "name": "jobs",
+        "label": "Jobs",
+        "help": "One dispatched crosspost job per accepted platform.",
+        "type": "array",
+        "spec": [
+            {
+                "name": "platform",
+                "label": "Platform",
+                "type": "text"
+            },
+            {
+                "name": "jobId",
+                "label": "Job ID",
+                "type": "text"
+            }
+        ]
+    },
+    {
+        "name": "skipped",
+        "label": "Skipped",
+        "help": "Platforms not dispatched, and why (category gate, dropship_not_allowed_on_platform, a dispatch\nrefusal such as validation_error \"Add a weight before listing\", ...). The listing itself was created.",
+        "type": "array",
+        "spec": [
+            {
+                "name": "platform",
+                "label": "Platform",
+                "type": "text"
+            },
+            {
+                "name": "reason",
+                "label": "Reason",
+                "type": "text"
+            },
+            {
+                "name": "code",
+                "label": "Code",
+                "type": "text"
+            }
+        ]
+    },
+    {
+        "name": "bulkJobId",
+        "label": "Bulk Job ID",
+        "type": "text"
+    },
+    {
+        "name": "clientReferenceId",
+        "label": "Client Reference ID",
+        "type": "text"
+    },
+    {
+        "name": "existing",
+        "label": "Existing",
+        "type": "boolean"
+    },
+    {
+        "name": "warnings",
+        "label": "Warnings",
+        "help": "Soft item-specifics problems (strictItemSpecifics off) and eBay fields accepted but mapped or ignored.",
+        "type": "array",
+        "spec": [
+            {
+                "name": "code",
+                "label": "Code",
+                "help": "`description_truncated`: the HTML description ends mid-tag or unbalanced (lib/description-view.ts).",
+                "type": "text"
+            },
+            {
+                "name": "aspect",
+                "label": "Aspect",
+                "type": "text"
+            },
+            {
+                "name": "field",
+                "label": "Field",
+                "type": "text"
+            },
+            {
+                "name": "message",
+                "label": "Message",
+                "type": "text"
+            }
+        ]
+    }
+]

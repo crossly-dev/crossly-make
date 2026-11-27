@@ -1,0 +1,8 @@
+{
+    "url": "/v1/listings/{{parameters.id}}",
+    "method": "PATCH",
+    "body": "{{omit(parameters, 'id')}}",
+    "response": {
+        "output": "{{body}}"
+    }
+}

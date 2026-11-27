@@ -1,0 +1,8 @@
+{
+    "url": "/v1/offers/{{parameters.id}}/respond",
+    "method": "POST",
+    "body": "{{omit(parameters, 'id')}}",
+    "response": {
+        "output": "{{body}}"
+    }
+}

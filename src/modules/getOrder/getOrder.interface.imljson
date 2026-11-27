@@ -1,0 +1,573 @@
+[
+    {
+        "name": "appShare",
+        "label": "App Share",
+        "type": "collection",
+        "spec": [
+            {
+                "name": "appName",
+                "label": "App Name",
+                "type": "text"
+            },
+            {
+                "name": "amount",
+                "label": "Amount",
+                "type": "number"
+            },
+            {
+                "name": "estimated",
+                "label": "Estimated",
+                "help": "True when no ledger row exists yet: the expected cut, not the taken one.",
+                "type": "boolean"
+            }
+        ]
+    },
+    {
+        "name": "carrierTracking",
+        "label": "Carrier Tracking",
+        "type": "text"
+    },
+    {
+        "name": "trade",
+        "label": "Trade",
+        "type": "collection",
+        "spec": [
+            {
+                "name": "invoiceId",
+                "label": "Invoice ID",
+                "type": "text"
+            },
+            {
+                "name": "invoiceNumber",
+                "label": "Invoice Number",
+                "type": "text"
+            },
+            {
+                "name": "invoiceStatus",
+                "label": "Invoice Status",
+                "type": "text"
+            },
+            {
+                "name": "netDays",
+                "label": "Net Days",
+                "help": "Net days on the invoice; null = due on receipt.",
+                "type": "number"
+            },
+            {
+                "name": "dueAt",
+                "label": "Due At",
+                "type": "text"
+            },
+            {
+                "name": "totalCents",
+                "label": "Total Cents",
+                "type": "number"
+            },
+            {
+                "name": "amountPaidCents",
+                "label": "Amount Paid Cents",
+                "type": "number"
+            },
+            {
+                "name": "balanceCents",
+                "label": "Balance Cents",
+                "type": "number"
+            }
+        ]
+    },
+    {
+        "name": "salePrice",
+        "label": "Sale Price",
+        "help": "DOLLARS (numbers, as order.created sends them). null = not known (no sale row, or details pending).",
+        "type": "number"
+    },
+    {
+        "name": "platformFee",
+        "label": "Platform Fee",
+        "type": "number"
+    },
+    {
+        "name": "taxCollected",
+        "label": "Tax Collected",
+        "type": "number"
+    },
+    {
+        "name": "shippingCharged",
+        "label": "Shipping Charged",
+        "type": "number"
+    },
+    {
+        "name": "feeSource",
+        "label": "Fee Source",
+        "help": "'exact' (the marketplace's charged fee) | 'estimated'.",
+        "type": "text"
+    },
+    {
+        "name": "detailsPending",
+        "label": "Details Pending",
+        "type": "boolean"
+    },
+    {
+        "name": "sku",
+        "label": "SKU",
+        "help": "The listing's SKU (order.created `sku`).",
+        "type": "text"
+    },
+    {
+        "name": "quantity",
+        "label": "Quantity",
+        "help": "Units on the order (order.created `quantity`).",
+        "type": "number"
+    },
+    {
+        "name": "lineItems",
+        "label": "Line Items",
+        "type": "array",
+        "spec": [
+            {
+                "name": "lineKey",
+                "label": "Line Key",
+                "type": "text"
+            },
+            {
+                "name": "listingId",
+                "label": "Listing ID",
+                "type": "text"
+            },
+            {
+                "name": "inventoryItemId",
+                "label": "Inventory Item ID",
+                "type": "text"
+            },
+            {
+                "name": "platformListingId",
+                "label": "Platform Listing ID",
+                "help": "The MARKETPLACE's listing id (eBay item id, Poshmark listing id, ...), not Crossly's.",
+                "type": "text"
+            },
+            {
+                "name": "sku",
+                "label": "SKU",
+                "help": "The variant SKU the marketplace reported, else the listing's SKU.",
+                "type": "text"
+            },
+            {
+                "name": "variantId",
+                "label": "Variant ID",
+                "type": "text"
+            },
+            {
+                "name": "quantity",
+                "label": "Quantity",
+                "type": "number"
+            },
+            {
+                "name": "unitPrice",
+                "label": "Unit Price",
+                "help": "DOLLARS per unit (salePrice / quantity, rounded to the cent).",
+                "type": "number"
+            },
+            {
+                "name": "total",
+                "label": "Total",
+                "help": "DOLLARS for the line: the sale price.",
+                "type": "number"
+            }
+        ]
+    },
+    {
+        "name": "id",
+        "label": "ID",
+        "type": "text"
+    },
+    {
+        "name": "createdAt",
+        "label": "Created At",
+        "type": "date"
+    },
+    {
+        "name": "updatedAt",
+        "label": "Updated At",
+        "type": "date"
+    },
+    {
+        "name": "userId",
+        "label": "User ID",
+        "type": "text"
+    },
+    {
+        "name": "platform",
+        "label": "Platform",
+        "type": "text"
+    },
+    {
+        "name": "status",
+        "label": "Status",
+        "type": "text"
+    },
+    {
+        "name": "notes",
+        "label": "Notes",
+        "type": "text"
+    },
+    {
+        "name": "source",
+        "label": "Source",
+        "type": "text"
+    },
+    {
+        "name": "inventoryItemId",
+        "label": "Inventory Item ID",
+        "type": "text"
+    },
+    {
+        "name": "listingId",
+        "label": "Listing ID",
+        "type": "text"
+    },
+    {
+        "name": "platformListingId",
+        "label": "Platform Listing ID",
+        "type": "text"
+    },
+    {
+        "name": "storefrontId",
+        "label": "Storefront ID",
+        "type": "text"
+    },
+    {
+        "name": "handlingTimeDays",
+        "label": "Handling Time Days",
+        "type": "number"
+    },
+    {
+        "name": "platformOrderId",
+        "label": "Platform Order ID",
+        "type": "text"
+    },
+    {
+        "name": "reportedByAppId",
+        "label": "Reported By App ID",
+        "type": "text"
+    },
+    {
+        "name": "buyerUsername",
+        "label": "Buyer Username",
+        "type": "text"
+    },
+    {
+        "name": "pickupPoint",
+        "label": "Pickup Point",
+        "type": "collection"
+    },
+    {
+        "name": "consolidationId",
+        "label": "Consolidation ID",
+        "type": "text"
+    },
+    {
+        "name": "dutiesCents",
+        "label": "Duties Cents",
+        "type": "number"
+    },
+    {
+        "name": "dutiesRefundedAt",
+        "label": "Duties Refunded At",
+        "type": "date"
+    },
+    {
+        "name": "salesChannel",
+        "label": "Sales Channel",
+        "type": "text"
+    },
+    {
+        "name": "channelLocationId",
+        "label": "Channel Location ID",
+        "type": "text"
+    },
+    {
+        "name": "channel",
+        "label": "Channel",
+        "type": "text"
+    },
+    {
+        "name": "invoiceId",
+        "label": "Invoice ID",
+        "type": "text"
+    },
+    {
+        "name": "buyerCompanyId",
+        "label": "Buyer Company ID",
+        "type": "text"
+    },
+    {
+        "name": "packagePresetId",
+        "label": "Package Preset ID",
+        "type": "text"
+    },
+    {
+        "name": "carrier",
+        "label": "Carrier",
+        "type": "text"
+    },
+    {
+        "name": "service",
+        "label": "Service",
+        "type": "text"
+    },
+    {
+        "name": "trackingNumber",
+        "label": "Tracking Number",
+        "type": "text"
+    },
+    {
+        "name": "easypostShipmentId",
+        "label": "Easypost Shipment ID",
+        "type": "text"
+    },
+    {
+        "name": "easypostTrackerId",
+        "label": "Easypost Tracker ID",
+        "type": "text"
+    },
+    {
+        "name": "easypostRateId",
+        "label": "Easypost Rate ID",
+        "type": "text"
+    },
+    {
+        "name": "shippingLabelUrl",
+        "label": "Shipping Label URL",
+        "type": "text"
+    },
+    {
+        "name": "labelPurchasedAt",
+        "label": "Label Purchased At",
+        "type": "date"
+    },
+    {
+        "name": "shippedAt",
+        "label": "Shipped At",
+        "type": "date"
+    },
+    {
+        "name": "estimatedDelivery",
+        "label": "Estimated Delivery",
+        "type": "text"
+    },
+    {
+        "name": "deliveredAt",
+        "label": "Delivered At",
+        "type": "date"
+    },
+    {
+        "name": "carrierStatus",
+        "label": "Carrier Status",
+        "type": "text"
+    },
+    {
+        "name": "carrierStatusDetail",
+        "label": "Carrier Status Detail",
+        "type": "text"
+    },
+    {
+        "name": "trackingHistory",
+        "label": "Tracking History",
+        "type": "array",
+        "spec": [
+            {
+                "name": "status",
+                "label": "Status",
+                "type": "text"
+            },
+            {
+                "name": "statusDetails",
+                "label": "Status Details",
+                "type": "text"
+            },
+            {
+                "name": "statusDate",
+                "label": "Status Date",
+                "type": "text"
+            },
+            {
+                "name": "location",
+                "label": "Location",
+                "type": "text"
+            }
+        ]
+    },
+    {
+        "name": "deliveryLocation",
+        "label": "Delivery Location",
+        "type": "text"
+    },
+    {
+        "name": "deliverySignature",
+        "label": "Delivery Signature",
+        "type": "text"
+    },
+    {
+        "name": "trackingSubmittedAt",
+        "label": "Tracking Submitted At",
+        "type": "date"
+    },
+    {
+        "name": "trackingSubmitStatus",
+        "label": "Tracking Submit Status",
+        "type": "text"
+    },
+    {
+        "name": "labelCost",
+        "label": "Label Cost",
+        "type": "text"
+    },
+    {
+        "name": "costOfGoods",
+        "label": "Cost Of Goods",
+        "type": "text"
+    },
+    {
+        "name": "requestedCarrier",
+        "label": "Requested Carrier",
+        "type": "text"
+    },
+    {
+        "name": "requestedService",
+        "label": "Requested Service",
+        "type": "text"
+    },
+    {
+        "name": "shipByAt",
+        "label": "Ship By At",
+        "type": "date"
+    },
+    {
+        "name": "shipByAlertedAt",
+        "label": "Ship By Alerted At",
+        "type": "date"
+    },
+    {
+        "name": "oversoldBy",
+        "label": "Oversold By",
+        "type": "number"
+    },
+    {
+        "name": "lastStatusCheckAt",
+        "label": "Last Status Check At",
+        "type": "date"
+    },
+    {
+        "name": "lastChatCheckAt",
+        "label": "Last Chat Check At",
+        "type": "date"
+    },
+    {
+        "name": "isDisputed",
+        "label": "Is Disputed",
+        "type": "boolean"
+    },
+    {
+        "name": "disputeReason",
+        "label": "Dispute Reason",
+        "type": "text"
+    },
+    {
+        "name": "disputePlatformCaseId",
+        "label": "Dispute Platform Case ID",
+        "type": "text"
+    },
+    {
+        "name": "disputeResolvedAt",
+        "label": "Dispute Resolved At",
+        "type": "date"
+    },
+    {
+        "name": "refundAmount",
+        "label": "Refund Amount",
+        "type": "text"
+    },
+    {
+        "name": "refundReason",
+        "label": "Refund Reason",
+        "type": "text"
+    },
+    {
+        "name": "refundPlatformId",
+        "label": "Refund Platform ID",
+        "type": "text"
+    },
+    {
+        "name": "refundedAt",
+        "label": "Refunded At",
+        "type": "date"
+    },
+    {
+        "name": "cancelledAt",
+        "label": "Cancelled At",
+        "type": "date"
+    },
+    {
+        "name": "cancellationReason",
+        "label": "Cancellation Reason",
+        "type": "text"
+    },
+    {
+        "name": "arrivalConditionRequestedAt",
+        "label": "Arrival Condition Requested At",
+        "type": "date"
+    },
+    {
+        "name": "arrivalConditionSubmittedAt",
+        "label": "Arrival Condition Submitted At",
+        "type": "date"
+    },
+    {
+        "name": "arrivalConditionDeclinedAt",
+        "label": "Arrival Condition Declined At",
+        "type": "date"
+    },
+    {
+        "name": "deliveryPhotoUrl",
+        "label": "Delivery Photo URL",
+        "type": "text"
+    },
+    {
+        "name": "deliveryPhotoSource",
+        "label": "Delivery Photo Source",
+        "type": "text"
+    },
+    {
+        "name": "purchaseOrderRef",
+        "label": "Purchase Order Ref",
+        "type": "text"
+    },
+    {
+        "name": "arrivalConditionPhotos",
+        "label": "Arrival Condition Photos",
+        "type": "array",
+        "spec": {
+            "type": "text"
+        }
+    },
+    {
+        "name": "buyerEmail",
+        "label": "Buyer Email",
+        "type": "text"
+    },
+    {
+        "name": "fulfillmentMethod",
+        "label": "Fulfillment Method",
+        "type": "text"
+    },
+    {
+        "name": "platformConfirmedAt",
+        "label": "Platform Confirmed At",
+        "type": "date"
+    },
+    {
+        "name": "deletedAt",
+        "label": "Deleted At",
+        "type": "date"
+    }
+]

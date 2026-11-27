@@ -1,0 +1,863 @@
+[
+    {
+        "name": "id",
+        "label": "ID",
+        "type": "text"
+    },
+    {
+        "name": "brand",
+        "label": "Brand",
+        "type": "text"
+    },
+    {
+        "name": "createdAt",
+        "label": "Created At",
+        "type": "date"
+    },
+    {
+        "name": "updatedAt",
+        "label": "Updated At",
+        "type": "date"
+    },
+    {
+        "name": "userId",
+        "label": "User ID",
+        "type": "text"
+    },
+    {
+        "name": "status",
+        "label": "Status",
+        "type": "text"
+    },
+    {
+        "name": "notes",
+        "label": "Notes",
+        "type": "text"
+    },
+    {
+        "name": "source",
+        "label": "Source",
+        "type": "text"
+    },
+    {
+        "name": "sku",
+        "label": "SKU",
+        "type": "text"
+    },
+    {
+        "name": "quantity",
+        "label": "Quantity",
+        "type": "number"
+    },
+    {
+        "name": "quantityAvailable",
+        "label": "Quantity Available",
+        "type": "number"
+    },
+    {
+        "name": "quantityReserved",
+        "label": "Quantity Reserved",
+        "type": "number"
+    },
+    {
+        "name": "wholesaleReserve",
+        "label": "Wholesale Reserve",
+        "type": "number"
+    },
+    {
+        "name": "quantitySold",
+        "label": "Quantity Sold",
+        "type": "number"
+    },
+    {
+        "name": "originalPrice",
+        "label": "Original Price",
+        "type": "text"
+    },
+    {
+        "name": "condition",
+        "label": "Condition",
+        "type": "text"
+    },
+    {
+        "name": "size",
+        "label": "Size",
+        "type": "text"
+    },
+    {
+        "name": "material",
+        "label": "Material",
+        "type": "text"
+    },
+    {
+        "name": "style",
+        "label": "Style",
+        "type": "text"
+    },
+    {
+        "name": "pattern",
+        "label": "Pattern",
+        "type": "text"
+    },
+    {
+        "name": "department",
+        "label": "Department",
+        "type": "text"
+    },
+    {
+        "name": "gender",
+        "label": "Gender",
+        "type": "text"
+    },
+    {
+        "name": "itemType",
+        "label": "Item Type",
+        "type": "text"
+    },
+    {
+        "name": "sizeSystem",
+        "label": "Size System",
+        "type": "text"
+    },
+    {
+        "name": "color",
+        "label": "Color",
+        "type": "array",
+        "spec": {
+            "type": "text"
+        }
+    },
+    {
+        "name": "defaultTitle",
+        "label": "Default Title",
+        "type": "text"
+    },
+    {
+        "name": "images",
+        "label": "Images",
+        "type": "array",
+        "spec": {
+            "type": "text"
+        }
+    },
+    {
+        "name": "videoUrl",
+        "label": "Video URL",
+        "type": "text"
+    },
+    {
+        "name": "provenanceReceiptId",
+        "label": "Provenance Receipt ID",
+        "type": "text"
+    },
+    {
+        "name": "tags",
+        "label": "Tags",
+        "type": "array",
+        "spec": {
+            "type": "text"
+        }
+    },
+    {
+        "name": "labels",
+        "label": "Labels",
+        "type": "array",
+        "spec": {
+            "type": "text"
+        }
+    },
+    {
+        "name": "customLabel",
+        "label": "Custom Label",
+        "type": "text"
+    },
+    {
+        "name": "warehouseLocation",
+        "label": "Warehouse Location",
+        "type": "text"
+    },
+    {
+        "name": "storageBin",
+        "label": "Storage Bin",
+        "type": "text"
+    },
+    {
+        "name": "storageNote",
+        "label": "Storage Note",
+        "type": "text"
+    },
+    {
+        "name": "marketSkuId",
+        "label": "Market SKU ID",
+        "type": "text"
+    },
+    {
+        "name": "marketVariantId",
+        "label": "Market Variant ID",
+        "type": "text"
+    },
+    {
+        "name": "gradeKey",
+        "label": "Grade Key",
+        "type": "text"
+    },
+    {
+        "name": "vaultSellFrom",
+        "label": "Vault Sell From",
+        "type": "text"
+    },
+    {
+        "name": "grading",
+        "label": "Grading",
+        "type": "collection",
+        "spec": [
+            {
+                "name": "graderSlug",
+                "label": "Grader Slug",
+                "type": "text"
+            },
+            {
+                "name": "grade",
+                "label": "Grade",
+                "help": "As the grader writes it: '10', '9.8', 'MS-65'.",
+                "type": "text"
+            },
+            {
+                "name": "qualifier",
+                "label": "Qualifier",
+                "type": "text"
+            },
+            {
+                "name": "sealGrade",
+                "label": "Seal Grade",
+                "help": "Second axis on a `dual` scale — WATA's seal grade.",
+                "type": "text"
+            },
+            {
+                "name": "certNumber",
+                "label": "Cert Number",
+                "type": "text"
+            },
+            {
+                "name": "gradeKey",
+                "label": "Grade Key",
+                "help": "Derived. Never assign by hand — call `gradeKey()`.",
+                "type": "text"
+            },
+            {
+                "name": "verifiedAt",
+                "label": "Verified At",
+                "type": "text"
+            }
+        ]
+    },
+    {
+        "name": "firstListedAt",
+        "label": "First Listed At",
+        "type": "date"
+    },
+    {
+        "name": "includeTaxInLanded",
+        "label": "Include Tax In Landed",
+        "type": "boolean"
+    },
+    {
+        "name": "costBasisCents",
+        "label": "Cost Basis Cents",
+        "type": "number"
+    },
+    {
+        "name": "supplier",
+        "label": "Supplier",
+        "type": "collection",
+        "spec": [
+            {
+                "name": "name",
+                "label": "Name",
+                "help": "e.g. \"walmart\", \"amazon\", \"acme-wholesale\".",
+                "type": "text"
+            },
+            {
+                "name": "kind",
+                "label": "Kind",
+                "help": "retailer (sells to consumers) or wholesale (distributor/manufacturer). Undeclared reads as retailer.",
+                "type": "text"
+            },
+            {
+                "name": "productUrl",
+                "label": "Product URL",
+                "type": "text"
+            },
+            {
+                "name": "productId",
+                "label": "Product ID",
+                "type": "text"
+            },
+            {
+                "name": "sku",
+                "label": "SKU",
+                "type": "text"
+            },
+            {
+                "name": "handlingTimeDays",
+                "label": "Handling Time Days",
+                "help": "Business days from order to the supplier shipping it.",
+                "type": "number"
+            },
+            {
+                "name": "shipFromRegion",
+                "label": "Ship From Region",
+                "help": "Where the supplier ships from: ISO 3166 country, optionally with a region (\"US\", \"US-CA\", \"CN\").",
+                "type": "text"
+            }
+        ]
+    },
+    {
+        "name": "priceFloorCents",
+        "label": "Price Floor Cents",
+        "type": "number"
+    },
+    {
+        "name": "floorIsNet",
+        "label": "Floor Is Net",
+        "type": "boolean"
+    },
+    {
+        "name": "acquiredAt",
+        "label": "Acquired At",
+        "type": "date"
+    },
+    {
+        "name": "acquiredSource",
+        "label": "Acquired Source",
+        "type": "text"
+    },
+    {
+        "name": "weightLb",
+        "label": "Weight Lb",
+        "type": "text"
+    },
+    {
+        "name": "weightOz",
+        "label": "Weight Oz",
+        "type": "text"
+    },
+    {
+        "name": "dimensionLIn",
+        "label": "Dimension LIn",
+        "type": "text"
+    },
+    {
+        "name": "dimensionWIn",
+        "label": "Dimension WIn",
+        "type": "text"
+    },
+    {
+        "name": "dimensionHIn",
+        "label": "Dimension HIn",
+        "type": "text"
+    },
+    {
+        "name": "allowanceAppId",
+        "label": "Allowance App ID",
+        "type": "text"
+    },
+    {
+        "name": "category",
+        "label": "Category",
+        "type": "collection",
+        "spec": [
+            {
+                "name": "main",
+                "label": "Main",
+                "type": "text"
+            },
+            {
+                "name": "sub",
+                "label": "Sub",
+                "type": "text"
+            }
+        ]
+    },
+    {
+        "name": "platformListings",
+        "label": "Platform Listings",
+        "type": "array",
+        "spec": [
+            {
+                "name": "id",
+                "label": "ID",
+                "type": "text"
+            },
+            {
+                "name": "userId",
+                "label": "User ID",
+                "type": "text"
+            },
+            {
+                "name": "platform",
+                "label": "Platform",
+                "type": "text"
+            },
+            {
+                "name": "accountSlot",
+                "label": "Account Slot",
+                "type": "number"
+            },
+            {
+                "name": "status",
+                "label": "Status",
+                "type": "text"
+            },
+            {
+                "name": "marketplaceId",
+                "label": "Marketplace ID",
+                "type": "text"
+            },
+            {
+                "name": "origin",
+                "label": "Origin",
+                "type": "text"
+            },
+            {
+                "name": "views",
+                "label": "Views",
+                "type": "number"
+            },
+            {
+                "name": "favorites",
+                "label": "Favorites",
+                "type": "number"
+            },
+            {
+                "name": "quantity",
+                "label": "Quantity",
+                "type": "number"
+            },
+            {
+                "name": "inventoryItemId",
+                "label": "Inventory Item ID",
+                "type": "text"
+            },
+            {
+                "name": "currency",
+                "label": "Currency",
+                "type": "text"
+            },
+            {
+                "name": "delistedAt",
+                "label": "Delisted At",
+                "type": "date"
+            },
+            {
+                "name": "soldAt",
+                "label": "Sold At",
+                "type": "date"
+            },
+            {
+                "name": "listingId",
+                "label": "Listing ID",
+                "type": "text"
+            },
+            {
+                "name": "platformListingId",
+                "label": "Platform Listing ID",
+                "type": "text"
+            },
+            {
+                "name": "platformListingUrl",
+                "label": "Platform Listing URL",
+                "type": "text"
+            },
+            {
+                "name": "stockLocation",
+                "label": "Stock Location",
+                "type": "text"
+            },
+            {
+                "name": "listedAt",
+                "label": "Listed At",
+                "type": "date"
+            },
+            {
+                "name": "sharedAt",
+                "label": "Shared At",
+                "type": "date"
+            },
+            {
+                "name": "delistReason",
+                "label": "Delist Reason",
+                "type": "text"
+            },
+            {
+                "name": "lastCheckedAt",
+                "label": "Last Checked At",
+                "type": "date"
+            },
+            {
+                "name": "commentsCount",
+                "label": "Comments Count",
+                "type": "number"
+            },
+            {
+                "name": "impressions",
+                "label": "Impressions",
+                "type": "number"
+            },
+            {
+                "name": "ctrBps",
+                "label": "Ctr Bps",
+                "type": "number"
+            },
+            {
+                "name": "viewsSemantics",
+                "label": "Views Semantics",
+                "type": "text"
+            },
+            {
+                "name": "lastStatsSyncedAt",
+                "label": "Last Stats Synced At",
+                "type": "date"
+            },
+            {
+                "name": "errorMessage",
+                "label": "Error Message",
+                "type": "text"
+            },
+            {
+                "name": "delistRequestedAt",
+                "label": "Delist Requested At",
+                "type": "date"
+            },
+            {
+                "name": "delistRequestedReason",
+                "label": "Delist Requested Reason",
+                "type": "text"
+            },
+            {
+                "name": "delistFailedAt",
+                "label": "Delist Failed At",
+                "type": "date"
+            },
+            {
+                "name": "delistError",
+                "label": "Delist Error",
+                "type": "text"
+            },
+            {
+                "name": "delistErrorCode",
+                "label": "Delist Error Code",
+                "type": "text"
+            },
+            {
+                "name": "listedPrice",
+                "label": "Listed Price",
+                "type": "text"
+            },
+            {
+                "name": "crosslyPriceUsdCents",
+                "label": "Crossly Price Usd Cents",
+                "type": "number"
+            },
+            {
+                "name": "crosslyPriceFxAsOf",
+                "label": "Crossly Price Fx As Of",
+                "type": "text"
+            },
+            {
+                "name": "bundlePromo",
+                "label": "Bundle Promo",
+                "type": "collection"
+            },
+            {
+                "name": "storefrontId",
+                "label": "Storefront ID",
+                "type": "text"
+            },
+            {
+                "name": "hashtags",
+                "label": "Hashtags",
+                "type": "array",
+                "spec": {
+                    "type": "text"
+                }
+            },
+            {
+                "name": "isDraft",
+                "label": "Is Draft",
+                "type": "boolean"
+            },
+            {
+                "name": "scheduledPublishAt",
+                "label": "Scheduled Publish At",
+                "type": "date"
+            },
+            {
+                "name": "isDutchAuction",
+                "label": "Is Dutch Auction",
+                "type": "boolean"
+            },
+            {
+                "name": "dutchStartCents",
+                "label": "Dutch Start Cents",
+                "type": "number"
+            },
+            {
+                "name": "dutchFloorCents",
+                "label": "Dutch Floor Cents",
+                "type": "number"
+            },
+            {
+                "name": "dutchEndsAt",
+                "label": "Dutch Ends At",
+                "type": "date"
+            },
+            {
+                "name": "isPreOrder",
+                "label": "Is Pre Order",
+                "type": "boolean"
+            },
+            {
+                "name": "expectedShipBy",
+                "label": "Expected Ship By",
+                "type": "text"
+            },
+            {
+                "name": "preorderDepositPercentBps",
+                "label": "Preorder Deposit Percent Bps",
+                "type": "number"
+            },
+            {
+                "name": "boostedAt",
+                "label": "Boosted At",
+                "type": "date"
+            },
+            {
+                "name": "imageCaption",
+                "label": "Image Caption",
+                "type": "text"
+            },
+            {
+                "name": "durationDays",
+                "label": "Duration Days",
+                "type": "number"
+            },
+            {
+                "name": "endsAt",
+                "label": "Ends At",
+                "type": "date"
+            },
+            {
+                "name": "bestOfferEnabled",
+                "label": "Best Offer Enabled",
+                "type": "boolean"
+            },
+            {
+                "name": "bestOfferAutoAcceptCents",
+                "label": "Best Offer Auto Accept Cents",
+                "type": "number"
+            },
+            {
+                "name": "bestOfferAutoDeclineCents",
+                "label": "Best Offer Auto Decline Cents",
+                "type": "number"
+            },
+            {
+                "name": "aestheticTags",
+                "label": "Aesthetic Tags",
+                "type": "array",
+                "spec": {
+                    "type": "text"
+                }
+            },
+            {
+                "name": "personalization",
+                "label": "Personalization",
+                "type": "collection"
+            },
+            {
+                "name": "tryDays",
+                "label": "Try Days",
+                "type": "number"
+            },
+            {
+                "name": "tryFeeCents",
+                "label": "Try Fee Cents",
+                "type": "number"
+            },
+            {
+                "name": "subscribeDiscountBps",
+                "label": "Subscribe Discount Bps",
+                "type": "number"
+            },
+            {
+                "name": "measurements",
+                "label": "Measurements",
+                "type": "collection"
+            },
+            {
+                "name": "allowsLocalPickup",
+                "label": "Allows Local Pickup",
+                "type": "boolean"
+            },
+            {
+                "name": "pickupRadiusMiles",
+                "label": "Pickup Radius Miles",
+                "type": "number"
+            },
+            {
+                "name": "pickupLat",
+                "label": "Pickup Lat",
+                "type": "text"
+            },
+            {
+                "name": "pickupLng",
+                "label": "Pickup Lng",
+                "type": "text"
+            },
+            {
+                "name": "refurbishedTier",
+                "label": "Refurbished Tier",
+                "type": "text"
+            },
+            {
+                "name": "refurbWarrantyMonths",
+                "label": "Refurb Warranty Months",
+                "type": "number"
+            },
+            {
+                "name": "refurbBatteryPct",
+                "label": "Refurb Battery Pct",
+                "type": "number"
+            },
+            {
+                "name": "charitySlug",
+                "label": "Charity Slug",
+                "type": "text"
+            },
+            {
+                "name": "charityPercentBps",
+                "label": "Charity Percent Bps",
+                "type": "number"
+            },
+            {
+                "name": "crosslyReturnPolicyId",
+                "label": "Crossly Return Policy ID",
+                "type": "text"
+            },
+            {
+                "name": "crosslyShippingPolicyId",
+                "label": "Crossly Shipping Policy ID",
+                "type": "text"
+            },
+            {
+                "name": "crosslyPaymentPolicyId",
+                "label": "Crossly Payment Policy ID",
+                "type": "text"
+            },
+            {
+                "name": "retailPriceCents",
+                "label": "Retail Price Cents",
+                "type": "number"
+            },
+            {
+                "name": "restrictedCountries",
+                "label": "Restricted Countries",
+                "type": "array",
+                "spec": {
+                    "type": "text"
+                }
+            },
+            {
+                "name": "auctionExtendSeconds",
+                "label": "Auction Extend Seconds",
+                "type": "number"
+            },
+            {
+                "name": "authenticationProviderSlug",
+                "label": "Authentication Provider Slug",
+                "type": "text"
+            },
+            {
+                "name": "authenticationRequired",
+                "label": "Authentication Required",
+                "type": "boolean"
+            },
+            {
+                "name": "hasVariants",
+                "label": "Has Variants",
+                "type": "boolean"
+            },
+            {
+                "name": "charityId",
+                "label": "Charity ID",
+                "type": "text"
+            },
+            {
+                "name": "minOrderQuantity",
+                "label": "Min Order Quantity",
+                "type": "number"
+            },
+            {
+                "name": "wholesaleUnitPriceCents",
+                "label": "Wholesale Unit Price Cents",
+                "type": "number"
+            },
+            {
+                "name": "wholesaleMinQuantity",
+                "label": "Wholesale Min Quantity",
+                "type": "number"
+            },
+            {
+                "name": "auctionReserveCents",
+                "label": "Auction Reserve Cents",
+                "type": "number"
+            },
+            {
+                "name": "isGtc",
+                "label": "Is Gtc",
+                "type": "boolean"
+            },
+            {
+                "name": "handlingTimeDays",
+                "label": "Handling Time Days",
+                "type": "number"
+            },
+            {
+                "name": "itemLocation",
+                "label": "Item Location",
+                "type": "text"
+            },
+            {
+                "name": "itemLocationZip",
+                "label": "Item Location Zip",
+                "type": "text"
+            },
+            {
+                "name": "itemLocationCountry",
+                "label": "Item Location Country",
+                "type": "text"
+            },
+            {
+                "name": "declaredShippingCost",
+                "label": "Declared Shipping Cost",
+                "type": "text"
+            },
+            {
+                "name": "returnPolicyText",
+                "label": "Return Policy Text",
+                "type": "text"
+            },
+            {
+                "name": "lastDriftCheckedAt",
+                "label": "Last Drift Checked At",
+                "type": "date"
+            },
+            {
+                "name": "web3OrderId",
+                "label": "Web3 Order ID",
+                "type": "text"
+            }
+        ]
+    }
+]

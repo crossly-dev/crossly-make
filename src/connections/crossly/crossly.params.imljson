@@ -1,0 +1,10 @@
+[
+    {
+        "name": "apiKey",
+        "label": "Personal Access Token",
+        "type": "password",
+        "required": true,
+        "editable": true,
+        "help": "Create one in Crossly Settings -> API & webhooks. It looks like crossly_pat_live_... Grant the scopes your scenarios need (listings, inventory, orders, sales, webhooks)."
+    }
+]

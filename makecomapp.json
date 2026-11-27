@@ -1,0 +1,887 @@
+{
+    "fileVersion": 1,
+    "generalCodeFiles": {
+        "base": "src/base.imljson",
+        "common": "src/common.json",
+        "readme": "src/readme.md",
+        "groups": "src/groups.json"
+    },
+    "components": {
+        "connection": {
+            "crossly": {
+                "label": "Crossly",
+                "connectionType": "basic",
+                "codeFiles": {
+                    "communication": "src/connections/crossly/crossly.communication.imljson",
+                    "params": "src/connections/crossly/crossly.params.imljson",
+                    "common": "src/connections/crossly/crossly.common.imljson"
+                }
+            }
+        },
+        "webhook": {
+            "saleDetected": {
+                "label": "Crossly sale.detected",
+                "webhookType": "web",
+                "connection": "crossly",
+                "codeFiles": {
+                    "communication": "src/webhooks/saleDetected/saleDetected.communication.imljson",
+                    "params": "src/webhooks/saleDetected/saleDetected.params.imljson",
+                    "attach": "src/webhooks/saleDetected/saleDetected.attach.imljson",
+                    "detach": "src/webhooks/saleDetected/saleDetected.detach.imljson",
+                    "scope": "src/webhooks/saleDetected/saleDetected.scope.imljson"
+                }
+            },
+            "orderCreated": {
+                "label": "Crossly order.created",
+                "webhookType": "web",
+                "connection": "crossly",
+                "codeFiles": {
+                    "communication": "src/webhooks/orderCreated/orderCreated.communication.imljson",
+                    "params": "src/webhooks/orderCreated/orderCreated.params.imljson",
+                    "attach": "src/webhooks/orderCreated/orderCreated.attach.imljson",
+                    "detach": "src/webhooks/orderCreated/orderCreated.detach.imljson",
+                    "scope": "src/webhooks/orderCreated/orderCreated.scope.imljson"
+                }
+            },
+            "orderAddressAvailable": {
+                "label": "Crossly order.address_available",
+                "webhookType": "web",
+                "connection": "crossly",
+                "codeFiles": {
+                    "communication": "src/webhooks/orderAddressAvailable/orderAddressAvailable.communication.imljson",
+                    "params": "src/webhooks/orderAddressAvailable/orderAddressAvailable.params.imljson",
+                    "attach": "src/webhooks/orderAddressAvailable/orderAddressAvailable.attach.imljson",
+                    "detach": "src/webhooks/orderAddressAvailable/orderAddressAvailable.detach.imljson",
+                    "scope": "src/webhooks/orderAddressAvailable/orderAddressAvailable.scope.imljson"
+                }
+            },
+            "orderShipped": {
+                "label": "Crossly order.shipped",
+                "webhookType": "web",
+                "connection": "crossly",
+                "codeFiles": {
+                    "communication": "src/webhooks/orderShipped/orderShipped.communication.imljson",
+                    "params": "src/webhooks/orderShipped/orderShipped.params.imljson",
+                    "attach": "src/webhooks/orderShipped/orderShipped.attach.imljson",
+                    "detach": "src/webhooks/orderShipped/orderShipped.detach.imljson",
+                    "scope": "src/webhooks/orderShipped/orderShipped.scope.imljson"
+                }
+            },
+            "orderDelivered": {
+                "label": "Crossly order.delivered",
+                "webhookType": "web",
+                "connection": "crossly",
+                "codeFiles": {
+                    "communication": "src/webhooks/orderDelivered/orderDelivered.communication.imljson",
+                    "params": "src/webhooks/orderDelivered/orderDelivered.params.imljson",
+                    "attach": "src/webhooks/orderDelivered/orderDelivered.attach.imljson",
+                    "detach": "src/webhooks/orderDelivered/orderDelivered.detach.imljson",
+                    "scope": "src/webhooks/orderDelivered/orderDelivered.scope.imljson"
+                }
+            },
+            "orderCancelled": {
+                "label": "Crossly order.cancelled",
+                "webhookType": "web",
+                "connection": "crossly",
+                "codeFiles": {
+                    "communication": "src/webhooks/orderCancelled/orderCancelled.communication.imljson",
+                    "params": "src/webhooks/orderCancelled/orderCancelled.params.imljson",
+                    "attach": "src/webhooks/orderCancelled/orderCancelled.attach.imljson",
+                    "detach": "src/webhooks/orderCancelled/orderCancelled.detach.imljson",
+                    "scope": "src/webhooks/orderCancelled/orderCancelled.scope.imljson"
+                }
+            },
+            "orderRefunded": {
+                "label": "Crossly order.refunded",
+                "webhookType": "web",
+                "connection": "crossly",
+                "codeFiles": {
+                    "communication": "src/webhooks/orderRefunded/orderRefunded.communication.imljson",
+                    "params": "src/webhooks/orderRefunded/orderRefunded.params.imljson",
+                    "attach": "src/webhooks/orderRefunded/orderRefunded.attach.imljson",
+                    "detach": "src/webhooks/orderRefunded/orderRefunded.detach.imljson",
+                    "scope": "src/webhooks/orderRefunded/orderRefunded.scope.imljson"
+                }
+            },
+            "refundIssued": {
+                "label": "Crossly refund.issued",
+                "webhookType": "web",
+                "connection": "crossly",
+                "codeFiles": {
+                    "communication": "src/webhooks/refundIssued/refundIssued.communication.imljson",
+                    "params": "src/webhooks/refundIssued/refundIssued.params.imljson",
+                    "attach": "src/webhooks/refundIssued/refundIssued.attach.imljson",
+                    "detach": "src/webhooks/refundIssued/refundIssued.detach.imljson",
+                    "scope": "src/webhooks/refundIssued/refundIssued.scope.imljson"
+                }
+            },
+            "returnRequested": {
+                "label": "Crossly return.requested",
+                "webhookType": "web",
+                "connection": "crossly",
+                "codeFiles": {
+                    "communication": "src/webhooks/returnRequested/returnRequested.communication.imljson",
+                    "params": "src/webhooks/returnRequested/returnRequested.params.imljson",
+                    "attach": "src/webhooks/returnRequested/returnRequested.attach.imljson",
+                    "detach": "src/webhooks/returnRequested/returnRequested.detach.imljson",
+                    "scope": "src/webhooks/returnRequested/returnRequested.scope.imljson"
+                }
+            },
+            "returnResolved": {
+                "label": "Crossly return.resolved",
+                "webhookType": "web",
+                "connection": "crossly",
+                "codeFiles": {
+                    "communication": "src/webhooks/returnResolved/returnResolved.communication.imljson",
+                    "params": "src/webhooks/returnResolved/returnResolved.params.imljson",
+                    "attach": "src/webhooks/returnResolved/returnResolved.attach.imljson",
+                    "detach": "src/webhooks/returnResolved/returnResolved.detach.imljson",
+                    "scope": "src/webhooks/returnResolved/returnResolved.scope.imljson"
+                }
+            },
+            "listingCreated": {
+                "label": "Crossly listing.created",
+                "webhookType": "web",
+                "connection": "crossly",
+                "codeFiles": {
+                    "communication": "src/webhooks/listingCreated/listingCreated.communication.imljson",
+                    "params": "src/webhooks/listingCreated/listingCreated.params.imljson",
+                    "attach": "src/webhooks/listingCreated/listingCreated.attach.imljson",
+                    "detach": "src/webhooks/listingCreated/listingCreated.detach.imljson",
+                    "scope": "src/webhooks/listingCreated/listingCreated.scope.imljson"
+                }
+            },
+            "listingPriceChanged": {
+                "label": "Crossly listing.price_changed",
+                "webhookType": "web",
+                "connection": "crossly",
+                "codeFiles": {
+                    "communication": "src/webhooks/listingPriceChanged/listingPriceChanged.communication.imljson",
+                    "params": "src/webhooks/listingPriceChanged/listingPriceChanged.params.imljson",
+                    "attach": "src/webhooks/listingPriceChanged/listingPriceChanged.attach.imljson",
+                    "detach": "src/webhooks/listingPriceChanged/listingPriceChanged.detach.imljson",
+                    "scope": "src/webhooks/listingPriceChanged/listingPriceChanged.scope.imljson"
+                }
+            },
+            "listingDelisted": {
+                "label": "Crossly listing.delisted",
+                "webhookType": "web",
+                "connection": "crossly",
+                "codeFiles": {
+                    "communication": "src/webhooks/listingDelisted/listingDelisted.communication.imljson",
+                    "params": "src/webhooks/listingDelisted/listingDelisted.params.imljson",
+                    "attach": "src/webhooks/listingDelisted/listingDelisted.attach.imljson",
+                    "detach": "src/webhooks/listingDelisted/listingDelisted.detach.imljson",
+                    "scope": "src/webhooks/listingDelisted/listingDelisted.scope.imljson"
+                }
+            },
+            "inventoryQuantityChanged": {
+                "label": "Crossly inventory.quantity_changed",
+                "webhookType": "web",
+                "connection": "crossly",
+                "codeFiles": {
+                    "communication": "src/webhooks/inventoryQuantityChanged/inventoryQuantityChanged.communication.imljson",
+                    "params": "src/webhooks/inventoryQuantityChanged/inventoryQuantityChanged.params.imljson",
+                    "attach": "src/webhooks/inventoryQuantityChanged/inventoryQuantityChanged.attach.imljson",
+                    "detach": "src/webhooks/inventoryQuantityChanged/inventoryQuantityChanged.detach.imljson",
+                    "scope": "src/webhooks/inventoryQuantityChanged/inventoryQuantityChanged.scope.imljson"
+                }
+            },
+            "offerReceived": {
+                "label": "Crossly offer.received",
+                "webhookType": "web",
+                "connection": "crossly",
+                "codeFiles": {
+                    "communication": "src/webhooks/offerReceived/offerReceived.communication.imljson",
+                    "params": "src/webhooks/offerReceived/offerReceived.params.imljson",
+                    "attach": "src/webhooks/offerReceived/offerReceived.attach.imljson",
+                    "detach": "src/webhooks/offerReceived/offerReceived.detach.imljson",
+                    "scope": "src/webhooks/offerReceived/offerReceived.scope.imljson"
+                }
+            },
+            "offerAccepted": {
+                "label": "Crossly offer.accepted",
+                "webhookType": "web",
+                "connection": "crossly",
+                "codeFiles": {
+                    "communication": "src/webhooks/offerAccepted/offerAccepted.communication.imljson",
+                    "params": "src/webhooks/offerAccepted/offerAccepted.params.imljson",
+                    "attach": "src/webhooks/offerAccepted/offerAccepted.attach.imljson",
+                    "detach": "src/webhooks/offerAccepted/offerAccepted.detach.imljson",
+                    "scope": "src/webhooks/offerAccepted/offerAccepted.scope.imljson"
+                }
+            },
+            "offerDeclined": {
+                "label": "Crossly offer.declined",
+                "webhookType": "web",
+                "connection": "crossly",
+                "codeFiles": {
+                    "communication": "src/webhooks/offerDeclined/offerDeclined.communication.imljson",
+                    "params": "src/webhooks/offerDeclined/offerDeclined.params.imljson",
+                    "attach": "src/webhooks/offerDeclined/offerDeclined.attach.imljson",
+                    "detach": "src/webhooks/offerDeclined/offerDeclined.detach.imljson",
+                    "scope": "src/webhooks/offerDeclined/offerDeclined.scope.imljson"
+                }
+            },
+            "offerCountered": {
+                "label": "Crossly offer.countered",
+                "webhookType": "web",
+                "connection": "crossly",
+                "codeFiles": {
+                    "communication": "src/webhooks/offerCountered/offerCountered.communication.imljson",
+                    "params": "src/webhooks/offerCountered/offerCountered.params.imljson",
+                    "attach": "src/webhooks/offerCountered/offerCountered.attach.imljson",
+                    "detach": "src/webhooks/offerCountered/offerCountered.detach.imljson",
+                    "scope": "src/webhooks/offerCountered/offerCountered.scope.imljson"
+                }
+            },
+            "messageReceived": {
+                "label": "Crossly message.received",
+                "webhookType": "web",
+                "connection": "crossly",
+                "codeFiles": {
+                    "communication": "src/webhooks/messageReceived/messageReceived.communication.imljson",
+                    "params": "src/webhooks/messageReceived/messageReceived.params.imljson",
+                    "attach": "src/webhooks/messageReceived/messageReceived.attach.imljson",
+                    "detach": "src/webhooks/messageReceived/messageReceived.detach.imljson",
+                    "scope": "src/webhooks/messageReceived/messageReceived.scope.imljson"
+                }
+            },
+            "connectionDisconnected": {
+                "label": "Crossly connection.disconnected",
+                "webhookType": "web",
+                "connection": "crossly",
+                "codeFiles": {
+                    "communication": "src/webhooks/connectionDisconnected/connectionDisconnected.communication.imljson",
+                    "params": "src/webhooks/connectionDisconnected/connectionDisconnected.params.imljson",
+                    "attach": "src/webhooks/connectionDisconnected/connectionDisconnected.attach.imljson",
+                    "detach": "src/webhooks/connectionDisconnected/connectionDisconnected.detach.imljson",
+                    "scope": "src/webhooks/connectionDisconnected/connectionDisconnected.scope.imljson"
+                }
+            },
+            "automationFailed": {
+                "label": "Crossly automation.failed",
+                "webhookType": "web",
+                "connection": "crossly",
+                "codeFiles": {
+                    "communication": "src/webhooks/automationFailed/automationFailed.communication.imljson",
+                    "params": "src/webhooks/automationFailed/automationFailed.params.imljson",
+                    "attach": "src/webhooks/automationFailed/automationFailed.attach.imljson",
+                    "detach": "src/webhooks/automationFailed/automationFailed.detach.imljson",
+                    "scope": "src/webhooks/automationFailed/automationFailed.scope.imljson"
+                }
+            }
+        },
+        "module": {
+            "getAccount": {
+                "label": "Get my account",
+                "description": "Returns the authenticated Crossly account, plan and token scopes.",
+                "moduleType": "action",
+                "actionCrud": "read",
+                "connection": "crossly",
+                "codeFiles": {
+                    "communication": "src/modules/getAccount/getAccount.communication.imljson",
+                    "staticParams": "src/modules/getAccount/getAccount.static-params.imljson",
+                    "mappableParams": "src/modules/getAccount/getAccount.mappable-params.imljson",
+                    "interface": "src/modules/getAccount/getAccount.interface.imljson",
+                    "samples": "src/modules/getAccount/getAccount.samples.imljson",
+                    "scope": "src/modules/getAccount/getAccount.scope.imljson"
+                }
+            },
+            "getListing": {
+                "label": "Get a listing",
+                "description": "Gets one listing with its platform rows.",
+                "moduleType": "action",
+                "actionCrud": "read",
+                "connection": "crossly",
+                "codeFiles": {
+                    "communication": "src/modules/getListing/getListing.communication.imljson",
+                    "staticParams": "src/modules/getListing/getListing.static-params.imljson",
+                    "mappableParams": "src/modules/getListing/getListing.mappable-params.imljson",
+                    "interface": "src/modules/getListing/getListing.interface.imljson",
+                    "samples": "src/modules/getListing/getListing.samples.imljson",
+                    "scope": "src/modules/getListing/getListing.scope.imljson"
+                }
+            },
+            "createListing": {
+                "label": "Create a listing (crosspost)",
+                "description": "Creates a listing and crossposts it to the chosen marketplaces.",
+                "moduleType": "action",
+                "actionCrud": "create",
+                "connection": "crossly",
+                "codeFiles": {
+                    "communication": "src/modules/createListing/createListing.communication.imljson",
+                    "staticParams": "src/modules/createListing/createListing.static-params.imljson",
+                    "mappableParams": "src/modules/createListing/createListing.mappable-params.imljson",
+                    "interface": "src/modules/createListing/createListing.interface.imljson",
+                    "samples": "src/modules/createListing/createListing.samples.imljson",
+                    "scope": "src/modules/createListing/createListing.scope.imljson"
+                }
+            },
+            "updateListing": {
+                "label": "Update a listing",
+                "description": "Edits a listing and pushes the change to its live marketplace copies.",
+                "moduleType": "action",
+                "actionCrud": "update",
+                "connection": "crossly",
+                "codeFiles": {
+                    "communication": "src/modules/updateListing/updateListing.communication.imljson",
+                    "staticParams": "src/modules/updateListing/updateListing.static-params.imljson",
+                    "mappableParams": "src/modules/updateListing/updateListing.mappable-params.imljson",
+                    "interface": "src/modules/updateListing/updateListing.interface.imljson",
+                    "samples": "src/modules/updateListing/updateListing.samples.imljson",
+                    "scope": "src/modules/updateListing/updateListing.scope.imljson"
+                }
+            },
+            "delistListing": {
+                "label": "Delist a listing",
+                "description": "Delists a listing everywhere, or only on some platforms.",
+                "moduleType": "action",
+                "actionCrud": "delete",
+                "connection": "crossly",
+                "codeFiles": {
+                    "communication": "src/modules/delistListing/delistListing.communication.imljson",
+                    "staticParams": "src/modules/delistListing/delistListing.static-params.imljson",
+                    "mappableParams": "src/modules/delistListing/delistListing.mappable-params.imljson",
+                    "interface": "src/modules/delistListing/delistListing.interface.imljson",
+                    "samples": "src/modules/delistListing/delistListing.samples.imljson",
+                    "scope": "src/modules/delistListing/delistListing.scope.imljson"
+                }
+            },
+            "searchListings": {
+                "label": "Search listings",
+                "description": "Lists listings, filtered by platform, status, SKU, tag or change time.",
+                "moduleType": "search",
+                "connection": "crossly",
+                "codeFiles": {
+                    "communication": "src/modules/searchListings/searchListings.communication.imljson",
+                    "staticParams": "src/modules/searchListings/searchListings.static-params.imljson",
+                    "mappableParams": "src/modules/searchListings/searchListings.mappable-params.imljson",
+                    "interface": "src/modules/searchListings/searchListings.interface.imljson",
+                    "samples": "src/modules/searchListings/searchListings.samples.imljson",
+                    "scope": "src/modules/searchListings/searchListings.scope.imljson"
+                }
+            },
+            "getInventoryItem": {
+                "label": "Get an inventory item",
+                "description": "Gets one inventory item with its platform listings.",
+                "moduleType": "action",
+                "actionCrud": "read",
+                "connection": "crossly",
+                "codeFiles": {
+                    "communication": "src/modules/getInventoryItem/getInventoryItem.communication.imljson",
+                    "staticParams": "src/modules/getInventoryItem/getInventoryItem.static-params.imljson",
+                    "mappableParams": "src/modules/getInventoryItem/getInventoryItem.mappable-params.imljson",
+                    "interface": "src/modules/getInventoryItem/getInventoryItem.interface.imljson",
+                    "samples": "src/modules/getInventoryItem/getInventoryItem.samples.imljson",
+                    "scope": "src/modules/getInventoryItem/getInventoryItem.scope.imljson"
+                }
+            },
+            "createInventoryItem": {
+                "label": "Create an inventory item",
+                "description": "Adds an item to your Crossly inventory.",
+                "moduleType": "action",
+                "actionCrud": "create",
+                "connection": "crossly",
+                "codeFiles": {
+                    "communication": "src/modules/createInventoryItem/createInventoryItem.communication.imljson",
+                    "staticParams": "src/modules/createInventoryItem/createInventoryItem.static-params.imljson",
+                    "mappableParams": "src/modules/createInventoryItem/createInventoryItem.mappable-params.imljson",
+                    "interface": "src/modules/createInventoryItem/createInventoryItem.interface.imljson",
+                    "samples": "src/modules/createInventoryItem/createInventoryItem.samples.imljson",
+                    "scope": "src/modules/createInventoryItem/createInventoryItem.scope.imljson"
+                }
+            },
+            "updateInventoryItem": {
+                "label": "Update an inventory item",
+                "description": "Partially updates an inventory item. Does not push to live listings; use Update a listing for that.",
+                "moduleType": "action",
+                "actionCrud": "update",
+                "connection": "crossly",
+                "codeFiles": {
+                    "communication": "src/modules/updateInventoryItem/updateInventoryItem.communication.imljson",
+                    "staticParams": "src/modules/updateInventoryItem/updateInventoryItem.static-params.imljson",
+                    "mappableParams": "src/modules/updateInventoryItem/updateInventoryItem.mappable-params.imljson",
+                    "interface": "src/modules/updateInventoryItem/updateInventoryItem.interface.imljson",
+                    "samples": "src/modules/updateInventoryItem/updateInventoryItem.samples.imljson",
+                    "scope": "src/modules/updateInventoryItem/updateInventoryItem.scope.imljson"
+                }
+            },
+            "setStock": {
+                "label": "Set stock",
+                "description": "Sets, increases or decreases the available stock of one or more items; live listings follow (0 delists).",
+                "moduleType": "action",
+                "actionCrud": "update",
+                "connection": "crossly",
+                "codeFiles": {
+                    "communication": "src/modules/setStock/setStock.communication.imljson",
+                    "staticParams": "src/modules/setStock/setStock.static-params.imljson",
+                    "mappableParams": "src/modules/setStock/setStock.mappable-params.imljson",
+                    "interface": "src/modules/setStock/setStock.interface.imljson",
+                    "samples": "src/modules/setStock/setStock.samples.imljson",
+                    "scope": "src/modules/setStock/setStock.scope.imljson"
+                }
+            },
+            "searchInventory": {
+                "label": "Search inventory",
+                "description": "Lists inventory items, filtered by status, SKU, platform or change time.",
+                "moduleType": "search",
+                "connection": "crossly",
+                "codeFiles": {
+                    "communication": "src/modules/searchInventory/searchInventory.communication.imljson",
+                    "staticParams": "src/modules/searchInventory/searchInventory.static-params.imljson",
+                    "mappableParams": "src/modules/searchInventory/searchInventory.mappable-params.imljson",
+                    "interface": "src/modules/searchInventory/searchInventory.interface.imljson",
+                    "samples": "src/modules/searchInventory/searchInventory.samples.imljson",
+                    "scope": "src/modules/searchInventory/searchInventory.scope.imljson"
+                }
+            },
+            "getOrder": {
+                "label": "Get an order",
+                "description": "Gets one order with its sale price, fees, SKU and line items.",
+                "moduleType": "action",
+                "actionCrud": "read",
+                "connection": "crossly",
+                "codeFiles": {
+                    "communication": "src/modules/getOrder/getOrder.communication.imljson",
+                    "staticParams": "src/modules/getOrder/getOrder.static-params.imljson",
+                    "mappableParams": "src/modules/getOrder/getOrder.mappable-params.imljson",
+                    "interface": "src/modules/getOrder/getOrder.interface.imljson",
+                    "samples": "src/modules/getOrder/getOrder.samples.imljson",
+                    "scope": "src/modules/getOrder/getOrder.scope.imljson"
+                }
+            },
+            "updateOrder": {
+                "label": "Update an order",
+                "description": "Updates an order's status or notes.",
+                "moduleType": "action",
+                "actionCrud": "update",
+                "connection": "crossly",
+                "codeFiles": {
+                    "communication": "src/modules/updateOrder/updateOrder.communication.imljson",
+                    "staticParams": "src/modules/updateOrder/updateOrder.static-params.imljson",
+                    "mappableParams": "src/modules/updateOrder/updateOrder.mappable-params.imljson",
+                    "interface": "src/modules/updateOrder/updateOrder.interface.imljson",
+                    "samples": "src/modules/updateOrder/updateOrder.samples.imljson",
+                    "scope": "src/modules/updateOrder/updateOrder.scope.imljson"
+                }
+            },
+            "addTracking": {
+                "label": "Add tracking to an order",
+                "description": "Submits a tracking number and carrier and notifies the marketplace.",
+                "moduleType": "action",
+                "actionCrud": "update",
+                "connection": "crossly",
+                "codeFiles": {
+                    "communication": "src/modules/addTracking/addTracking.communication.imljson",
+                    "staticParams": "src/modules/addTracking/addTracking.static-params.imljson",
+                    "mappableParams": "src/modules/addTracking/addTracking.mappable-params.imljson",
+                    "interface": "src/modules/addTracking/addTracking.interface.imljson",
+                    "samples": "src/modules/addTracking/addTracking.samples.imljson",
+                    "scope": "src/modules/addTracking/addTracking.scope.imljson"
+                }
+            },
+            "searchOrders": {
+                "label": "Search orders",
+                "description": "Lists orders, filtered by status, platform, channel or change time.",
+                "moduleType": "search",
+                "connection": "crossly",
+                "codeFiles": {
+                    "communication": "src/modules/searchOrders/searchOrders.communication.imljson",
+                    "staticParams": "src/modules/searchOrders/searchOrders.static-params.imljson",
+                    "mappableParams": "src/modules/searchOrders/searchOrders.mappable-params.imljson",
+                    "interface": "src/modules/searchOrders/searchOrders.interface.imljson",
+                    "samples": "src/modules/searchOrders/searchOrders.samples.imljson",
+                    "scope": "src/modules/searchOrders/searchOrders.scope.imljson"
+                }
+            },
+            "searchSales": {
+                "label": "List sales",
+                "description": "Lists sales, newest first.",
+                "moduleType": "search",
+                "connection": "crossly",
+                "codeFiles": {
+                    "communication": "src/modules/searchSales/searchSales.communication.imljson",
+                    "staticParams": "src/modules/searchSales/searchSales.static-params.imljson",
+                    "mappableParams": "src/modules/searchSales/searchSales.mappable-params.imljson",
+                    "interface": "src/modules/searchSales/searchSales.interface.imljson",
+                    "samples": "src/modules/searchSales/searchSales.samples.imljson",
+                    "scope": "src/modules/searchSales/searchSales.scope.imljson"
+                }
+            },
+            "searchOffers": {
+                "label": "List offers",
+                "description": "Lists buyer offers on your Crossly marketplace listings, including bundles.",
+                "moduleType": "search",
+                "connection": "crossly",
+                "codeFiles": {
+                    "communication": "src/modules/searchOffers/searchOffers.communication.imljson",
+                    "staticParams": "src/modules/searchOffers/searchOffers.static-params.imljson",
+                    "mappableParams": "src/modules/searchOffers/searchOffers.mappable-params.imljson",
+                    "interface": "src/modules/searchOffers/searchOffers.interface.imljson",
+                    "samples": "src/modules/searchOffers/searchOffers.samples.imljson",
+                    "scope": "src/modules/searchOffers/searchOffers.scope.imljson"
+                }
+            },
+            "respondToOffer": {
+                "label": "Respond to an offer",
+                "description": "Accepts, declines or counters a Crossly marketplace offer.",
+                "moduleType": "action",
+                "actionCrud": "update",
+                "connection": "crossly",
+                "codeFiles": {
+                    "communication": "src/modules/respondToOffer/respondToOffer.communication.imljson",
+                    "staticParams": "src/modules/respondToOffer/respondToOffer.static-params.imljson",
+                    "mappableParams": "src/modules/respondToOffer/respondToOffer.mappable-params.imljson",
+                    "interface": "src/modules/respondToOffer/respondToOffer.interface.imljson",
+                    "samples": "src/modules/respondToOffer/respondToOffer.samples.imljson",
+                    "scope": "src/modules/respondToOffer/respondToOffer.scope.imljson"
+                }
+            },
+            "makeApiCall": {
+                "label": "Make an API call",
+                "description": "Performs an arbitrary authorized call to the Crossly API (https://crossly.net/api).",
+                "moduleType": "universal",
+                "connection": "crossly",
+                "codeFiles": {
+                    "communication": "src/modules/makeApiCall/makeApiCall.communication.imljson",
+                    "staticParams": "src/modules/makeApiCall/makeApiCall.static-params.imljson",
+                    "mappableParams": "src/modules/makeApiCall/makeApiCall.mappable-params.imljson",
+                    "interface": "src/modules/makeApiCall/makeApiCall.interface.imljson",
+                    "samples": "src/modules/makeApiCall/makeApiCall.samples.imljson",
+                    "scope": "src/modules/makeApiCall/makeApiCall.scope.imljson"
+                }
+            },
+            "watchSaleDetected": {
+                "label": "Watch sale detected",
+                "description": "Triggers on the sale.detected webhook: A new sale was detected on any platform.",
+                "moduleType": "instant_trigger",
+                "connection": "crossly",
+                "webhook": "saleDetected",
+                "codeFiles": {
+                    "communication": "src/modules/watchSaleDetected/watchSaleDetected.communication.imljson",
+                    "staticParams": "src/modules/watchSaleDetected/watchSaleDetected.static-params.imljson",
+                    "interface": "src/modules/watchSaleDetected/watchSaleDetected.interface.imljson",
+                    "samples": "src/modules/watchSaleDetected/watchSaleDetected.samples.imljson",
+                    "scope": "src/modules/watchSaleDetected/watchSaleDetected.scope.imljson"
+                }
+            },
+            "watchOrderCreated": {
+                "label": "Watch order created",
+                "description": "Triggers on the order.created webhook: An order was created from a sale.",
+                "moduleType": "instant_trigger",
+                "connection": "crossly",
+                "webhook": "orderCreated",
+                "codeFiles": {
+                    "communication": "src/modules/watchOrderCreated/watchOrderCreated.communication.imljson",
+                    "staticParams": "src/modules/watchOrderCreated/watchOrderCreated.static-params.imljson",
+                    "interface": "src/modules/watchOrderCreated/watchOrderCreated.interface.imljson",
+                    "samples": "src/modules/watchOrderCreated/watchOrderCreated.samples.imljson",
+                    "scope": "src/modules/watchOrderCreated/watchOrderCreated.scope.imljson"
+                }
+            },
+            "watchOrderAddressAvailable": {
+                "label": "Watch buyer address available",
+                "description": "Triggers on the order.address_available webhook: The buyer's shipping address arrived after the order was created: name, address and phone, ready to ship.",
+                "moduleType": "instant_trigger",
+                "connection": "crossly",
+                "webhook": "orderAddressAvailable",
+                "codeFiles": {
+                    "communication": "src/modules/watchOrderAddressAvailable/watchOrderAddressAvailable.communication.imljson",
+                    "staticParams": "src/modules/watchOrderAddressAvailable/watchOrderAddressAvailable.static-params.imljson",
+                    "interface": "src/modules/watchOrderAddressAvailable/watchOrderAddressAvailable.interface.imljson",
+                    "samples": "src/modules/watchOrderAddressAvailable/watchOrderAddressAvailable.samples.imljson",
+                    "scope": "src/modules/watchOrderAddressAvailable/watchOrderAddressAvailable.scope.imljson"
+                }
+            },
+            "watchOrderShipped": {
+                "label": "Watch order shipped",
+                "description": "Triggers on the order.shipped webhook: The order shipped: marked shipped, or the carrier's first in-network scan. Once per order.",
+                "moduleType": "instant_trigger",
+                "connection": "crossly",
+                "webhook": "orderShipped",
+                "codeFiles": {
+                    "communication": "src/modules/watchOrderShipped/watchOrderShipped.communication.imljson",
+                    "staticParams": "src/modules/watchOrderShipped/watchOrderShipped.static-params.imljson",
+                    "interface": "src/modules/watchOrderShipped/watchOrderShipped.interface.imljson",
+                    "samples": "src/modules/watchOrderShipped/watchOrderShipped.samples.imljson",
+                    "scope": "src/modules/watchOrderShipped/watchOrderShipped.scope.imljson"
+                }
+            },
+            "watchOrderDelivered": {
+                "label": "Watch order delivered",
+                "description": "Triggers on the order.delivered webhook: The carrier reports the package delivered.",
+                "moduleType": "instant_trigger",
+                "connection": "crossly",
+                "webhook": "orderDelivered",
+                "codeFiles": {
+                    "communication": "src/modules/watchOrderDelivered/watchOrderDelivered.communication.imljson",
+                    "staticParams": "src/modules/watchOrderDelivered/watchOrderDelivered.static-params.imljson",
+                    "interface": "src/modules/watchOrderDelivered/watchOrderDelivered.interface.imljson",
+                    "samples": "src/modules/watchOrderDelivered/watchOrderDelivered.samples.imljson",
+                    "scope": "src/modules/watchOrderDelivered/watchOrderDelivered.scope.imljson"
+                }
+            },
+            "watchOrderCancelled": {
+                "label": "Watch order cancelled",
+                "description": "Triggers on the order.cancelled webhook: An order was cancelled before it shipped.",
+                "moduleType": "instant_trigger",
+                "connection": "crossly",
+                "webhook": "orderCancelled",
+                "codeFiles": {
+                    "communication": "src/modules/watchOrderCancelled/watchOrderCancelled.communication.imljson",
+                    "staticParams": "src/modules/watchOrderCancelled/watchOrderCancelled.static-params.imljson",
+                    "interface": "src/modules/watchOrderCancelled/watchOrderCancelled.interface.imljson",
+                    "samples": "src/modules/watchOrderCancelled/watchOrderCancelled.samples.imljson",
+                    "scope": "src/modules/watchOrderCancelled/watchOrderCancelled.scope.imljson"
+                }
+            },
+            "watchOrderRefunded": {
+                "label": "Watch order refunded",
+                "description": "Triggers on the order.refunded webhook: An order was refunded, in full or in part: the amount, the running total and whether anything is left.",
+                "moduleType": "instant_trigger",
+                "connection": "crossly",
+                "webhook": "orderRefunded",
+                "codeFiles": {
+                    "communication": "src/modules/watchOrderRefunded/watchOrderRefunded.communication.imljson",
+                    "staticParams": "src/modules/watchOrderRefunded/watchOrderRefunded.static-params.imljson",
+                    "interface": "src/modules/watchOrderRefunded/watchOrderRefunded.interface.imljson",
+                    "samples": "src/modules/watchOrderRefunded/watchOrderRefunded.samples.imljson",
+                    "scope": "src/modules/watchOrderRefunded/watchOrderRefunded.scope.imljson"
+                }
+            },
+            "watchRefundIssued": {
+                "label": "Watch refund issued",
+                "description": "Triggers on the refund.issued webhook: A refund was issued on a platform.",
+                "moduleType": "instant_trigger",
+                "connection": "crossly",
+                "webhook": "refundIssued",
+                "codeFiles": {
+                    "communication": "src/modules/watchRefundIssued/watchRefundIssued.communication.imljson",
+                    "staticParams": "src/modules/watchRefundIssued/watchRefundIssued.static-params.imljson",
+                    "interface": "src/modules/watchRefundIssued/watchRefundIssued.interface.imljson",
+                    "samples": "src/modules/watchRefundIssued/watchRefundIssued.samples.imljson",
+                    "scope": "src/modules/watchRefundIssued/watchRefundIssued.scope.imljson"
+                }
+            },
+            "watchReturnRequested": {
+                "label": "Watch return requested",
+                "description": "Triggers on the return.requested webhook: A Crossly-marketplace buyer asked to return an order: the reason, their note and photos.",
+                "moduleType": "instant_trigger",
+                "connection": "crossly",
+                "webhook": "returnRequested",
+                "codeFiles": {
+                    "communication": "src/modules/watchReturnRequested/watchReturnRequested.communication.imljson",
+                    "staticParams": "src/modules/watchReturnRequested/watchReturnRequested.static-params.imljson",
+                    "interface": "src/modules/watchReturnRequested/watchReturnRequested.interface.imljson",
+                    "samples": "src/modules/watchReturnRequested/watchReturnRequested.samples.imljson",
+                    "scope": "src/modules/watchReturnRequested/watchReturnRequested.scope.imljson"
+                }
+            },
+            "watchReturnResolved": {
+                "label": "Watch return resolved",
+                "description": "Triggers on the return.resolved webhook: A return request closed: refunded in full or in part, no refund, or withdrawn by the buyer.",
+                "moduleType": "instant_trigger",
+                "connection": "crossly",
+                "webhook": "returnResolved",
+                "codeFiles": {
+                    "communication": "src/modules/watchReturnResolved/watchReturnResolved.communication.imljson",
+                    "staticParams": "src/modules/watchReturnResolved/watchReturnResolved.static-params.imljson",
+                    "interface": "src/modules/watchReturnResolved/watchReturnResolved.interface.imljson",
+                    "samples": "src/modules/watchReturnResolved/watchReturnResolved.samples.imljson",
+                    "scope": "src/modules/watchReturnResolved/watchReturnResolved.scope.imljson"
+                }
+            },
+            "watchListingCreated": {
+                "label": "Watch listing created",
+                "description": "Triggers on the listing.created webhook: A listing was published on a platform.",
+                "moduleType": "instant_trigger",
+                "connection": "crossly",
+                "webhook": "listingCreated",
+                "codeFiles": {
+                    "communication": "src/modules/watchListingCreated/watchListingCreated.communication.imljson",
+                    "staticParams": "src/modules/watchListingCreated/watchListingCreated.static-params.imljson",
+                    "interface": "src/modules/watchListingCreated/watchListingCreated.interface.imljson",
+                    "samples": "src/modules/watchListingCreated/watchListingCreated.samples.imljson",
+                    "scope": "src/modules/watchListingCreated/watchListingCreated.scope.imljson"
+                }
+            },
+            "watchListingPriceChanged": {
+                "label": "Watch price changed",
+                "description": "Triggers on the listing.price_changed webhook: A listing price changed, from any path: editor, repricer, API or bulk edit.",
+                "moduleType": "instant_trigger",
+                "connection": "crossly",
+                "webhook": "listingPriceChanged",
+                "codeFiles": {
+                    "communication": "src/modules/watchListingPriceChanged/watchListingPriceChanged.communication.imljson",
+                    "staticParams": "src/modules/watchListingPriceChanged/watchListingPriceChanged.static-params.imljson",
+                    "interface": "src/modules/watchListingPriceChanged/watchListingPriceChanged.interface.imljson",
+                    "samples": "src/modules/watchListingPriceChanged/watchListingPriceChanged.samples.imljson",
+                    "scope": "src/modules/watchListingPriceChanged/watchListingPriceChanged.scope.imljson"
+                }
+            },
+            "watchListingDelisted": {
+                "label": "Watch listing delisted",
+                "description": "Triggers on the listing.delisted webhook: A platform listing came down, on request or reported gone by the marketplace.",
+                "moduleType": "instant_trigger",
+                "connection": "crossly",
+                "webhook": "listingDelisted",
+                "codeFiles": {
+                    "communication": "src/modules/watchListingDelisted/watchListingDelisted.communication.imljson",
+                    "staticParams": "src/modules/watchListingDelisted/watchListingDelisted.static-params.imljson",
+                    "interface": "src/modules/watchListingDelisted/watchListingDelisted.interface.imljson",
+                    "samples": "src/modules/watchListingDelisted/watchListingDelisted.samples.imljson",
+                    "scope": "src/modules/watchListingDelisted/watchListingDelisted.scope.imljson"
+                }
+            },
+            "watchInventoryQuantityChanged": {
+                "label": "Watch stock changed",
+                "description": "Triggers on the inventory.quantity_changed webhook: An item's stock changed, from any path (a sale, a cancellation, a return, an edit, the API): the counts after the change, and soldOut when none are left.",
+                "moduleType": "instant_trigger",
+                "connection": "crossly",
+                "webhook": "inventoryQuantityChanged",
+                "codeFiles": {
+                    "communication": "src/modules/watchInventoryQuantityChanged/watchInventoryQuantityChanged.communication.imljson",
+                    "staticParams": "src/modules/watchInventoryQuantityChanged/watchInventoryQuantityChanged.static-params.imljson",
+                    "interface": "src/modules/watchInventoryQuantityChanged/watchInventoryQuantityChanged.interface.imljson",
+                    "samples": "src/modules/watchInventoryQuantityChanged/watchInventoryQuantityChanged.samples.imljson",
+                    "scope": "src/modules/watchInventoryQuantityChanged/watchInventoryQuantityChanged.scope.imljson"
+                }
+            },
+            "watchOfferReceived": {
+                "label": "Watch offer received",
+                "description": "Triggers on the offer.received webhook: A buyer made an offer.",
+                "moduleType": "instant_trigger",
+                "connection": "crossly",
+                "webhook": "offerReceived",
+                "codeFiles": {
+                    "communication": "src/modules/watchOfferReceived/watchOfferReceived.communication.imljson",
+                    "staticParams": "src/modules/watchOfferReceived/watchOfferReceived.static-params.imljson",
+                    "interface": "src/modules/watchOfferReceived/watchOfferReceived.interface.imljson",
+                    "samples": "src/modules/watchOfferReceived/watchOfferReceived.samples.imljson",
+                    "scope": "src/modules/watchOfferReceived/watchOfferReceived.scope.imljson"
+                }
+            },
+            "watchOfferAccepted": {
+                "label": "Watch offer accepted",
+                "description": "Triggers on the offer.accepted webhook: An offer was accepted, by you or an auto-respond rule.",
+                "moduleType": "instant_trigger",
+                "connection": "crossly",
+                "webhook": "offerAccepted",
+                "codeFiles": {
+                    "communication": "src/modules/watchOfferAccepted/watchOfferAccepted.communication.imljson",
+                    "staticParams": "src/modules/watchOfferAccepted/watchOfferAccepted.static-params.imljson",
+                    "interface": "src/modules/watchOfferAccepted/watchOfferAccepted.interface.imljson",
+                    "samples": "src/modules/watchOfferAccepted/watchOfferAccepted.samples.imljson",
+                    "scope": "src/modules/watchOfferAccepted/watchOfferAccepted.scope.imljson"
+                }
+            },
+            "watchOfferDeclined": {
+                "label": "Watch offer declined",
+                "description": "Triggers on the offer.declined webhook: An offer was declined.",
+                "moduleType": "instant_trigger",
+                "connection": "crossly",
+                "webhook": "offerDeclined",
+                "codeFiles": {
+                    "communication": "src/modules/watchOfferDeclined/watchOfferDeclined.communication.imljson",
+                    "staticParams": "src/modules/watchOfferDeclined/watchOfferDeclined.static-params.imljson",
+                    "interface": "src/modules/watchOfferDeclined/watchOfferDeclined.interface.imljson",
+                    "samples": "src/modules/watchOfferDeclined/watchOfferDeclined.samples.imljson",
+                    "scope": "src/modules/watchOfferDeclined/watchOfferDeclined.scope.imljson"
+                }
+            },
+            "watchOfferCountered": {
+                "label": "Watch offer countered",
+                "description": "Triggers on the offer.countered webhook: An offer was countered.",
+                "moduleType": "instant_trigger",
+                "connection": "crossly",
+                "webhook": "offerCountered",
+                "codeFiles": {
+                    "communication": "src/modules/watchOfferCountered/watchOfferCountered.communication.imljson",
+                    "staticParams": "src/modules/watchOfferCountered/watchOfferCountered.static-params.imljson",
+                    "interface": "src/modules/watchOfferCountered/watchOfferCountered.interface.imljson",
+                    "samples": "src/modules/watchOfferCountered/watchOfferCountered.samples.imljson",
+                    "scope": "src/modules/watchOfferCountered/watchOfferCountered.scope.imljson"
+                }
+            },
+            "watchMessageReceived": {
+                "label": "Watch message received",
+                "description": "Triggers on the message.received webhook: A buyer sent you a message.",
+                "moduleType": "instant_trigger",
+                "connection": "crossly",
+                "webhook": "messageReceived",
+                "codeFiles": {
+                    "communication": "src/modules/watchMessageReceived/watchMessageReceived.communication.imljson",
+                    "staticParams": "src/modules/watchMessageReceived/watchMessageReceived.static-params.imljson",
+                    "interface": "src/modules/watchMessageReceived/watchMessageReceived.interface.imljson",
+                    "samples": "src/modules/watchMessageReceived/watchMessageReceived.samples.imljson",
+                    "scope": "src/modules/watchMessageReceived/watchMessageReceived.scope.imljson"
+                }
+            },
+            "watchConnectionDisconnected": {
+                "label": "Watch connection lost",
+                "description": "Triggers on the connection.disconnected webhook: A platform session died; syncing for it has stopped until you reconnect.",
+                "moduleType": "instant_trigger",
+                "connection": "crossly",
+                "webhook": "connectionDisconnected",
+                "codeFiles": {
+                    "communication": "src/modules/watchConnectionDisconnected/watchConnectionDisconnected.communication.imljson",
+                    "staticParams": "src/modules/watchConnectionDisconnected/watchConnectionDisconnected.static-params.imljson",
+                    "interface": "src/modules/watchConnectionDisconnected/watchConnectionDisconnected.interface.imljson",
+                    "samples": "src/modules/watchConnectionDisconnected/watchConnectionDisconnected.samples.imljson",
+                    "scope": "src/modules/watchConnectionDisconnected/watchConnectionDisconnected.scope.imljson"
+                }
+            },
+            "watchAutomationFailed": {
+                "label": "Watch automation failed",
+                "description": "Triggers on the automation.failed webhook: An automation run failed.",
+                "moduleType": "instant_trigger",
+                "connection": "crossly",
+                "webhook": "automationFailed",
+                "codeFiles": {
+                    "communication": "src/modules/watchAutomationFailed/watchAutomationFailed.communication.imljson",
+                    "staticParams": "src/modules/watchAutomationFailed/watchAutomationFailed.static-params.imljson",
+                    "interface": "src/modules/watchAutomationFailed/watchAutomationFailed.interface.imljson",
+                    "samples": "src/modules/watchAutomationFailed/watchAutomationFailed.samples.imljson",
+                    "scope": "src/modules/watchAutomationFailed/watchAutomationFailed.scope.imljson"
+                }
+            }
+        },
+        "rpc": {
+            "listListings": {
+                "label": "List listings",
+                "connection": "crossly",
+                "codeFiles": {
+                    "communication": "src/rpcs/listListings/listListings.communication.imljson",
+                    "params": "src/rpcs/listListings/listListings.params.imljson"
+                }
+            },
+            "listInventoryItems": {
+                "label": "List inventory items",
+                "connection": "crossly",
+                "codeFiles": {
+                    "communication": "src/rpcs/listInventoryItems/listInventoryItems.communication.imljson",
+                    "params": "src/rpcs/listInventoryItems/listInventoryItems.params.imljson"
+                }
+            },
+            "listOrders": {
+                "label": "List orders",
+                "connection": "crossly",
+                "codeFiles": {
+                    "communication": "src/rpcs/listOrders/listOrders.communication.imljson",
+                    "params": "src/rpcs/listOrders/listOrders.params.imljson"
+                }
+            },
+            "listPendingOffers": {
+                "label": "List pending offers",
+                "connection": "crossly",
+                "codeFiles": {
+                    "communication": "src/rpcs/listPendingOffers/listPendingOffers.communication.imljson",
+                    "params": "src/rpcs/listPendingOffers/listPendingOffers.params.imljson"
+                }
+            }
+        },
+        "function": {}
+    },
+    "origins": []
+}

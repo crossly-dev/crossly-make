@@ -1,0 +1,78 @@
+[
+    {
+        "name": "id",
+        "label": "Event ID",
+        "type": "text",
+        "help": "Same on every retry; dedupe on it."
+    },
+    {
+        "name": "type",
+        "label": "Event type",
+        "type": "text"
+    },
+    {
+        "name": "created",
+        "label": "Created",
+        "type": "date"
+    },
+    {
+        "name": "data",
+        "label": "Data",
+        "type": "collection",
+        "spec": [
+            {
+                "name": "orderId",
+                "label": "Order ID",
+                "type": "text"
+            },
+            {
+                "name": "refundId",
+                "label": "Refund ID",
+                "type": "text"
+            },
+            {
+                "name": "platform",
+                "label": "Platform",
+                "type": "text"
+            },
+            {
+                "name": "platformRefundId",
+                "label": "Platform Refund ID",
+                "type": "text"
+            },
+            {
+                "name": "amount",
+                "label": "Amount",
+                "type": "number"
+            },
+            {
+                "name": "totalRefunded",
+                "label": "Total Refunded",
+                "type": "number"
+            },
+            {
+                "name": "full",
+                "label": "Full",
+                "type": "boolean"
+            },
+            {
+                "name": "reason",
+                "label": "Reason",
+                "type": "text"
+            },
+            {
+                "name": "lineItems",
+                "label": "Line Items",
+                "type": "array",
+                "spec": {
+                    "type": "collection"
+                }
+            },
+            {
+                "name": "source",
+                "label": "Source",
+                "type": "text"
+            }
+        ]
+    }
+]

@@ -1,0 +1,9 @@
+[
+    {
+        "name": "limit",
+        "label": "Limit",
+        "type": "uinteger",
+        "default": 100,
+        "help": "Maximum number of records to return in one execution."
+    }
+]
