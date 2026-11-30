@@ -76,6 +76,70 @@
         ]
     },
     {
+        "name": "buyerCompany",
+        "label": "Buyer Company",
+        "type": "collection",
+        "spec": [
+            {
+                "name": "id",
+                "label": "ID",
+                "type": "text"
+            },
+            {
+                "name": "name",
+                "label": "Name",
+                "type": "text"
+            }
+        ]
+    },
+    {
+        "name": "buyerAddress",
+        "label": "Buyer Address",
+        "type": "collection",
+        "spec": [
+            {
+                "name": "name",
+                "label": "Name",
+                "type": "text"
+            },
+            {
+                "name": "line1",
+                "label": "Line1",
+                "type": "text"
+            },
+            {
+                "name": "line2",
+                "label": "Line2",
+                "type": "text"
+            },
+            {
+                "name": "city",
+                "label": "City",
+                "type": "text"
+            },
+            {
+                "name": "state",
+                "label": "State",
+                "type": "text"
+            },
+            {
+                "name": "zip",
+                "label": "Zip",
+                "type": "text"
+            },
+            {
+                "name": "country",
+                "label": "Country",
+                "type": "text"
+            },
+            {
+                "name": "phone",
+                "label": "Phone",
+                "type": "text"
+            }
+        ]
+    },
+    {
         "name": "salePrice",
         "label": "Sale Price",
         "help": "DOLLARS (numbers, as order.created sends them). null = not known (no sale row, or details pending).",
@@ -211,8 +275,18 @@
         "type": "text"
     },
     {
+        "name": "storefrontId",
+        "label": "Storefront ID",
+        "type": "text"
+    },
+    {
         "name": "source",
         "label": "Source",
+        "type": "text"
+    },
+    {
+        "name": "assigneeMemberId",
+        "label": "Assignee Member ID",
         "type": "text"
     },
     {
@@ -231,11 +305,6 @@
         "type": "text"
     },
     {
-        "name": "storefrontId",
-        "label": "Storefront ID",
-        "type": "text"
-    },
-    {
         "name": "handlingTimeDays",
         "label": "Handling Time Days",
         "type": "number"
@@ -243,6 +312,11 @@
     {
         "name": "platformOrderId",
         "label": "Platform Order ID",
+        "type": "text"
+    },
+    {
+        "name": "orderNumber",
+        "label": "Order Number",
         "type": "text"
     },
     {
@@ -460,6 +534,11 @@
     {
         "name": "lastChatCheckAt",
         "label": "Last Chat Check At",
+        "type": "date"
+    },
+    {
+        "name": "lastTrackingCheckAt",
+        "label": "Last Tracking Check At",
         "type": "date"
     },
     {

@@ -38,6 +38,21 @@
         "type": "text"
     },
     {
+        "name": "currency",
+        "label": "Currency",
+        "type": "text"
+    },
+    {
+        "name": "storefrontId",
+        "label": "Storefront ID",
+        "type": "text"
+    },
+    {
+        "name": "variantId",
+        "label": "Variant ID",
+        "type": "text"
+    },
+    {
         "name": "netProfit",
         "label": "Net Profit",
         "type": "text"
@@ -58,11 +73,6 @@
         "type": "text"
     },
     {
-        "name": "currency",
-        "label": "Currency",
-        "type": "text"
-    },
-    {
         "name": "listingId",
         "label": "Listing ID",
         "type": "text"
@@ -70,11 +80,6 @@
     {
         "name": "platformListingId",
         "label": "Platform Listing ID",
-        "type": "text"
-    },
-    {
-        "name": "storefrontId",
-        "label": "Storefront ID",
         "type": "text"
     },
     {
@@ -162,11 +167,6 @@
     {
         "name": "variantSku",
         "label": "Variant SKU",
-        "type": "text"
-    },
-    {
-        "name": "variantId",
-        "label": "Variant ID",
         "type": "text"
     }
 ]

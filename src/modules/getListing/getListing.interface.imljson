@@ -45,6 +45,21 @@
                 "type": "text"
             },
             {
+                "name": "currency",
+                "label": "Currency",
+                "type": "text"
+            },
+            {
+                "name": "storefrontId",
+                "label": "Storefront ID",
+                "type": "text"
+            },
+            {
+                "name": "platformConnectionId",
+                "label": "Platform Connection ID",
+                "type": "text"
+            },
+            {
                 "name": "origin",
                 "label": "Origin",
                 "type": "text"
@@ -67,11 +82,6 @@
             {
                 "name": "inventoryItemId",
                 "label": "Inventory Item ID",
-                "type": "text"
-            },
-            {
-                "name": "currency",
-                "label": "Currency",
                 "type": "text"
             },
             {
@@ -198,11 +208,6 @@
                 "name": "bundlePromo",
                 "label": "Bundle Promo",
                 "type": "collection"
-            },
-            {
-                "name": "storefrontId",
-                "label": "Storefront ID",
-                "type": "text"
             },
             {
                 "name": "hashtags",
@@ -556,9 +561,27 @@
         "type": "text"
     },
     {
+        "name": "currency",
+        "label": "Currency",
+        "type": "text"
+    },
+    {
+        "name": "storefrontId",
+        "label": "Storefront ID",
+        "type": "text"
+    },
+    {
         "name": "source",
         "label": "Source",
         "type": "text"
+    },
+    {
+        "name": "images",
+        "label": "Images",
+        "type": "array",
+        "spec": {
+            "type": "text"
+        }
     },
     {
         "name": "sku",
@@ -629,14 +652,6 @@
         }
     },
     {
-        "name": "images",
-        "label": "Images",
-        "type": "array",
-        "spec": {
-            "type": "text"
-        }
-    },
-    {
         "name": "videoUrl",
         "label": "Video URL",
         "type": "text"
@@ -700,6 +715,11 @@
         ]
     },
     {
+        "name": "firstListedAt",
+        "label": "First Listed At",
+        "type": "date"
+    },
+    {
         "name": "priceFloorCents",
         "label": "Price Floor Cents",
         "type": "number"
@@ -735,6 +755,11 @@
         "type": "text"
     },
     {
+        "name": "assigneeMemberId",
+        "label": "Assignee Member ID",
+        "type": "text"
+    },
+    {
         "name": "title",
         "label": "Title",
         "type": "text"
@@ -747,11 +772,6 @@
     {
         "name": "price",
         "label": "Price",
-        "type": "text"
-    },
-    {
-        "name": "currency",
-        "label": "Currency",
         "type": "text"
     },
     {
@@ -887,6 +907,11 @@
         "type": "text"
     },
     {
+        "name": "duplicatedFromId",
+        "label": "Duplicated From ID",
+        "type": "text"
+    },
+    {
         "name": "clientDraftId",
         "label": "Client Draft ID",
         "type": "text"
@@ -905,5 +930,15 @@
         "name": "quotaBucket",
         "label": "Quota Bucket",
         "type": "text"
+    },
+    {
+        "name": "lastPriceChangeAt",
+        "label": "Last Price Change At",
+        "type": "date"
+    },
+    {
+        "name": "qualityScore",
+        "label": "Quality Score",
+        "type": "number"
     }
 ]

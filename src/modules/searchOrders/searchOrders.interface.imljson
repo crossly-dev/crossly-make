@@ -71,6 +71,70 @@
         ]
     },
     {
+        "name": "buyerCompany",
+        "label": "Buyer Company",
+        "type": "collection",
+        "spec": [
+            {
+                "name": "id",
+                "label": "ID",
+                "type": "text"
+            },
+            {
+                "name": "name",
+                "label": "Name",
+                "type": "text"
+            }
+        ]
+    },
+    {
+        "name": "buyerAddress",
+        "label": "Buyer Address",
+        "type": "collection",
+        "spec": [
+            {
+                "name": "name",
+                "label": "Name",
+                "type": "text"
+            },
+            {
+                "name": "line1",
+                "label": "Line1",
+                "type": "text"
+            },
+            {
+                "name": "line2",
+                "label": "Line2",
+                "type": "text"
+            },
+            {
+                "name": "city",
+                "label": "City",
+                "type": "text"
+            },
+            {
+                "name": "state",
+                "label": "State",
+                "type": "text"
+            },
+            {
+                "name": "zip",
+                "label": "Zip",
+                "type": "text"
+            },
+            {
+                "name": "country",
+                "label": "Country",
+                "type": "text"
+            },
+            {
+                "name": "phone",
+                "label": "Phone",
+                "type": "text"
+            }
+        ]
+    },
+    {
         "name": "salePrice",
         "label": "Sale Price",
         "help": "DOLLARS (numbers, as order.created sends them). null = not known (no sale row, or details pending).",
@@ -203,6 +267,12 @@
     {
         "name": "platformOrderId",
         "label": "Platform Order ID",
+        "type": "text"
+    },
+    {
+        "name": "orderNumber",
+        "label": "Order Number",
+        "help": "1570: a Crossly sale's readable checkout number (services/order-numbers); null elsewhere. platformOrderId = pi id.",
         "type": "text"
     },
     {
@@ -455,6 +525,12 @@
         "type": "date"
     },
     {
+        "name": "lastTrackingCheckAt",
+        "label": "Last Tracking Check At",
+        "help": "Last time the shipping-tracking poller refreshed this order's tracking. NULL = never. The sweep's cursor\n(oldest first, NULLS FIRST) so in-transit orders past the batch size can't starve. See migration 1611.",
+        "type": "date"
+    },
+    {
         "name": "isDisputed",
         "label": "Is Disputed",
         "type": "boolean"
@@ -574,6 +650,12 @@
         "label": "Platform Confirmed At",
         "help": "1074 — when the platform itself reported this email-found order (same order id). Clears the banner.",
         "type": "date"
+    },
+    {
+        "name": "assigneeMemberId",
+        "label": "Assignee Member ID",
+        "help": "The teammate this order is assigned to (team_members.id, migration 1613); NULL = unassigned. Written only\nthrough the work-assignment service (api-orders services/work-assignment). Hot table: nullable, no default;\nthe partial index is built CONCURRENTLY in 1613.",
+        "type": "text"
     },
     {
         "name": "createdAt",

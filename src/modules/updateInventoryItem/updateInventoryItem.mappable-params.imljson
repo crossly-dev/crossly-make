@@ -13,18 +13,6 @@
         "type": "text"
     },
     {
-        "name": "defaultDescription",
-        "label": "Description",
-        "type": "text",
-        "multiline": true
-    },
-    {
-        "name": "defaultPrice",
-        "label": "Price",
-        "type": "number",
-        "help": "Default price in dollars."
-    },
-    {
         "name": "originalPrice",
         "label": "Original price (MSRP)",
         "type": "number"

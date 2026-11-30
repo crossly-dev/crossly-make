@@ -1,4 +1,7 @@
 {
     "url": "/v1/webhooks/{{webhook.externalHookId}}",
-    "method": "DELETE"
+    "method": "DELETE",
+    "response": {
+        "valid": "{{statusCode < 300 || statusCode == 404}}"
+    }
 }

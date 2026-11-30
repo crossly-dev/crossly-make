@@ -2,6 +2,18 @@
 
 All notable changes to this project are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [0.1.1] - 2026-11-30
+
+### Fixed
+
+- **Add tracking to an order**: `carrier` is required (the API refuses a request without one) and is a dropdown of common carriers that also takes a custom value; the `trackingUrl` field is gone (the API never stored it); new optional `labelCost` (dollars, counted in net profit); spaces are removed from the tracking number.
+- **Create / Update an inventory item**: removed `defaultDescription` and `defaultPrice`. Inventory items have no description or price (migration 0196 dropped both and the API ignores them); set them on the listing.
+- **Instant triggers**: removing a trigger no longer errors when its Crossly webhook was already deleted (a `404` on detach counts as success).
+
+### Changed
+
+- Output interfaces regenerated from the current public OpenAPI spec (the CI spec-drift check was failing).
+
 ## [0.1.0] - 2026-11-27
 
 ### Added

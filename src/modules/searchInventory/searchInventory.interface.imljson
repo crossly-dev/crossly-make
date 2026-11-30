@@ -35,9 +35,22 @@
         "type": "text"
     },
     {
+        "name": "storefrontId",
+        "label": "Storefront ID",
+        "type": "text"
+    },
+    {
         "name": "source",
         "label": "Source",
         "type": "text"
+    },
+    {
+        "name": "images",
+        "label": "Images",
+        "type": "array",
+        "spec": {
+            "type": "text"
+        }
     },
     {
         "name": "sku",
@@ -133,14 +146,6 @@
         "type": "text"
     },
     {
-        "name": "images",
-        "label": "Images",
-        "type": "array",
-        "spec": {
-            "type": "text"
-        }
-    },
-    {
         "name": "videoUrl",
         "label": "Video URL",
         "type": "text"
@@ -184,6 +189,11 @@
     {
         "name": "storageNote",
         "label": "Storage Note",
+        "type": "text"
+    },
+    {
+        "name": "locationId",
+        "label": "Location ID",
         "type": "text"
     },
     {
@@ -323,6 +333,31 @@
         "type": "boolean"
     },
     {
+        "name": "reorderPoint",
+        "label": "Reorder Point",
+        "type": "number"
+    },
+    {
+        "name": "parLevel",
+        "label": "Par Level",
+        "type": "number"
+    },
+    {
+        "name": "preferredSupplier",
+        "label": "Preferred Supplier",
+        "type": "text"
+    },
+    {
+        "name": "reorderAlertedAt",
+        "label": "Reorder Alerted At",
+        "type": "date"
+    },
+    {
+        "name": "isKit",
+        "label": "Is Kit",
+        "type": "boolean"
+    },
+    {
         "name": "acquiredAt",
         "label": "Acquired At",
         "type": "date"
@@ -358,8 +393,23 @@
         "type": "text"
     },
     {
+        "name": "parcelSource",
+        "label": "Parcel Source",
+        "type": "text"
+    },
+    {
         "name": "allowanceAppId",
         "label": "Allowance App ID",
+        "type": "text"
+    },
+    {
+        "name": "assigneeMemberId",
+        "label": "Assignee Member ID",
+        "type": "text"
+    },
+    {
+        "name": "consignorId",
+        "label": "Consignor ID",
         "type": "text"
     },
     {

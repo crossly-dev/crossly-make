@@ -35,6 +35,11 @@
         "type": "text"
     },
     {
+        "name": "storefrontId",
+        "label": "Storefront ID",
+        "type": "text"
+    },
+    {
         "name": "source",
         "label": "Source",
         "type": "text"
@@ -43,6 +48,11 @@
         "name": "quantity",
         "label": "Quantity",
         "type": "number"
+    },
+    {
+        "name": "assigneeMemberId",
+        "label": "Assignee Member ID",
+        "type": "text"
     },
     {
         "name": "inventoryItemId",
@@ -60,11 +70,6 @@
         "type": "text"
     },
     {
-        "name": "storefrontId",
-        "label": "Storefront ID",
-        "type": "text"
-    },
-    {
         "name": "handlingTimeDays",
         "label": "Handling Time Days",
         "type": "number"
@@ -72,6 +77,11 @@
     {
         "name": "platformOrderId",
         "label": "Platform Order ID",
+        "type": "text"
+    },
+    {
+        "name": "orderNumber",
+        "label": "Order Number",
         "type": "text"
     },
     {
@@ -289,6 +299,11 @@
     {
         "name": "lastChatCheckAt",
         "label": "Last Chat Check At",
+        "type": "date"
+    },
+    {
+        "name": "lastTrackingCheckAt",
+        "label": "Last Tracking Check At",
         "type": "date"
     },
     {

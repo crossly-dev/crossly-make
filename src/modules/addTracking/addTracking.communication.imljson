@@ -1,7 +1,11 @@
 {
     "url": "/v1/orders/{{parameters.id}}/tracking",
     "method": "POST",
-    "body": "{{omit(parameters, 'id')}}",
+    "body": {
+        "trackingNumber": "{{replace(parameters.trackingNumber, '/ +/g', '')}}",
+        "carrier": "{{parameters.carrier}}",
+        "labelCost": "{{parameters.labelCost}}"
+    },
     "response": {
         "output": "{{body}}"
     }

@@ -117,6 +117,10 @@ function inferField(name, v, depth = 0) {
 
 // ---------------------------------------------------------------- shared params
 const platformOptions = platforms.map((p) => ({ label: label(p), value: p }));
+const carrierOptions = [
+  ['usps', 'USPS'], ['ups', 'UPS'], ['fedex', 'FedEx'], ['dhl', 'DHL'],
+  ['canada_post', 'Canada Post'], ['royal_mail', 'Royal Mail'], ['australia_post', 'Australia Post'], ['other', 'Other'],
+].map(([value, l]) => ({ label: l, value }));
 const P = {
   listingId: { name: 'id', label: 'Listing', type: 'select', required: true, options: 'rpc://listListings', help: 'The Crossly listing ID (UUID).' },
   inventoryId: { name: 'id', label: 'Inventory item', type: 'select', required: true, options: 'rpc://listInventoryItems', help: 'The inventory item ID (UUID).' },
@@ -139,9 +143,9 @@ const listingData = [
   { name: 'weightLb', label: 'Package weight (lb)', type: 'number' },
   { name: 'weightOz', label: 'Package weight (oz)', type: 'number' },
 ];
+// No description or price: an inventory item has neither (migration 0196 dropped both columns and the API
+// drops them). They belong to the listing.
 const inventoryFields = [
-  { name: 'defaultDescription', label: 'Description', type: 'text', multiline: true },
-  { name: 'defaultPrice', label: 'Price', type: 'number', help: 'Default price in dollars.' },
   { name: 'originalPrice', label: 'Original price (MSRP)', type: 'number' },
   { name: 'brand', label: 'Brand', type: 'text' },
   { name: 'size', label: 'Size', type: 'text' },
@@ -272,8 +276,19 @@ const modules = [
   },
   {
     name: 'addTracking', op: 'order.addTracking', type: 'action', crud: 'update', label: 'Add tracking to an order', description: 'Submits a tracking number and carrier and notifies the marketplace.',
-    params: [P.orderId, { name: 'trackingNumber', label: 'Tracking number', type: 'text', required: true }, { name: 'carrier', label: 'Carrier', type: 'text', help: 'e.g. usps, ups, fedex.' }, { name: 'trackingUrl', label: 'Tracking URL', type: 'url' }],
-    comm: { url: '/v1/orders/{{parameters.id}}/tracking', method: 'POST', body: "{{omit(parameters, 'id')}}", response: { output: '{{body}}' } },
+    params: [
+      P.orderId,
+      { name: 'carrier', label: 'Carrier', type: 'select', required: true, editable: true, options: carrierOptions, help: 'Pick a carrier or enter another carrier name.' },
+      { name: 'trackingNumber', label: 'Tracking number', type: 'text', required: true, help: 'Spaces are removed.' },
+      { name: 'labelCost', label: 'Label cost', type: 'number', help: 'What the label cost, in dollars; counted against the sale in net profit.' },
+    ],
+    // carrier is required by the API; trackingUrl is not part of it (it was dropped).
+    comm: {
+      url: '/v1/orders/{{parameters.id}}/tracking',
+      method: 'POST',
+      body: { trackingNumber: "{{replace(parameters.trackingNumber, '/ +/g', '')}}", carrier: '{{parameters.carrier}}', labelCost: '{{parameters.labelCost}}' },
+      response: { output: '{{body}}' },
+    },
     iface: () => fieldsOf(responseSchema(opByKey['order.addTracking'])),
   },
   {
@@ -369,7 +384,7 @@ const sanitize = ['request.headers.authorization'];
 
 put('src/base.imljson', {
   baseUrl: 'https://crossly.net/api',
-  headers: { Authorization: 'Bearer {{connection.apiKey}}', 'User-Agent': 'crossly-make/0.1.0' },
+  headers: { Authorization: 'Bearer {{connection.apiKey}}', 'User-Agent': 'crossly-make/0.1.1' },
   response: {
     error: {
       type: 'RuntimeError',
@@ -481,7 +496,8 @@ for (const t of triggers) {
     body: { url: '{{webhook.url}}', events: [t.event], description: `Make.com scenario: ${t.label}` },
     response: { data: { externalHookId: '{{body.id}}' } },
   });
-  put(wf.detach, { url: '/v1/webhooks/{{webhook.externalHookId}}', method: 'DELETE' });
+  // A 404 means the webhook is already gone (deleted in Crossly): the detach still succeeds.
+  put(wf.detach, { url: '/v1/webhooks/{{webhook.externalHookId}}', method: 'DELETE', response: { valid: '{{statusCode < 300 || statusCode == 404}}' } });
   put(wf.scope, []);
   manifest.components.webhook[w] = { label: `Crossly ${t.event}`, webhookType: 'web', connection: 'crossly', codeFiles: wf };
 

@@ -2,7 +2,7 @@
     "baseUrl": "https://crossly.net/api",
     "headers": {
         "Authorization": "Bearer {{connection.apiKey}}",
-        "User-Agent": "crossly-make/0.1.0"
+        "User-Agent": "crossly-make/0.1.1"
     },
     "response": {
         "error": {

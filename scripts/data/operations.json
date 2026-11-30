@@ -27,7 +27,7 @@
       "summary": "Get one inventory item with its platform listings." },
     { "key": "inventory.create", "resource": "Inventory", "name": "Create Inventory Item", "method": "POST", "path": "/v1/inventory", "operationId": "createInventory", "scope": "inventory:write", "idempotent": true,
       "summary": "Create an inventory item.",
-      "body": { "defaultTitle": "string 1-140 (required)", "defaultDescription": "string", "defaultPrice": "number|decimal string", "originalPrice": "number|decimal string", "brand": "string", "size": "string", "condition": "new_with_tags|new_without_tags|like_new|good_used|fair", "color": "string[]", "tags": "string[]", "sku": "string", "quantity": "integer", "images": "string[]", "notes": "string" } },
+      "body": { "defaultTitle": "string 1-140 (required)", "originalPrice": "number|decimal string", "brand": "string", "size": "string", "condition": "new_with_tags|new_without_tags|like_new|good_used|fair", "color": "string[]", "tags": "string[]", "sku": "string", "quantity": "integer", "images": "string[]", "notes": "string" } },
     { "key": "inventory.update", "resource": "Inventory", "name": "Update Inventory Item", "method": "PATCH", "path": "/v1/inventory/{id}", "operationId": "updateInventory", "scope": "inventory:write",
       "summary": "Partially update an inventory item (does not push to live listings).",
       "body": { "...": "any create field" } },
@@ -45,7 +45,7 @@
       "body": { "status": "string", "notes": "string" } },
     { "key": "order.addTracking", "resource": "Order", "name": "Add Tracking", "method": "POST", "path": "/v1/orders/{id}/tracking", "operationId": "createOrderTracking", "scope": "orders:write",
       "summary": "Submit tracking number + carrier and notify the marketplace.",
-      "body": { "trackingNumber": "string (required)", "carrier": "string (usps, ups, fedex, ...)", "trackingUrl": "string" } },
+      "body": { "trackingNumber": "string (required)", "carrier": "string (required: usps, ups, fedex, ...)", "labelCost": "number (dollars, 0-10000)" } },
 
     { "key": "sale.list", "resource": "Sale", "name": "List Sales", "method": "GET", "path": "/v1/sales", "operationId": "listSales", "scope": "sales:read", "paginated": true, "totals": false,
       "summary": "List sales, newest first by detectedAt." },

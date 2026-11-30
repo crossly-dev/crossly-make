@@ -8,20 +8,58 @@
         "help": "The Crossly order ID (UUID)."
     },
     {
+        "name": "carrier",
+        "label": "Carrier",
+        "type": "select",
+        "required": true,
+        "editable": true,
+        "options": [
+            {
+                "label": "USPS",
+                "value": "usps"
+            },
+            {
+                "label": "UPS",
+                "value": "ups"
+            },
+            {
+                "label": "FedEx",
+                "value": "fedex"
+            },
+            {
+                "label": "DHL",
+                "value": "dhl"
+            },
+            {
+                "label": "Canada Post",
+                "value": "canada_post"
+            },
+            {
+                "label": "Royal Mail",
+                "value": "royal_mail"
+            },
+            {
+                "label": "Australia Post",
+                "value": "australia_post"
+            },
+            {
+                "label": "Other",
+                "value": "other"
+            }
+        ],
+        "help": "Pick a carrier or enter another carrier name."
+    },
+    {
         "name": "trackingNumber",
         "label": "Tracking number",
         "type": "text",
-        "required": true
+        "required": true,
+        "help": "Spaces are removed."
     },
     {
-        "name": "carrier",
-        "label": "Carrier",
-        "type": "text",
-        "help": "e.g. usps, ups, fedex."
-    },
-    {
-        "name": "trackingUrl",
-        "label": "Tracking URL",
-        "type": "url"
+        "name": "labelCost",
+        "label": "Label cost",
+        "type": "number",
+        "help": "What the label cost, in dollars; counted against the sale in net profit."
     }
 ]

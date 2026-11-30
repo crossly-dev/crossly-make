@@ -1,5 +1,15 @@
 [
     {
+        "name": "floorCents",
+        "label": "Floor Cents",
+        "type": "number"
+    },
+    {
+        "name": "floorSource",
+        "label": "Floor Source",
+        "type": "text"
+    },
+    {
         "name": "ok",
         "label": "Ok",
         "type": "boolean"
