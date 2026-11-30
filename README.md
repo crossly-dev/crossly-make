@@ -171,6 +171,13 @@ gh attestation verify crossly-make-v0.1.0.zip -R crossly-dev/crossly-make
 
 Report vulnerabilities privately through [GitHub security advisories](https://github.com/crossly-dev/crossly-make/security/advisories/new). Never paste a Personal Access Token into an issue.
 
+## Links
+
+- [Crossly](https://crossly.net): list once, sell on eBay, Poshmark, Mercari, Depop, Etsy and more
+- [Create a free Crossly account](https://crossly.net/register)
+- [Webhooks guide](https://crossly.net/docs/api-webhooks)
+- [All Crossly developer tools](https://github.com/crossly-dev)
+
 ## License
 
 [MIT](LICENSE)
