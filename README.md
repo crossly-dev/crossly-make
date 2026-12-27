@@ -46,12 +46,12 @@ Make has no "upload a zip" for custom apps; an app is created in your Make organ
 
 ### Connect your Crossly account
 
-1. In Crossly, open **Settings -> API & webhooks** and create a **Personal Access Token** (`crossly_pat_...`). Grant only the scopes your scenarios need: `listings:read`/`listings:write`, `inventory:read`/`inventory:write`, `orders:read`/`orders:write`, `sales:read`, and `webhooks:read`/`webhooks:write` for the instant triggers.
+1. In Crossly, open **Settings → API & developers → Personal Access Tokens** and create a **Personal Access Token** (`crossly_pat_...`). Grant only the scopes your scenarios need: `listings:read`/`listings:write`, `inventory:read`/`inventory:write`, `orders:read`/`orders:write`, `sales:read`, and `webhooks:read`/`webhooks:write` for the instant triggers.
 2. Add any Crossly module to a scenario, click **Add** next to *Connection* and paste the token. Make verifies it with `GET /v1/me` and labels the connection with your account email. The token is stored by Make as a password field and is masked in logs.
 
 ### Use an instant trigger
 
-1. Add, for example, **Crossly -> Watch sale detected** as the first module and pick the connection. Make creates a webhook URL and the app registers it with Crossly (`POST /v1/webhooks` with `events: ["sale.detected"]`). It appears in Crossly under **Settings -> API & webhooks -> Webhooks**.
+1. Add, for example, **Crossly -> Watch sale detected** as the first module and pick the connection. Make creates a webhook URL and the app registers it with Crossly (`POST /v1/webhooks` with `events: ["sale.detected"]`). It appears in Crossly under **Settings → API & developers → Webhooks**.
 2. Click **Run once**, then in Crossly press **Send test** on that endpoint, or call `POST /v1/webhooks/{id}/test` with `{"event":"sale.detected"}` to send a realistic sample marked `"test": true`.
 3. Map `Data` fields into the next modules. Deleting the webhook in Make removes the Crossly endpoint (`DELETE /v1/webhooks/{id}`).
 
