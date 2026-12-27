@@ -1,7 +1,17 @@
 [
     {
+        "name": "status",
+        "label": "Status",
+        "type": "text"
+    },
+    {
         "name": "id",
         "label": "ID",
+        "type": "text"
+    },
+    {
+        "name": "platform",
+        "label": "Platform",
         "type": "text"
     },
     {
@@ -17,16 +27,6 @@
     {
         "name": "userId",
         "label": "User ID",
-        "type": "text"
-    },
-    {
-        "name": "platform",
-        "label": "Platform",
-        "type": "text"
-    },
-    {
-        "name": "status",
-        "label": "Status",
         "type": "text"
     },
     {

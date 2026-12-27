@@ -1,5 +1,10 @@
 [
     {
+        "name": "clientReferenceId",
+        "label": "Client Reference ID",
+        "type": "text"
+    },
+    {
         "name": "appShare",
         "label": "App Share",
         "type": "collection",
@@ -135,6 +140,23 @@
         ]
     },
     {
+        "name": "shippingCharged",
+        "label": "Shipping Charged",
+        "type": "number"
+    },
+    {
+        "name": "sku",
+        "label": "SKU",
+        "help": "The listing's SKU (order.created `sku`).",
+        "type": "text"
+    },
+    {
+        "name": "quantity",
+        "label": "Quantity",
+        "help": "Units purchased in this order (default 1). Drives how many units the\nAvailable→Reserved→Sold state machine moves. See migration 0139.\nUnits on the order (order.created `quantity`).",
+        "type": "number"
+    },
+    {
         "name": "salePrice",
         "label": "Sale Price",
         "help": "DOLLARS (numbers, as order.created sends them). null = not known (no sale row, or details pending).",
@@ -151,11 +173,6 @@
         "type": "number"
     },
     {
-        "name": "shippingCharged",
-        "label": "Shipping Charged",
-        "type": "number"
-    },
-    {
         "name": "feeSource",
         "label": "Fee Source",
         "help": "'exact' (the marketplace's charged fee) | 'estimated'.",
@@ -165,18 +182,6 @@
         "name": "detailsPending",
         "label": "Details Pending",
         "type": "boolean"
-    },
-    {
-        "name": "sku",
-        "label": "SKU",
-        "help": "The listing's SKU (order.created `sku`).",
-        "type": "text"
-    },
-    {
-        "name": "quantity",
-        "label": "Quantity",
-        "help": "Units purchased in this order (default 1). Drives how many units the\nAvailable→Reserved→Sold state machine moves. See migration 0139.\nUnits on the order (order.created `quantity`).",
-        "type": "number"
     },
     {
         "name": "lineItems",
@@ -231,6 +236,16 @@
                 "label": "Total",
                 "help": "DOLLARS for the line: the sale price.",
                 "type": "number"
+            },
+            {
+                "name": "clientReferenceId",
+                "label": "Client Reference ID",
+                "type": "text"
+            },
+            {
+                "name": "dashboardUrl",
+                "label": "Dashboard URL",
+                "type": "text"
             }
         ]
     },

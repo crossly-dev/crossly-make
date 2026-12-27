@@ -2,6 +2,12 @@
 
 All notable changes to this project are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Changed
+
+- Output interfaces regenerated again from the current public OpenAPI spec (the CI spec-drift check was failing).
+
 ## [0.1.1] - 2026-11-30
 
 ### Fixed

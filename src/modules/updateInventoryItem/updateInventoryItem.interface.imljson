@@ -1,5 +1,28 @@
 [
     {
+        "name": "condition",
+        "label": "Condition",
+        "type": "text"
+    },
+    {
+        "name": "tags",
+        "label": "Tags",
+        "type": "array",
+        "spec": {
+            "type": "text"
+        }
+    },
+    {
+        "name": "status",
+        "label": "Status",
+        "type": "text"
+    },
+    {
+        "name": "pattern",
+        "label": "Pattern",
+        "type": "text"
+    },
+    {
         "name": "id",
         "label": "ID",
         "type": "text"
@@ -25,11 +48,6 @@
         "type": "text"
     },
     {
-        "name": "status",
-        "label": "Status",
-        "type": "text"
-    },
-    {
         "name": "notes",
         "label": "Notes",
         "type": "text"
@@ -51,6 +69,24 @@
         "spec": {
             "type": "text"
         }
+    },
+    {
+        "name": "size",
+        "label": "Size",
+        "type": "text"
+    },
+    {
+        "name": "labels",
+        "label": "Labels",
+        "type": "array",
+        "spec": {
+            "type": "text"
+        }
+    },
+    {
+        "name": "department",
+        "label": "Department",
+        "type": "text"
     },
     {
         "name": "sku",
@@ -88,16 +124,6 @@
         "type": "text"
     },
     {
-        "name": "condition",
-        "label": "Condition",
-        "type": "text"
-    },
-    {
-        "name": "size",
-        "label": "Size",
-        "type": "text"
-    },
-    {
         "name": "material",
         "label": "Material",
         "type": "text"
@@ -105,16 +131,6 @@
     {
         "name": "style",
         "label": "Style",
-        "type": "text"
-    },
-    {
-        "name": "pattern",
-        "label": "Pattern",
-        "type": "text"
-    },
-    {
-        "name": "department",
-        "label": "Department",
         "type": "text"
     },
     {
@@ -154,22 +170,6 @@
         "name": "provenanceReceiptId",
         "label": "Provenance Receipt ID",
         "type": "text"
-    },
-    {
-        "name": "tags",
-        "label": "Tags",
-        "type": "array",
-        "spec": {
-            "type": "text"
-        }
-    },
-    {
-        "name": "labels",
-        "label": "Labels",
-        "type": "array",
-        "spec": {
-            "type": "text"
-        }
     },
     {
         "name": "customLabel",
@@ -435,13 +435,18 @@
         "type": "array",
         "spec": [
             {
-                "name": "id",
-                "label": "ID",
+                "name": "origin",
+                "label": "Origin",
                 "type": "text"
             },
             {
-                "name": "userId",
-                "label": "User ID",
+                "name": "status",
+                "label": "Status",
+                "type": "text"
+            },
+            {
+                "name": "id",
+                "label": "ID",
                 "type": "text"
             },
             {
@@ -450,14 +455,14 @@
                 "type": "text"
             },
             {
+                "name": "userId",
+                "label": "User ID",
+                "type": "text"
+            },
+            {
                 "name": "accountSlot",
                 "label": "Account Slot",
                 "type": "number"
-            },
-            {
-                "name": "status",
-                "label": "Status",
-                "type": "text"
             },
             {
                 "name": "marketplaceId",
@@ -477,11 +482,6 @@
             {
                 "name": "platformConnectionId",
                 "label": "Platform Connection ID",
-                "type": "text"
-            },
-            {
-                "name": "origin",
-                "label": "Origin",
                 "type": "text"
             },
             {

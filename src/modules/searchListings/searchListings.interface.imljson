@@ -43,6 +43,39 @@
         ]
     },
     {
+        "name": "dashboardUrl",
+        "label": "Dashboard URL",
+        "type": "text"
+    },
+    {
+        "name": "condition",
+        "label": "Condition",
+        "type": "text"
+    },
+    {
+        "name": "tags",
+        "label": "Tags",
+        "type": "array",
+        "spec": {
+            "type": "text"
+        }
+    },
+    {
+        "name": "description",
+        "label": "Description",
+        "type": "text"
+    },
+    {
+        "name": "status",
+        "label": "Status",
+        "type": "text"
+    },
+    {
+        "name": "pattern",
+        "label": "Pattern",
+        "type": "text"
+    },
+    {
         "name": "id",
         "label": "ID",
         "type": "text"
@@ -73,16 +106,6 @@
         "type": "text"
     },
     {
-        "name": "description",
-        "label": "Description",
-        "type": "text"
-    },
-    {
-        "name": "status",
-        "label": "Status",
-        "type": "text"
-    },
-    {
         "name": "currency",
         "label": "Currency",
         "type": "text"
@@ -106,6 +129,26 @@
         }
     },
     {
+        "name": "title",
+        "label": "Title",
+        "type": "text"
+    },
+    {
+        "name": "price",
+        "label": "Price",
+        "type": "text"
+    },
+    {
+        "name": "size",
+        "label": "Size",
+        "type": "text"
+    },
+    {
+        "name": "department",
+        "label": "Department",
+        "type": "text"
+    },
+    {
         "name": "sku",
         "label": "SKU",
         "type": "text"
@@ -121,16 +164,6 @@
         "type": "number"
     },
     {
-        "name": "condition",
-        "label": "Condition",
-        "type": "text"
-    },
-    {
-        "name": "size",
-        "label": "Size",
-        "type": "text"
-    },
-    {
         "name": "material",
         "label": "Material",
         "type": "text"
@@ -138,16 +171,6 @@
     {
         "name": "style",
         "label": "Style",
-        "type": "text"
-    },
-    {
-        "name": "pattern",
-        "label": "Pattern",
-        "type": "text"
-    },
-    {
-        "name": "department",
-        "label": "Department",
         "type": "text"
     },
     {
@@ -177,14 +200,6 @@
         "name": "videoUrl",
         "label": "Video URL",
         "type": "text"
-    },
-    {
-        "name": "tags",
-        "label": "Tags",
-        "type": "array",
-        "spec": {
-            "type": "text"
-        }
     },
     {
         "name": "gradeKey",
@@ -282,18 +297,8 @@
         "type": "text"
     },
     {
-        "name": "title",
-        "label": "Title",
-        "type": "text"
-    },
-    {
         "name": "descriptionHtml",
         "label": "Description Html",
-        "type": "text"
-    },
-    {
-        "name": "price",
-        "label": "Price",
         "type": "text"
     },
     {
@@ -424,6 +429,11 @@
         "type": "date"
     },
     {
+        "name": "ebaySpecificsReadAt",
+        "label": "Ebay Specifics Read At",
+        "type": "date"
+    },
+    {
         "name": "duplicateOfListingId",
         "label": "Duplicate Of Listing ID",
         "type": "text"
@@ -431,11 +441,6 @@
     {
         "name": "duplicatedFromId",
         "label": "Duplicated From ID",
-        "type": "text"
-    },
-    {
-        "name": "clientDraftId",
-        "label": "Client Draft ID",
         "type": "text"
     },
     {
@@ -462,5 +467,10 @@
         "name": "qualityScore",
         "label": "Quality Score",
         "type": "number"
+    },
+    {
+        "name": "clientReferenceId",
+        "label": "Client Reference ID",
+        "type": "text"
     }
 ]

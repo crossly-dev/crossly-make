@@ -1,5 +1,15 @@
 [
     {
+        "name": "clientReferenceId",
+        "label": "Client Reference ID",
+        "type": "text"
+    },
+    {
+        "name": "listingDashboardUrl",
+        "label": "Listing Dashboard URL",
+        "type": "text"
+    },
+    {
         "name": "appShare",
         "label": "App Share",
         "type": "collection",
@@ -28,13 +38,13 @@
         "type": "text"
     },
     {
-        "name": "userId",
-        "label": "User ID",
+        "name": "platform",
+        "label": "Platform",
         "type": "text"
     },
     {
-        "name": "platform",
-        "label": "Platform",
+        "name": "userId",
+        "label": "User ID",
         "type": "text"
     },
     {
@@ -45,11 +55,6 @@
     {
         "name": "storefrontId",
         "label": "Storefront ID",
-        "type": "text"
-    },
-    {
-        "name": "variantId",
-        "label": "Variant ID",
         "type": "text"
     },
     {
@@ -167,6 +172,16 @@
     {
         "name": "variantSku",
         "label": "Variant SKU",
+        "type": "text"
+    },
+    {
+        "name": "variantId",
+        "label": "Variant ID",
+        "type": "text"
+    },
+    {
+        "name": "saleKind",
+        "label": "Sale Kind",
         "type": "text"
     }
 ]
