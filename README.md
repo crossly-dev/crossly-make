@@ -1,34 +1,22 @@
-# Crossly for Make
+<p align="center">
+  <a href="https://crossly.net"><img src="https://crossly.net/logo.png" alt="Crossly" height="64"></a>
+</p>
+<h1 align="center">Crossly for Make</h1>
+<p align="center">Make app for Crossly: instant triggers and modules to crosspost, update inventory and fulfil orders across eBay, Poshmark, Mercari, Depop and more.</p>
+<p align="center">
+  <a href="https://crossly.net"><img src="https://raw.githubusercontent.com/crossly-dev/.github/main/badges/official-integration.svg" alt="Official Crossly integration" height="28"></a><br>
+  <a href="https://github.com/crossly-dev/crossly-make/actions/workflows/ci.yml"><img src="https://github.com/crossly-dev/crossly-make/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <a href="https://github.com/crossly-dev/crossly-make/releases"><img src="https://img.shields.io/github/v/release/crossly-dev/crossly-make" alt="Release"></a>
+  <a href="https://github.com/crossly-dev/crossly-make/blob/main/LICENSE"><img src="https://img.shields.io/github/license/crossly-dev/crossly-make" alt="License"></a>
+</p>
+<p align="center">
+  <a href="https://crossly.net/docs">Docs</a> ·
+  <a href="https://crossly.net/docs/api-webhooks">Guide</a> ·
+  <a href="https://crossly.net/register">Free account</a> ·
+  <a href="https://github.com/crossly-dev">All Crossly repos</a>
+</p>
 
-[![CI](https://github.com/crossly-dev/crossly-make/actions/workflows/ci.yml/badge.svg)](https://github.com/crossly-dev/crossly-make/actions/workflows/ci.yml)
-[![Release](https://img.shields.io/github/v/release/crossly-dev/crossly-make)](https://github.com/crossly-dev/crossly-make/releases)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-
-A [Make](https://www.make.com) (formerly Integromat) custom app for **Crossly**, the multi-marketplace crossposting platform for resellers: list once, sell on eBay, Poshmark, Mercari, Depop, Vinted, Grailed, Whatnot and more.
-
-With it, a Make scenario can:
-
-- **react instantly** when a sale is detected, an order is created, ships or is delivered, a refund or return happens, a listing is published, repriced or delisted, stock changes, an offer or a buyer message arrives, or a marketplace connection drops;
-- **crosspost, edit and delist** listings, **create and update** inventory, **set stock** across marketplaces, **add tracking** to orders, **respond** to offers;
-- **search** listings, inventory, orders, sales and offers (paged automatically).
-
-Every endpoint, field and event name comes from the public [Crossly OpenAPI spec](https://crossly.net/openapi/seller.json) and the [webhook event catalog](https://crossly.net/docs/api-webhooks#event-catalog). API docs: <https://crossly.net/docs>.
-
-## What is in this repo
-
-```
-makecomapp.json          manifest: every component and its code files (Make Apps Editor format)
-src/base.imljson         base URL https://crossly.net/api, Bearer auth, error + 429 handling, log sanitising
-src/connections/crossly  Personal Access Token connection, validated with GET /v1/me
-src/modules/*            actions, searches, instant triggers, universal module
-src/webhooks/*           one dedicated webhook per Crossly event (attach / detach)
-src/rpcs/*               dynamic pickers (listings, inventory items, orders, pending offers)
-src/groups.json          module grouping in the Make UI
-scripts/generate.mjs     regenerates src/ + makecomapp.json from the OpenAPI spec
-scripts/validate.mjs     zero-dependency structural validator (runs in CI)
-```
-
-## Install (import into your Make account)
+## Quick start
 
 Make has no "upload a zip" for custom apps; an app is created in your Make organization and its code is deployed component by component. Two ways:
 
@@ -66,6 +54,32 @@ Make has no "upload a zip" for custom apps; an app is created in your Make organ
 1. Add, for example, **Crossly -> Watch sale detected** as the first module and pick the connection. Make creates a webhook URL and the app registers it with Crossly (`POST /v1/webhooks` with `events: ["sale.detected"]`). It appears in Crossly under **Settings -> API & webhooks -> Webhooks**.
 2. Click **Run once**, then in Crossly press **Send test** on that endpoint, or call `POST /v1/webhooks/{id}/test` with `{"event":"sale.detected"}` to send a realistic sample marked `"test": true`.
 3. Map `Data` fields into the next modules. Deleting the webhook in Make removes the Crossly endpoint (`DELETE /v1/webhooks/{id}`).
+
+## Overview
+
+A [Make](https://www.make.com) (formerly Integromat) custom app for **Crossly**, the multi-marketplace crossposting platform for resellers: list once, sell on eBay, Poshmark, Mercari, Depop, Vinted, Grailed, Whatnot and more.
+
+With it, a Make scenario can:
+
+- **react instantly** when a sale is detected, an order is created, ships or is delivered, a refund or return happens, a listing is published, repriced or delisted, stock changes, an offer or a buyer message arrives, or a marketplace connection drops;
+- **crosspost, edit and delist** listings, **create and update** inventory, **set stock** across marketplaces, **add tracking** to orders, **respond** to offers;
+- **search** listings, inventory, orders, sales and offers (paged automatically).
+
+Every endpoint, field and event name comes from the public [Crossly OpenAPI spec](https://crossly.net/openapi/seller.json) and the [webhook event catalog](https://crossly.net/docs/api-webhooks#event-catalog). API docs: <https://crossly.net/docs>.
+
+## What is in this repo
+
+```
+makecomapp.json          manifest: every component and its code files (Make Apps Editor format)
+src/base.imljson         base URL https://crossly.net/api, Bearer auth, error + 429 handling, log sanitising
+src/connections/crossly  Personal Access Token connection, validated with GET /v1/me
+src/modules/*            actions, searches, instant triggers, universal module
+src/webhooks/*           one dedicated webhook per Crossly event (attach / detach)
+src/rpcs/*               dynamic pickers (listings, inventory items, orders, pending offers)
+src/groups.json          module grouping in the Make UI
+scripts/generate.mjs     regenerates src/ + makecomapp.json from the OpenAPI spec
+scripts/validate.mjs     zero-dependency structural validator (runs in CI)
+```
 
 ## Modules
 
@@ -180,4 +194,14 @@ Report vulnerabilities privately through [GitHub security advisories](https://gi
 
 ## License
 
-[MIT](LICENSE)
+[MIT](https://github.com/crossly-dev/crossly-make/blob/main/LICENSE)
+
+---
+
+<p align="center">
+  <a href="https://crossly.net"><img src="https://raw.githubusercontent.com/crossly-dev/.github/main/badges/crossly.svg" alt="Crossly"></a>
+</p>
+<p align="center">
+  <b>Crossly</b>: list once, sell everywhere.<br>
+  <a href="https://crossly.net">Website</a> · <a href="https://crossly.net/docs">API docs</a> · <a href="https://github.com/crossly-dev/crossly-sdk">SDK</a> · <a href="https://github.com/crossly-dev/crossly-cli">CLI</a> · <a href="https://github.com/crossly-dev/crossly-mcp">MCP</a> · <a href="https://github.com/crossly-dev">All repos</a>
+</p>
